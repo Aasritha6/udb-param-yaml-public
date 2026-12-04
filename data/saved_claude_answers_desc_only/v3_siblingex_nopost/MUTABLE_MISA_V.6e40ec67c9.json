@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a yes/no choice, so the schema is boolean; it is a vector parameter, so it follows the UDB convention of Zvl32b, as VSSTATUS_VS_EXISTS does.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.009781600000000001,
+  "duration_ms": 4540,
+  "effort": "high",
+  "seconds": 7.0,
+  "attempts": 1
+ }
+}

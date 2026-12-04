@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "C"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a yes/no choice about whether misa.C is writable; the MUTABLE_MISA_<X> parameters are usually defined by the extension that owns the bit (C), though allOf Sm and C is also possible.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 261,
+   "cache_read": 0,
+   "cache_creation": 4106
+  },
+  "cost_usd": 0.038076,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 5749,
+  "seconds": 7.9,
+  "attempts": 1
+ }
+}

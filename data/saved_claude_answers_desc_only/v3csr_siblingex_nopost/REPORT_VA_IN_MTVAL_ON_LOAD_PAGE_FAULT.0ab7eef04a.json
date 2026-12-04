@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Boolean like its sibling mtval params; I chose S over Sm because a LoadPageFault needs virtual memory, which requires S-mode.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 346,
+   "cache_read": 0,
+   "cache_creation": 3912
+  },
+  "cost_usd": 0.038224,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 10495,
+  "seconds": 12.8,
+  "attempts": 1
+ }
+}

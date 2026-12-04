@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "minItems": 32,
+  "maxItems": 32
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Per-counter enable array like HPM_COUNTER_EN, 32 counters, M-mode CSR.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

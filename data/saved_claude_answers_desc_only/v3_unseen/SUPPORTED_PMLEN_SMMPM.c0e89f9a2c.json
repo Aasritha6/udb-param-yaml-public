@@ -1,0 +1,35 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    7,
+    16
+   ]
+  },
+  "contains": {
+   "const": 0
+  },
+  "minItems": 1,
+  "maxItems": 3,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smmpm"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as SUPPORTED_PMLEN_SMNPM/SSNPM, with the extension changed to Smmpm.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.038784,
+  "duration_ms": 6425,
+  "effort": "high",
+  "seconds": 8.5,
+  "attempts": 1
+ }
+}

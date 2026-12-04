@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Ssstateen"
+    },
+    {
+     "name": "Zcmt"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Supervisor counterpart of MSTATEEN_JVT_TYPE, same rw/read-only enum, under Ssstateen with Zcmt.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

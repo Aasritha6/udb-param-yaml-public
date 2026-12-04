@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "no_partial_access",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "low",
+ "notes": "Follows VECTOR_FF_SEG_EXCEPTION_PARTIAL_LOAD shape; enum value names are guessed.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

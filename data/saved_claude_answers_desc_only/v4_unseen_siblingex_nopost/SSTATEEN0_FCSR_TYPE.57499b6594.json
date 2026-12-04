@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zfinx"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same three-way enum as the other *STATEEN*_TYPE parameters; I guessed the FCSR bit depends on Zfinx plus Ssstateen, since it only matters when F-in-X registers are used.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 447,
+   "cache_read": 3840,
+   "cache_creation": 639
+  },
+  "cost_usd": 0.014828,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9462,
+  "seconds": 11.8,
+  "attempts": 1
+ }
+}

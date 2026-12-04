@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sdtrig"
+    },
+    {
+     "name": "Smstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Follows MSTATEEN0_SRMCFG_TYPE shape; CONTEXT bit guards Sdtrig context CSRs.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

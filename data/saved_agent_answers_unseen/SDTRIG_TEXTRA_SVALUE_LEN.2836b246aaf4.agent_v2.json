@@ -1,0 +1,90 @@
+{
+ "name": "SDTRIG_TEXTRA_SVALUE_LEN",
+ "cells_sha": "2836b246aaf4",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:20:37",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 14,
+  "output": 755,
+  "cache_read": 12243,
+  "cache_creation": 6827
+ },
+ "cost_usd": 0.03611,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 618
+   },
+   "cost_usd": 0.0030608999999999996,
+   "seconds": 4.4,
+   "message_sha": "7015d94d7044"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"TDATA3\"}}\n```\n\nActually, I must reply with only one JSON object.\n\n{\"tool\": \"find_params\", \"args\": {\"text\": \"TDATA3\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 76,
+    "cache_read": 1749,
+    "cache_creation": 767
+   },
+   "cost_usd": 0.0040069,
+   "seconds": 4.6,
+   "message_sha": "ea97fe4c409c"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"TDATA3\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 28,
+    "cache_read": 1749,
+    "cache_creation": 918
+   },
+   "cost_usd": 0.0041309,
+   "seconds": 3.8,
+   "message_sha": "8187a892fee5"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 34,
+    "cache_read": 1749,
+    "cache_creation": 996
+   },
+   "cost_usd": 0.0045029,
+   "seconds": 4.1,
+   "message_sha": "020f8658a106"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 32}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"param\": {\"name\": \"TDATA3_IMPLEMENTED\", \"equal\": true}}]}, \"evidence\": {\"schema\": \"range(0,32)\", \"definedBy\": \"Sdtrig and TDATA3_IMPLEMENTED = true\"}, \"unsure\": [], \"notes\": \"Range from Legal Values; condition from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 4,
+    "output": 373,
+    "cache_read": 3498,
+    "cache_creation": 2219
+   },
+   "cost_usd": 0.012963800000000001,
+   "seconds": 490.4,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 32}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"param\": {\"name\": \"TDATA3_IMPLEMENTED\", \"equal\": true}}]}, \"evidence\": {\"schema\": \"range(0,32)\", \"definedBy\": \"Sdtrig and TDATA3_IMPLEMENTED = true\"}, \"unsure\": [], \"notes\": \"Range from Legal Values; condition from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 203,
+    "cache_read": 1749,
+    "cache_creation": 1309
+   },
+   "cost_usd": 0.007444900000000001,
+   "seconds": 4.1,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

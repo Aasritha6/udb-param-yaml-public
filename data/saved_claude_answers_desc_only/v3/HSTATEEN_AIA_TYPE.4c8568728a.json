@@ -1,0 +1,36 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Ssaia"
+    },
+    {
+     "name": "H"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "high",
+ "notes": "Follows the HSTATEEN_IMSIC_TYPE pattern: an AIA-related hstateen0 bit that needs Ssaia, H and Ssstateen.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.038164000000000003,
+  "duration_ms": 3198,
+  "effort": "high",
+  "seconds": 5.2,
+  "attempts": 1
+ }
+}

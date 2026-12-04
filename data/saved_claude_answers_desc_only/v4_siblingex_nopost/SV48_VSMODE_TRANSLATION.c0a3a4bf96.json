@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "VSXLEN",
+     "includes": 64
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Same family as the boolean SV39X4/SV48X4 parameters, which depend on H and a 64-bit XLEN; VS-stage Sv48 needs VSXLEN of 64, but UDB may tie it to SXLEN instead.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 358,
+   "cache_read": 3832,
+   "cache_creation": 599
+  },
+  "cost_usd": 0.012726,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8490,
+  "seconds": 10.9,
+  "attempts": 1
+ }
+}

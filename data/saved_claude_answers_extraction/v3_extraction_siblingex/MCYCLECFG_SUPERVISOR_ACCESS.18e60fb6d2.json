@@ -1,0 +1,24 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Smcntrpmf"
+    },
+    {
+     "name": "Smcdeleg"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Supervisor access only with Smcdeleg/Ssccfg; yes/no.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

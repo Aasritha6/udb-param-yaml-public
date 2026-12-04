@@ -1,0 +1,20 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "$ref": "schema_defs.json#/$defs/uint64"
+  }
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Set of platform-specific event IDs for mhpmevent; shape and extension guessed from HPM family.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

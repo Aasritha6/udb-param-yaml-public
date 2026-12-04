@@ -1,0 +1,102 @@
+{
+ "name": "SDTRIG_TEXTRA_MHSELECT_VMID_MATCH",
+ "cells_sha": "adc598d57fdc",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T09:01:19",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 14,
+  "output": 646,
+  "cache_read": 12243,
+  "cache_creation": 7132
+ },
+ "cost_usd": 0.03624,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 619
+   },
+   "cost_usd": 0.0030648999999999997,
+   "seconds": 4.0,
+   "message_sha": "9d6fd6bb8ada"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}\n```\n\nLet me verify the names I need before drafting the answer.\n\n\n<br>\n\n\n{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 89,
+    "cache_read": 1749,
+    "cache_creation": 798
+   },
+   "cost_usd": 0.0042609,
+   "seconds": 3.3,
+   "message_sha": "e81de11249a3"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 30,
+    "cache_read": 1749,
+    "cache_creation": 958
+   },
+   "cost_usd": 0.0043108999999999995,
+   "seconds": 2.8,
+   "message_sha": "1ec161e18c5c"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"H\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 25,
+    "cache_read": 1749,
+    "cache_creation": 1037
+   },
+   "cost_usd": 0.0045769,
+   "seconds": 3.6,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"TDATA3\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 28,
+    "cache_read": 1749,
+    "cache_creation": 1106
+   },
+   "cost_usd": 0.0048829,
+   "seconds": 2.8,
+   "message_sha": "8f4ee3bf0784"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"extension\": {\"name\": \"H\"}}, {\"param\": {\"name\": \"TDATA3_IMPLEMENTED\", \"equal\": true}}]}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and H and TDATA3_IMPLEMENTED = true\"}, \"unsure\": [], \"notes\": \"Boolean param defined by Sdtrig, H and TDATA3_IMPLEMENTED.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 216,
+    "cache_read": 1749,
+    "cache_creation": 1184
+   },
+   "cost_usd": 0.0070749,
+   "seconds": 4.2,
+   "message_sha": "020f8658a106"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"extension\": {\"name\": \"H\"}}, {\"param\": {\"name\": \"TDATA3_IMPLEMENTED\", \"equal\": true}}]}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and H and TDATA3_IMPLEMENTED = true\"}, \"unsure\": [], \"notes\": \"Boolean param defined by Sdtrig, H and TDATA3_IMPLEMENTED.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 217,
+    "cache_read": 1749,
+    "cache_creation": 1430
+   },
+   "cost_usd": 0.0080689,
+   "seconds": 4.1,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

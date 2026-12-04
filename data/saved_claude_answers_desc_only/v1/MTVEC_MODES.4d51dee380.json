@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Schema is a list of the supported modes (0 and/or 1) built from the description; the row names no extension, so the baseline I is kept, though mtvec suggests Sm.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.014704199999999997,
+  "duration_ms": 5318,
+  "effort": "high",
+  "seconds": 8.1,
+  "attempts": 1
+ }
+}

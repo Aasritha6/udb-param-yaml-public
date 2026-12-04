@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zkr"
+  }
+ },
+ "confidence": "low",
+ "notes": "Whether reserved/custom seed bits are zero; Zkr.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

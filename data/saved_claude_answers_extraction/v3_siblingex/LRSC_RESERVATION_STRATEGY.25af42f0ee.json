@@ -1,0 +1,23 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "reserve exactly enough to cover the access",
+   "reserve naturally-aligned 64-byte region",
+   "reserve naturally-aligned 128-byte region",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zalrsc"
+  }
+ },
+ "confidence": "low",
+ "notes": "Choice between reservation-set strategies; the description does not name the values.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

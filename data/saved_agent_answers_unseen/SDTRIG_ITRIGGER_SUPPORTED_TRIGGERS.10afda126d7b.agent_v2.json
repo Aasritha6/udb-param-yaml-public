@@ -1,0 +1,90 @@
+{
+ "name": "SDTRIG_ITRIGGER_SUPPORTED_TRIGGERS",
+ "cells_sha": "10afda126d7b",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T09:00:16",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 1590,
+  "cache_read": 10494,
+  "cache_creation": 6803
+ },
+ "cost_usd": 0.044185,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 34,
+    "cache_read": 1749,
+    "cache_creation": 617
+   },
+   "cost_usd": 0.0029869000000000002,
+   "seconds": 3.7,
+   "message_sha": "621f56e55013"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Sdtrig</parameter>\n</invoke>\n\n\n\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Sdtrig</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 262,
+    "cache_read": 1749,
+    "cache_creation": 768
+   },
+   "cost_usd": 0.0058709,
+   "seconds": 4.7,
+   "message_sha": "9f33d3b6345b"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 30,
+    "cache_read": 1749,
+    "cache_creation": 923
+   },
+   "cost_usd": 0.0041709,
+   "seconds": 3.3,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, not a number in the cells, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans defined by Sdtrig.\"}</parameter>\n</invoke>\n\n<invoke name=\"submit\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, not a number in the cells, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans defined by Sdtrig.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 681,
+    "cache_read": 1749,
+    "cache_creation": 1002
+   },
+   "cost_usd": 0.0109969,
+   "seconds": 7.1,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, not a number in the cells, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans defined by Sdtrig.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 246,
+    "cache_read": 1749,
+    "cache_creation": 1593
+   },
+   "cost_usd": 0.0090109,
+   "seconds": 4.1,
+   "message_sha": "fa35f7fb2dab"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: no cell says 'array' or gives a length. The length is the named parameter SDTRIG_NUM_TRIGGERS, not a number, so I left the schema null.\"], \"notes\": \"definedBy is Sdtrig from the Conditions cell; schema is null because no cell states an array type or size.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 337,
+    "cache_read": 1749,
+    "cache_creation": 1900
+   },
+   "cost_usd": 0.0111489,
+   "seconds": 3.6,
+   "message_sha": "a43b24cade82"
+  }
+ ]
+}

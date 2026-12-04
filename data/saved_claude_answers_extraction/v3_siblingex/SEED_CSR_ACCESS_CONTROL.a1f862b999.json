@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zkr"
+  }
+ },
+ "confidence": "low",
+ "notes": "seed CSR comes from Zkr; description gives no named options so boolean.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

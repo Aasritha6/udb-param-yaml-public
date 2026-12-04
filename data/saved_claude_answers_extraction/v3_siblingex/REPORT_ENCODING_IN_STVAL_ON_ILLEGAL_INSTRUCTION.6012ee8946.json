@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "high",
+ "notes": "Optional stval reporting is a yes/no choice like the REPORT_VA_IN_STVAL_* family under S.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "Whether the misa CSR is implemented; misa is an M-mode CSR.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

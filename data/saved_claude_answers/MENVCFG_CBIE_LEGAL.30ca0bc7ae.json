@@ -1,0 +1,28 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "00",
+   "01",
+   "11"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zicbom"
+    },
+    {
+     "name": "Sm"
+    }
+   ]
+  }
+ },
+ "confidence": "high",
+ "notes": "Both Zicbom and Sm must be supported per the condition, so allOf is used.",
+ "_meta": {
+  "cells_sha": "27c717403f63",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

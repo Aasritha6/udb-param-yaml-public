@@ -1,0 +1,19 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+$schema: param_schema.json#
+kind: parameter
+name: REPORT_ENCODING_IN_MTVAL_ON_ILLEGAL_INSTRUCTION
+long_name: |
+  Whether or not the faulting instruction encoding is written into `mtval` on an Illegal Instruction exception
+description: |
+  When true, `mtval` is written with the encoding of an instruction causing an IllegalInstruction exception.
+
+  When false, `mtval` is written with 0 when an IllegalInstruction exception occurs.
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: Sm
+```

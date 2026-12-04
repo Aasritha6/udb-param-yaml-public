@@ -1,0 +1,30 @@
+```yaml
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: HPM_COUNTER4_WIDTH
+long_name: Width of the hpmcounter4 performance counter
+description: |
+  Number of implemented bits in the `mhpmcounter4` counter, which is also
+  visible as `hpmcounter4` (and `hpmcounter4h` when MXLEN is 32).
+
+  Bits above the implemented width are read-only zero. Writes to the
+  unimplemented upper bits are ignored.
+
+  Only meaningful when HPM_COUNTER_EN[4] is true. When the counter is not
+  implemented, the entire register is read-only zero.
+schema:
+  type: integer
+  minimum: 1
+  maximum: 64
+definedBy:
+  extension:
+    name: Smhpm
+requirements:
+  idl(): |
+    !HPM_COUNTER_EN[4] -> (HPM_COUNTER4_WIDTH == 64);
+  reason: |
+    When hpmcounter4 is not implemented, the width parameter has no effect.
+    It is fixed to the default of 64.
+```

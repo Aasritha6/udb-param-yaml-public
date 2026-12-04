@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "SXLEN",
+     "includes": 64
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Sv57x4 is the H-extension G-stage mode, defined only for 64-bit HS-mode, so I assumed an SXLEN-includes-64 condition by analogy with the VS-stage examples.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.011986400000000001,
+  "duration_ms": 10618,
+  "effort": "high",
+  "seconds": 14.1,
+  "attempts": 1
+ }
+}

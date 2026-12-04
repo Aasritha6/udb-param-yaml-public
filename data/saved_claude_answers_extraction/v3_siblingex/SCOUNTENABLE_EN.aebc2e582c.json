@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "minItems": 32,
+  "maxItems": 32
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "low",
+ "notes": "Per-counter enable bits of scounteren, any of which may be read-only zero, written as 32 booleans like HPM_COUNTER_EN.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

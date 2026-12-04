@@ -1,0 +1,90 @@
+{
+ "name": "SDTRIG_VS_WRITABLE",
+ "cells_sha": "e35bb66754de",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:16:14",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 567,
+  "cache_read": 10494,
+  "cache_creation": 5973
+ },
+ "cost_usd": 0.030635,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 629
+   },
+   "cost_usd": 0.0031049,
+   "seconds": 3.2,
+   "message_sha": "570dc1eb5f3a"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}\n```\n\n\n<br>",
+   "tokens": {
+    "input": 2,
+    "output": 40,
+    "cache_read": 1749,
+    "cache_creation": 834
+   },
+   "cost_usd": 0.0039149,
+   "seconds": 3.3,
+   "message_sha": "d9bab6abd2a7"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"H\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 43,
+    "cache_read": 1749,
+    "cache_creation": 919
+   },
+   "cost_usd": 0.0042849,
+   "seconds": 2.8,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Sdtrig\"}, {\"name\": \"H\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and H supported\"}, \"unsure\": [], \"notes\": \"Boolean schema; defined by Sdtrig and H.\"}}}}",
+   "tokens": {
+    "input": 2,
+    "output": 148,
+    "cache_read": 1749,
+    "cache_creation": 988
+   },
+   "cost_usd": 0.0056109,
+   "seconds": 4.1,
+   "message_sha": "8f4ee3bf0784"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Sdtrig\"}, {\"name\": \"H\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and H supported\"}, \"unsure\": [], \"notes\": \"Boolean schema; defined by Sdtrig and H.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 147,
+    "cache_read": 1749,
+    "cache_creation": 1213
+   },
+   "cost_usd": 0.0065009,
+   "seconds": 4.3,
+   "message_sha": "d9e63216dd82"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Sdtrig\"}, {\"name\": \"H\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and H supported\"}, \"unsure\": [], \"notes\": \"Boolean schema; defined by Sdtrig and H.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 148,
+    "cache_read": 1749,
+    "cache_creation": 1390
+   },
+   "cost_usd": 0.0072189,
+   "seconds": 4.1,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

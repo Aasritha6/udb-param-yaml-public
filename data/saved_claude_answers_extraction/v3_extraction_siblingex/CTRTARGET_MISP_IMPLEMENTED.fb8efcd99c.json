@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Optional MISP bit implemented or read-only 0.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

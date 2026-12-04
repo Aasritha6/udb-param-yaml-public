@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Ssstateen"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Uses the same rw/read-only-0/read-only-1 enum as the stateen family; the C bit covers custom state, so no other extension owns the field and only the sstateen0 CSR's extension applies.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 300,
+   "cache_read": 0,
+   "cache_creation": 4366
+  },
+  "cost_usd": 0.040936,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7167,
+  "seconds": 9.8,
+  "attempts": 1
+ }
+}

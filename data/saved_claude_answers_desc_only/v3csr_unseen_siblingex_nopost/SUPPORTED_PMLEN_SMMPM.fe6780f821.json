@@ -1,0 +1,43 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    7,
+    16
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 3,
+  "uniqueItems": true,
+  "contains": {
+   "const": 0
+  }
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smmpm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a set of PMLEN values from {0, 7, 16} that must include 0; it is defined by Smmpm, which owns mseccfg.PMM.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 259,
+   "cache_read": 0,
+   "cache_creation": 4213
+  },
+  "cost_usd": 0.038892,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7983,
+  "seconds": 11.3,
+  "attempts": 1
+ }
+}

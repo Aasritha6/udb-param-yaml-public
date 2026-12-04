@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Granularity read as a size in bytes; values not given by the description, extension from the misaligned-access family (Sm).",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "additive_identity",
+   "copy"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "low",
+ "notes": "Vector parameter; description gives no values, so shape follows the VFREDUSUM *_FINAL_NODE_ELEMENT_BEHAVIOR example.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

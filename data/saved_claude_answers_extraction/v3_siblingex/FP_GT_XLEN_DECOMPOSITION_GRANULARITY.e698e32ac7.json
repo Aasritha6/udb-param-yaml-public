@@ -1,0 +1,23 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   1,
+   2,
+   4,
+   8
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "D"
+  }
+ },
+ "confidence": "low",
+ "notes": "Granularity in bytes guessed; description gives no values.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

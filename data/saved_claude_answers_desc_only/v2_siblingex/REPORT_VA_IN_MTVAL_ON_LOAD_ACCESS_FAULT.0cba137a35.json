@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as REPORT_VA_IN_MTVAL_ON_STORE_AMO_ACCESS_FAULT, so it is a boolean defined by Sm.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.032175999999999996,
+  "duration_ms": 7703,
+  "effort": "high",
+  "seconds": 10.6,
+  "attempts": 1
+ }
+}

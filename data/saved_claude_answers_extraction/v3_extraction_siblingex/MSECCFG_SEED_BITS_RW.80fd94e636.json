@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sm",
+     "version": ">= 1.12"
+    },
+    {
+     "name": "Zkr"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Whether mseccfg.[s,u]seed are read-only zero; follows SSEED/USEED_READ_ONLY_ZERO.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

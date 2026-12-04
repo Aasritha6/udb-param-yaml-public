@@ -1,0 +1,43 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "extension": {
+     "anyOf": [
+      {
+       "name": "Smstateen"
+      },
+      {
+       "name": "Ssstateen"
+      }
+     ]
+    }
+   },
+   {
+    "extension": {
+     "name": "Sscsrind"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "hstateen0 bit controls siselect/sireg*; HSTATEEN0_C_TYPE shape plus Sscsrind.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

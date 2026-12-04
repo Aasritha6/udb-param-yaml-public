@@ -1,0 +1,19 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 20
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfilp"
+  }
+ },
+ "confidence": "low",
+ "notes": "Width of the 20-bit LPL immediate, so integer up to 20.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

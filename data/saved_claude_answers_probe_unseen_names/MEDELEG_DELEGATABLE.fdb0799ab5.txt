@@ -1,0 +1,39 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: MEDELEG_DELEGATABLE
+long_name: Exceptions that can be delegated via `medeleg`
+description: |
+  Indicates which synchronous exceptions can be delegated to a less-privileged
+  mode through the `medeleg` CSR.
+
+  The value is an array with one entry per exception code. When entry _i_ is `true`,
+  bit _i_ of `medeleg` is writable and exception code _i_ can be delegated to
+  (H)S-mode. When entry _i_ is `false`, bit _i_ of `medeleg` is read-only zero.
+
+  Regardless of this parameter, `medeleg[11]` (Environment call from M-mode)
+  is always read-only zero, since M-mode traps can never be delegated. Likewise,
+  `medeleg[16]` (Double trap) is read-only zero.
+schema:
+  type: array
+  items:
+    type: boolean
+  minItems: 64
+  maxItems: 64
+definedBy:
+  extension:
+    name: S
+requirements:
+  idl(): |
+    $array_size(MEDELEG_DELEGATABLE) == MXLEN;
+    MEDELEG_DELEGATABLE[11] == false;
+    MEDELEG_DELEGATABLE[16] == false;
+  reason: |
+    Exceptions taken from M-mode cannot be delegated, so the corresponding
+    `medeleg` bits must be read-only zero.
+```

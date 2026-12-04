@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "minItems": 32,
+  "maxItems": 32
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a per-counter boolean array (32 entries) like HPM_COUNTER_EN, tied to the S-mode CSR scounteren.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.010823600000000001,
+  "duration_ms": 7908,
+  "effort": "high",
+  "seconds": 10.4,
+  "attempts": 1
+ }
+}

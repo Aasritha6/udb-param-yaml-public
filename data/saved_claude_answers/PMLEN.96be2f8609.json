@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   0,
+   7,
+   16
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Legal values are exactly {0, 7, 16} per the current standard, but the 'current standard' qualifier suggests the set may expand in future revisions.",
+ "_meta": {
+  "cells_sha": "09590c37b7f5",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

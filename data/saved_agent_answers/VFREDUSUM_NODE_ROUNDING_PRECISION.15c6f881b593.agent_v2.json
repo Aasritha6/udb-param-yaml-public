@@ -1,0 +1,42 @@
+{
+ "name": "VFREDUSUM_NODE_ROUNDING_PRECISION",
+ "cells_sha": "15c6f881b593",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:54:25",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 6,
+  "output": 269,
+  "cache_read": 5247,
+  "cache_creation": 2049
+ },
+ "cost_usd": 0.011423,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 28,
+    "cache_read": 1749,
+    "cache_creation": 614
+   },
+   "cost_usd": 0.0029148999999999998,
+   "seconds": 3.3,
+   "message_sha": "9b7fe0b80675"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": null, \"evidence\": {\"schema\": \"\", \"definedBy\": \"\"}, \"unsure\": [\"schema: the Description cell only says 'change name to PARAM_19'; Legal Values is empty, so no type or values are given\", \"definedBy: Conditions and Normative Rule Tag are empty and the Description names no extension\"], \"notes\": \"The row has no usable schema or extension information, so both fields are null.\"}}}",
+   "tokens": {
+    "input": 4,
+    "output": 241,
+    "cache_read": 3498,
+    "cache_creation": 1435
+   },
+   "cost_usd": 0.0085078,
+   "seconds": 476.0,
+   "message_sha": "126e3345d4f2"
+  }
+ ]
+}

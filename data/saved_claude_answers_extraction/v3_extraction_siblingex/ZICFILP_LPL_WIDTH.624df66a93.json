@@ -1,0 +1,19 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 20
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfilp"
+  }
+ },
+ "confidence": "low",
+ "notes": "Width of the landing-pad label, at most 20 bits per description.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

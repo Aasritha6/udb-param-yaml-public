@@ -1,0 +1,126 @@
+{
+ "name": "MSTATEEN0_P1P13_TYPE",
+ "cells_sha": "c46d1be36983",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:13:20",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 18,
+  "output": 1474,
+  "cache_read": 15741,
+  "cache_creation": 11001
+ },
+ "cost_usd": 0.060354,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 631
+   },
+   "cost_usd": 0.0031129,
+   "seconds": 3.7,
+   "message_sha": "8f0f4dab4418"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">H</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 169,
+    "cache_read": 1749,
+    "cache_creation": 936
+   },
+   "cost_usd": 0.0056129,
+   "seconds": 4.5,
+   "message_sha": "5e9c48ba28d5"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"H\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 25,
+    "cache_read": 1749,
+    "cache_creation": 1048
+   },
+   "cost_usd": 0.004620900000000001,
+   "seconds": 3.8,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Smstateen\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 1117
+   },
+   "cost_usd": 0.004936899999999999,
+   "seconds": 3.6,
+   "message_sha": "8f4ee3bf0784"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"SXLEN\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 84,
+    "cache_read": 1749,
+    "cache_creation": 1194
+   },
+   "cost_usd": 0.0057948999999999995,
+   "seconds": 2.8,
+   "message_sha": "3995ab2e5a0b"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">S</parameter>\n</invoke>\n</invoke>\n```json\n{\"tool\": \"is_extension\", \"args\": {\"name\": \"S\"}}\n```\n\nWait, I must reply with exactly one JSON object.\n\n{\"tool\": \"is_extension\", \"args\": {\"name\": \"S\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 399,
+    "cache_read": 1749,
+    "cache_creation": 1270
+   },
+   "cost_usd": 0.009248900000000001,
+   "seconds": 6.1,
+   "message_sha": "5a6c5145cd03"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"S\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 25,
+    "cache_read": 1749,
+    "cache_creation": 1459
+   },
+   "cost_usd": 0.0062649,
+   "seconds": 3.6,
+   "message_sha": "467dd1f6f1ac"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"string\", \"enum\": [\"rw\", \"read-only-0\", \"read-only-1\"]}, \"definedBy\": {\"allOf\": [{\"param\": {\"name\": \"SXLEN\", \"includes\": 32}}, {\"extension\": {\"name\": \"H\"}}, {\"extension\": {\"name\": \"Smstateen\"}}, {\"extension\": {\"name\": \"S\", \"version\": \">= 1.13\"}}]}, \"evidence\": {\"schema\": \"Enum of [rw, read-only-0, read-only-1]\", \"definedBy\": \"SXLEN includes 32 and H and Smstateen and S >= 1.13\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; definedBy from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 441,
+    "cache_read": 1749,
+    "cache_creation": 1528
+   },
+   "cost_usd": 0.0107009,
+   "seconds": 5.6,
+   "message_sha": "17b8b88f8348"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"string\", \"enum\": [\"rw\", \"read-only-0\", \"read-only-1\"]}, \"definedBy\": {\"allOf\": [{\"param\": {\"name\": \"SXLEN\", \"includes\": 32}}, {\"extension\": {\"name\": \"H\"}}, {\"extension\": {\"name\": \"Smstateen\"}}, {\"extension\": {\"name\": \"S\", \"version\": \">= 1.13\"}}]}, \"evidence\": {\"schema\": \"Enum of [rw, read-only-0, read-only-1]\", \"definedBy\": \"SXLEN includes 32 and H and Smstateen and S >= 1.13\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; definedBy from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 261,
+    "cache_read": 1749,
+    "cache_creation": 1818
+   },
+   "cost_usd": 0.0100609,
+   "seconds": 4.4,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

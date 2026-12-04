@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "enum": [
+    32,
+    64
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "medium",
+ "notes": "I modeled this on the SXLEN array convention, where the list holds the XLENs VU-mode supports. H comes from the resolved rule tag, and the VSXLEN dependency is left as a constraint rather than a definedBy condition.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 345,
+   "cache_read": 0,
+   "cache_creation": 4267
+  },
+  "cost_usd": 0.041044,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 12224,
+  "seconds": 15.1,
+  "attempts": 1,
+  "cells_sha": "fe6b5cf3af74",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

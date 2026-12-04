@@ -1,0 +1,42 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "includes": true,
+     "reason": "HPM_COUNTER28_WIDTH exists only when HPM_COUNTER_EN[28] is true"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Integer width up to 64 bits under Sm, gated on HPM_COUNTER_EN[28]; the grammar has no indexed-element check, so the param condition is approximate.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 210,
+   "cache_read": 4633,
+   "cache_creation": 648
+  },
+  "cost_usd": 0.010319,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7004,
+  "seconds": 9.4,
+  "attempts": 1
+ }
+}

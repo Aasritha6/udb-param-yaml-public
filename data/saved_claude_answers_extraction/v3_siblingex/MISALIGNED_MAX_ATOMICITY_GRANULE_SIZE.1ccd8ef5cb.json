@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   0,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Size in bytes of the misaligned atomicity granule; range not given.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

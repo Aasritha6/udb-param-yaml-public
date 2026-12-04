@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    32,
+    64
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Another file tests SXLEN with includes 32, so it is a set of supported XLEN values; S-mode parameter.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

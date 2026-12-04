@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always zero",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same htinst/mtinst family as TINST_VALUE_ON_VIRTUAL_INSTRUCTION, with the same two listed values, defined by H.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0082782,
+  "duration_ms": 6681,
+  "effort": "high",
+  "seconds": 9.2,
+  "attempts": 1
+ }
+}

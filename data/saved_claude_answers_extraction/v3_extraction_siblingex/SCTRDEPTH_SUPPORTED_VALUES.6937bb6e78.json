@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    16,
+    32,
+    64,
+    128,
+    256
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 5,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as SCTRDEPTH_DEPTH_LEGAL_VALUES.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

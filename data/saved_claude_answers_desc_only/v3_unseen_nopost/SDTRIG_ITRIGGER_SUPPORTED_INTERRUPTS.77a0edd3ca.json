@@ -1,0 +1,37 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 63
+  },
+  "minItems": 0,
+  "maxItems": 64,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "low",
+ "notes": "Modelled as a unique set of interrupt codes, each limited to a bit index of the XLEN-wide itrigger.tdata2 (0-63), defined by Sdtrig.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 251,
+   "cache_read": 0,
+   "cache_creation": 3890
+  },
+  "cost_usd": 0.036148,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 3181,
+  "seconds": 5.4,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "reserve naturally-aligned 64-byte region",
+   "reserve naturally-aligned 128-byte region",
+   "reserve exactly enough to cover the access",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zalrsc"
+  }
+ },
+ "confidence": "high",
+ "notes": "String enum of the four named strategies, scoped to Zalrsc like the sibling LRSC_* parameters.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.035676,
+  "duration_ms": 3140,
+  "effort": "high",
+  "seconds": 6.4,
+  "attempts": 1
+ }
+}

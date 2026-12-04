@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as the REPORT_*_IN_VSTVAL_* booleans, which are defined by H, and it mirrors the S-mode stval counterpart.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 105,
+   "cache_read": 0,
+   "cache_creation": 4465
+  },
+  "cost_usd": 0.037828,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6094,
+  "seconds": 8.0,
+  "attempts": 1
+ }
+}

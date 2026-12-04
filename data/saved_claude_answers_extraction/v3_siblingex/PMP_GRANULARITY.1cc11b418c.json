@@ -1,0 +1,20 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 2,
+  "maximum": 66
+ },
+ "definedBy": {
+  "param": {
+   "name": "NUM_PMP_ENTRIES",
+   "greaterThan": 0
+  }
+ },
+ "confidence": "low",
+ "notes": "Granularity as log2 bytes with minimum 4 bytes (2); upper bound guessed; definedBy follows the PMP family.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

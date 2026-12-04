@@ -1,0 +1,28 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "read-only-1",
+   "writable",
+   "copy"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zcmt"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Enum values normalized to lowercase/shortened forms consistent with UDB style; the three options map cleanly to the three legal values listed.",
+ "_meta": {
+  "cells_sha": "3c6ee44dab1a",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

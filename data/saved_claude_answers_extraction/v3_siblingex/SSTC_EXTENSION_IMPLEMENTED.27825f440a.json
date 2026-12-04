@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sstc"
+  }
+ },
+ "confidence": "low",
+ "notes": "Implemented flag for the Sstc stimecmp/vstimecmp CSRs.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

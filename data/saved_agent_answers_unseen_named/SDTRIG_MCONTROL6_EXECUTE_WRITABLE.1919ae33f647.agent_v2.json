@@ -1,0 +1,90 @@
+{
+ "name": "SDTRIG_MCONTROL6_EXECUTE_WRITABLE",
+ "cells_sha": "1919ae33f647",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:14:00",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 647,
+  "cache_read": 10494,
+  "cache_creation": 6367
+ },
+ "cost_usd": 0.033011,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 641
+   },
+   "cost_usd": 0.0031528999999999997,
+   "seconds": 3.3,
+   "message_sha": "cadcf65039c5"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}\n```\n\n\n{\"tool\": \"find_params\", \"args\": {\"text\": \"SDTRIG_MCONTROL6_SUPPORTED_TRIGGERS\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 90,
+    "cache_read": 1749,
+    "cache_creation": 871
+   },
+   "cost_usd": 0.0045629,
+   "seconds": 3.8,
+   "message_sha": "e4314403d26f"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 30,
+    "cache_read": 1749,
+    "cache_creation": 1034
+   },
+   "cost_usd": 0.0046149,
+   "seconds": 3.3,
+   "message_sha": "1ec161e18c5c"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"SDTRIG_MCONTROL6_SUPPORTED_TRIGGERS\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 53,
+    "cache_read": 1749,
+    "cache_creation": 1113
+   },
+   "cost_usd": 0.0051609,
+   "seconds": 4.5,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"param\": {\"name\": \"SDTRIG_MCONTROL6_SUPPORTED_TRIGGERS\", \"includes\": true}}]}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and SDTRIG_MCONTROL6_SUPPORTED_TRIGGERS includes true\"}, \"unsure\": [], \"notes\": \"Boolean schema; definedBy from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 216,
+    "cache_read": 1749,
+    "cache_creation": 1231
+   },
+   "cost_usd": 0.007262900000000001,
+   "seconds": 3.8,
+   "message_sha": "451b42a6853b"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"param\": {\"name\": \"SDTRIG_MCONTROL6_SUPPORTED_TRIGGERS\", \"includes\": true}}]}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and SDTRIG_MCONTROL6_SUPPORTED_TRIGGERS includes true\"}, \"unsure\": [], \"notes\": \"Boolean schema; definedBy from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 217,
+    "cache_read": 1749,
+    "cache_creation": 1477
+   },
+   "cost_usd": 0.008256900000000001,
+   "seconds": 4.2,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

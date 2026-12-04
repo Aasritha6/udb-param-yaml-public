@@ -13,4 +13,8 @@ The sheet (`../SHEET.xlsx`), the UDB checkout (`../riscv-unified-db`) and the me
 the sheet is shared and changes often, and UDB is its own git repository.
 - `unseen_names.txt` — 88 parameters added to UDB after 2026-07-01 (scripts/find_unseen_params.py): the unseen test set. Totals only; never write a rule from it.
 
-Not in this public copy: the saved Claude/agent answers and the extracted-parameter input (they hold sheet text and others' data). `--llm cached` and the steps that replay them need those folders; `--llm off` (the default) needs nothing.
+Saved real AI answers kept here, so the AI part replays with no API key and no cost (`--llm cached`):
+- `saved_claude_answers/`, `saved_claude_answers_v3_sheet/` — the Claude step behind the hybrid (`--llm-policy fill-gaps`, the default policy).
+- `saved_agent_answers/` — the AI agent writer on the 32 rows (`scripts/agent_writer.py --llm cached`); `saved_agent_answers_unseen*/` — its memory test (name hidden vs shown).
+
+Not in this public copy: saved answers for the Candidates tab and long-name/triage side experiments (they hold sheet text).

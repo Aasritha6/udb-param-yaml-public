@@ -1,0 +1,42 @@
+{
+ "name": "HENVCFG_CBIE_LEGAL",
+ "cells_sha": "c3e24b5e7765",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:45:41",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 4,
+  "output": 447,
+  "cache_read": 3498,
+  "cache_creation": 1347
+ },
+ "cost_usd": 0.010216,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 37,
+    "cache_read": 1749,
+    "cache_creation": 616
+   },
+   "cost_usd": 0.0030128999999999998,
+   "seconds": 3.1,
+   "message_sha": "64f623ce9e9c"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">H</parameter>\n</invoke>\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Zicbom</parameter>\n</invoke>\n\n\n\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": null, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Zicbom\"}, {\"name\": \"H\"}]}}, \"evidence\": {\"schema\": \"subset of SENVCFG_CBIE_LEGAL and H supported\", \"definedBy\": \"Zicbom and H supported\"}, \"unsure\": [\"schema: 'subset of SENVCFG_CBIE_LEGAL' gives no values\"], \"notes\": \"definedBy from Conditions; schema left null.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 410,
+    "cache_read": 1749,
+    "cache_creation": 731
+   },
+   "cost_usd": 0.0072029,
+   "seconds": 3.4,
+   "message_sha": "cbdc07f9b9bb"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Set of supported mtvec modes (0 direct, 1 vectored); MTVEC_BASE_ALIGNMENT_VECTORED tests includes 1.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

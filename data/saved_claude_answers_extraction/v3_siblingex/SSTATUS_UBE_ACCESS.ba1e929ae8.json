@@ -1,0 +1,24 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "S"
+    },
+    {
+     "name": "U"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Yes/no choice whether sstatus.UBE is read-only; tied to S and U modes.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

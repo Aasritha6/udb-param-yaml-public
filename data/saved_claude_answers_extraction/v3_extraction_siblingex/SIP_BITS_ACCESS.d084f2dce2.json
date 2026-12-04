@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "minItems": 64,
+  "maxItems": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "low",
+ "notes": "Per-bit writable flag for sip, shaped like MIDELEG_DELEGATABLE.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

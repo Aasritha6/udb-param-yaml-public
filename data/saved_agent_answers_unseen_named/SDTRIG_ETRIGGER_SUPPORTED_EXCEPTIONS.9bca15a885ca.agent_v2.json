@@ -1,0 +1,90 @@
+{
+ "name": "SDTRIG_ETRIGGER_SUPPORTED_EXCEPTIONS",
+ "cells_sha": "9bca15a885ca",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:13:30",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 1205,
+  "cache_read": 10494,
+  "cache_creation": 6518
+ },
+ "cost_usd": 0.039195,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 34,
+    "cache_read": 1749,
+    "cache_creation": 643
+   },
+   "cost_usd": 0.0030909,
+   "seconds": 3.5,
+   "message_sha": "5363cd14289f"
+  },
+  {
+   "reply": "\n<invoke name=\"find_params\">\n<parameter name=\"args\">{\"text\": \"SDTRIG_ETRIGGER\"}</parameter>\n</invoke>\n<invoke name=\"is_extension\">\n<parameter name=\"args\">{\"name\": \"Sdtrig\"}</parameter>\n</invoke>\n\n\n\n<invoke name=\"find_params\">\n<parameter name=\"args\">{\"text\": \"SDTRIG_ETRIGGER\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 312,
+    "cache_read": 1749,
+    "cache_creation": 849
+   },
+   "cost_usd": 0.0066949,
+   "seconds": 5.0,
+   "message_sha": "17bf71cd0333"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"SDTRIG_ETRIGGER\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 37,
+    "cache_read": 1749,
+    "cache_creation": 1076
+   },
+   "cost_usd": 0.004852899999999999,
+   "seconds": 3.3,
+   "message_sha": "2cfc292d36e2"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 34,
+    "cache_read": 1749,
+    "cache_creation": 1145
+   },
+   "cost_usd": 0.0050989,
+   "seconds": 3.6,
+   "message_sha": "1702871f56ce"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n</invoke>\n```\n\nCorrection: I need to reply with one JSON object only.\n\n\n<invoke name=\"x\">\n</invoke>\n```\n\n\n<invoke name=\"y\">\n</invoke>\n```\n\nI apologize, that was malformed. Here is the correct call:\n\n{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"\", \"definedBy\": \"Sdtrig and SDTRIG_ETRIGGER_SUPPORTED_TRIGGERS includes true\"}, \"unsure\": [\"schema: no cell gives legal values or a type for the set of exception codes\", \"definedBy: parameter condition SDTRIG_ETRIGGER_SUPPORTED_TRIGGERS is not a name find_params returns, so it was left out\"], \"notes\": \"Only the Sdtrig extension is stated and verifiable; schema left null.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 553,
+    "cache_read": 1749,
+    "cache_creation": 1226
+   },
+   "cost_usd": 0.010612900000000001,
+   "seconds": 5.9,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"\", \"definedBy\": \"Sdtrig and SDTRIG_ETRIGGER_SUPPORTED_TRIGGERS includes true\"}, \"unsure\": [\"schema: no cell gives legal values or a type for the set of exception codes\", \"definedBy: parameter condition SDTRIG_ETRIGGER_SUPPORTED_TRIGGERS is not a name find_params returns, so it was left out\"], \"notes\": \"Only the Sdtrig extension is stated and verifiable; schema left null.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 235,
+    "cache_read": 1749,
+    "cache_creation": 1579
+   },
+   "cost_usd": 0.008844900000000001,
+   "seconds": 4.6,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

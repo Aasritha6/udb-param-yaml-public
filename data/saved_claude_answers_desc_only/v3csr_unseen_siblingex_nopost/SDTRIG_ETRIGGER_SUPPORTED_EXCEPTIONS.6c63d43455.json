@@ -1,0 +1,37 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 63
+  },
+  "minItems": 0,
+  "maxItems": 64,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Modeled as a unique set of exception codes covering the bits of etrigger.tdata2 (0-63), defined by Sdtrig, following the array shape of the UXLEN/VUXLEN set parameters.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 241,
+   "cache_read": 0,
+   "cache_creation": 4090
+  },
+  "cost_usd": 0.037548,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8916,
+  "seconds": 10.5,
+  "attempts": 1
+ }
+}

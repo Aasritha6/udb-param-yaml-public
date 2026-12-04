@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as REPORT_GPA_IN_TVAL_ON_STORE_AMO_GUEST_PAGE_FAULT: a boolean defined by H.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 109,
+   "cache_read": 3387,
+   "cache_creation": 792
+  },
+  "cost_usd": 0.009201,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7413,
+  "seconds": 10.1,
+  "attempts": 1
+ }
+}

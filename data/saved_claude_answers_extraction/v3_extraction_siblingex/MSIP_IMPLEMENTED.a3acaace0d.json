@@ -1,0 +1,24 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zicsr"
+    },
+    {
+     "name": "Sm"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Machine software interrupt implemented; follows MEI_INTR_IMPL.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

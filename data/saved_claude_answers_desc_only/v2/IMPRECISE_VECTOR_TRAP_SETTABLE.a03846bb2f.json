@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a yes/no choice about whether a privileged bit selects precise or imprecise vector traps; it is tied to the vector extension (Zvl32b) like the other vector trap parameters.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.032984,
+  "duration_ms": 3128,
+  "effort": "high",
+  "seconds": 6.1,
+  "attempts": 1
+ }
+}

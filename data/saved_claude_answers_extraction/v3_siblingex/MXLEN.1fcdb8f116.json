@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Description gives XLEN as either 32 or 64; M-mode width so Sm.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

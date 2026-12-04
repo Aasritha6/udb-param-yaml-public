@@ -1,0 +1,78 @@
+{
+ "name": "HEDELEG_IAM_WRITABLE",
+ "cells_sha": "3ccf36418c08",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:57:32",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 388,
+  "cache_read": 8745,
+  "cache_creation": 5112
+ },
+ "cost_usd": 0.025223,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 630
+   },
+   "cost_usd": 0.0031089,
+   "seconds": 4.7,
+   "message_sha": "354bf5dd5966"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"H\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 987
+   },
+   "cost_usd": 0.0044169,
+   "seconds": 5.7,
+   "message_sha": "9f8467ffb426"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Zca\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 27,
+    "cache_read": 1749,
+    "cache_creation": 1058
+   },
+   "cost_usd": 0.0046809,
+   "seconds": 4.4,
+   "message_sha": "8f4ee3bf0784"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"H\"}, {\"name\": \"Zca\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"H and Zca supported\"}, \"unsure\": [], \"notes\": \"Boolean from Legal Values; definedBy from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 145,
+    "cache_read": 1749,
+    "cache_creation": 1131
+   },
+   "cost_usd": 0.0061529,
+   "seconds": 4.6,
+   "message_sha": "11317b8547c3"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"H\"}, {\"name\": \"Zca\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"H and Zca supported\"}, \"unsure\": [], \"notes\": \"Boolean from Legal Values; definedBy from Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 146,
+    "cache_read": 1749,
+    "cache_creation": 1306
+   },
+   "cost_usd": 0.0068629,
+   "seconds": 3.3,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

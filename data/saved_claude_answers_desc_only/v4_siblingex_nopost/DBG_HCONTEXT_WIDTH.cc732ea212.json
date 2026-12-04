@@ -1,0 +1,49 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "allOf": [
+      {
+       "name": "Sdtrig"
+      },
+      {
+       "name": "H"
+      }
+     ]
+    }
+   },
+   {
+    "param": {
+     "name": "HCONTEXT_IMPLEMENTED",
+     "equal": true,
+     "reason": "The width only matters when the hcontext CSR exists."
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Width of hcontext, an Sdtrig+H CSR, modeled as an integer up to XLEN and gated on HCONTEXT_IMPLEMENTED, but the exact upper bound and param gating are guesses.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 563,
+   "cache_read": 0,
+   "cache_creation": 4227
+  },
+  "cost_usd": 0.045084,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 10052,
+  "seconds": 11.7,
+  "attempts": 1
+ }
+}

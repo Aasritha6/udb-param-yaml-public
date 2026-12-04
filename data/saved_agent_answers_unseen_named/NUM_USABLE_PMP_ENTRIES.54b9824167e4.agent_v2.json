@@ -1,0 +1,78 @@
+{
+ "name": "NUM_USABLE_PMP_ENTRIES",
+ "cells_sha": "54b9824167e4",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:13:14",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 882,
+  "cache_read": 8745,
+  "cache_creation": 5476
+ },
+ "cost_usd": 0.031619,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 632
+   },
+   "cost_usd": 0.0031168999999999997,
+   "seconds": 3.6,
+   "message_sha": "51cb7cbef9f0"
+  },
+  {
+   "reply": "\n<invoke name=\"find_params\">\n<parameter name=\"text\">NUM_PMP_ENTRIES</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 206,
+    "cache_read": 1749,
+    "cache_creation": 1024
+   },
+   "cost_usd": 0.006334899999999999,
+   "seconds": 4.4,
+   "message_sha": "b47dbf0b3634"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"NUM_PMP_ENTRIES\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 37,
+    "cache_read": 1749,
+    "cache_creation": 1148
+   },
+   "cost_usd": 0.0051408999999999995,
+   "seconds": 3.7,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 64}, \"definedBy\": {\"param\": {\"name\": \"NUM_PMP_ENTRIES\", \"greaterThan\": 0}}, \"evidence\": {\"schema\": \"range(0,64)\", \"definedBy\": \"NUM_PMP_ENTRIES > 0\"}, \"unsure\": [], \"notes\": \"Schema from Legal Values range; definedBy from the Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 423,
+    "cache_read": 1749,
+    "cache_creation": 1234
+   },
+   "cost_usd": 0.0093449,
+   "seconds": 5.8,
+   "message_sha": "4b8f02daf7ba"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 64}, \"definedBy\": {\"param\": {\"name\": \"NUM_PMP_ENTRIES\", \"greaterThan\": 0}}, \"evidence\": {\"schema\": \"range(0,64)\", \"definedBy\": \"NUM_PMP_ENTRIES > 0\"}, \"unsure\": [], \"notes\": \"Schema from Legal Values range; definedBy from the Conditions cell.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 175,
+    "cache_read": 1749,
+    "cache_creation": 1438
+   },
+   "cost_usd": 0.0076809,
+   "seconds": 4.3,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

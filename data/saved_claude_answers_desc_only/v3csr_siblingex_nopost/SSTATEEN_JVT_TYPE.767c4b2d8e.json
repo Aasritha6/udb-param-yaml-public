@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zcmt"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same string enum as the other *STATEEN_*_TYPE parameters; the JVT bit belongs to Zcmt and sstateen0 belongs to Ssstateen, though UDB may also list S or Smstateen.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 368,
+   "cache_read": 3591,
+   "cache_creation": 781
+  },
+  "cost_usd": 0.014334,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 4446,
+  "seconds": 7.0,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Parameter is defined by the H extension per the authoritative normative rule tag, with legal values 32 and 64.",
+ "_meta": {
+  "cells_sha": "fe6b5cf3af74",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

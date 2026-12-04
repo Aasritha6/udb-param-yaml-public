@@ -1,0 +1,66 @@
+{
+ "name": "MXLEN",
+ "cells_sha": "eff9e17381fa",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:56:15",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 128935,
+  "cache_read": 9386,
+  "cache_creation": 92931
+ },
+ "cost_usd": 1.662037,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\", \"Normative Rule Tag resolves to extension\"]}}\n```",
+   "tokens": {
+    "input": 6,
+    "output": 128073,
+    "cache_read": 4139,
+    "cache_creation": 89428
+   },
+   "cost_usd": 1.6388679,
+   "seconds": 572.9,
+   "message_sha": "e3b53e51e9cc"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"string\", \"enum\": [\"ro1\", \"ro2\"]}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"{ro1,ro2}\", \"definedBy\": \"Sm\"}, \"unsure\": [], \"notes\": \"WARL codes kept as written; definedBy from the rule tag resolution.\"}</parameter>\n</invoke>\n```\n\n\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"string\", \"enum\": [\"ro1\", \"ro2\"]}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"{ro1,ro2}\", \"definedBy\": \"Sm\"}, \"unsure\": [], \"notes\": \"WARL codes kept as written; definedBy from the rule tag resolution.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 573,
+    "cache_read": 1749,
+    "cache_creation": 851
+   },
+   "cost_usd": 0.0093129,
+   "seconds": 6.6,
+   "message_sha": "454125be17e0"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"string\", \"enum\": [\"ro1\", \"ro2\"]}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"{ro1,ro2}\", \"definedBy\": \"Sm\"}, \"unsure\": [], \"notes\": \"WARL codes kept as written; definedBy from the rule tag resolution.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 144,
+    "cache_read": 1749,
+    "cache_creation": 1239
+   },
+   "cost_usd": 0.006574900000000001,
+   "seconds": 3.5,
+   "message_sha": "406f639dd8d3"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"string\", \"enum\": [\"ro1\", \"ro2\"]}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"{ro1,ro2}\", \"definedBy\": \"Sm\"}, \"unsure\": [], \"notes\": \"WARL codes kept as written; definedBy from the rule tag resolution.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 145,
+    "cache_read": 1749,
+    "cache_creation": 1413
+   },
+   "cost_usd": 0.0072809,
+   "seconds": 3.6,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

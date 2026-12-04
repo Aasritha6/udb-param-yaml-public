@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "SXLEN",
+     "includes": 64
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Sv39x4 is a G-stage translation mode of the H extension that needs 64-bit HS-mode, so it follows the VS-stage pattern but is conditioned on SXLEN including 64.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0139064,
+  "duration_ms": 9323,
+  "effort": "high",
+  "seconds": 11.5,
+  "attempts": 1
+ }
+}

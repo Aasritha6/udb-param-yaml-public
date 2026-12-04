@@ -1,0 +1,18 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 4095
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sscsrind"
+  }
+ },
+ "confidence": "low",
+ "notes": "siselect is the S-level indirect CSR select (Sscsrind); maximum supported value at least 0xFFF.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

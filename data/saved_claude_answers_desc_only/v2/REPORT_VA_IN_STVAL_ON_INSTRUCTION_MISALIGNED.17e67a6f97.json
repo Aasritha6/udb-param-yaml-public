@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "high",
+ "notes": "Matches the stval REPORT_VA_* family: a boolean defined by the S extension.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.033167999999999996,
+  "duration_ms": 2941,
+  "effort": "high",
+  "seconds": 6.3,
+  "attempts": 1
+ }
+}

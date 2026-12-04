@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfiss"
+  }
+ },
+ "confidence": "low",
+ "notes": "Fixed address 0x011 is not a real choice; boolean shape guessed from examples.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

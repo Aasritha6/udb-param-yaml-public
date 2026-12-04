@@ -1,0 +1,19 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 63
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "GEILEN, same as NUM_EXTERNAL_GUEST_INTERRUPTS.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

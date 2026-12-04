@@ -1,0 +1,32 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   0,
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The value is 0 or a power of two; the upper bound of 128 is my best recollection, and Sm follows the sibling MISALIGNED_* parameters.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.037788,
+  "duration_ms": 9819,
+  "effort": "high",
+  "seconds": 12.3,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "name": "NUM_PMP_ENTRIES",
+ "cells_sha": "e82d870b1161",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:46:26",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 8,
+  "output": 688,
+  "cache_read": 6996,
+  "cache_creation": 3705
+ },
+ "cost_usd": 0.022416,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\", \"Normative Rule Tag resolves to extension\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 69,
+    "cache_read": 1749,
+    "cache_creation": 639
+   },
+   "cost_usd": 0.0034249,
+   "seconds": 2.1,
+   "message_sha": "9657b3e7e03c"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"answer\": {\"schema\": {\"type\": \"integer\", \"enum\": [0, 16, 64]}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"{0,16,64}\", \"definedBy\": \"Sm\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; extension from the Normative Rule Tag resolution.\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 138,
+    "cache_read": 1749,
+    "cache_creation": 827
+   },
+   "cost_usd": 0.0048669,
+   "seconds": 4.2,
+   "message_sha": "005a70cf2ac7"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"enum\": [0, 16, 64]}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"{0,16,64}\", \"definedBy\": \"Sm\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; extension from the Normative Rule Tag resolution.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 337,
+    "cache_read": 1749,
+    "cache_creation": 1033
+   },
+   "cost_usd": 0.007680900000000001,
+   "seconds": 5.2,
+   "message_sha": "bb2415ef6e08"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"enum\": [0, 16, 64]}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"{0,16,64}\", \"definedBy\": \"Sm\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; extension from the Normative Rule Tag resolution.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 144,
+    "cache_read": 1749,
+    "cache_creation": 1206
+   },
+   "cost_usd": 0.0064429000000000005,
+   "seconds": 3.6,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "ro",
+   "rw"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "String enum of the two named access options; mtvec belongs to Sm, matching MTVEC_ILLEGAL_WRITE_BEHAVIOR and the MTVEC_ACCESS reference in MTVEC_BASE_ALIGNMENT_VECTORED.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 159,
+   "cache_read": 0,
+   "cache_creation": 4928
+  },
+  "cost_usd": 0.042612,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 5446,
+  "seconds": 7.0,
+  "attempts": 1
+ }
+}

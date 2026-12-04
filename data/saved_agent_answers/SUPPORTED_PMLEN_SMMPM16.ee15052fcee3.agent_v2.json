@@ -1,0 +1,114 @@
+{
+ "name": "SUPPORTED_PMLEN_SMMPM16",
+ "cells_sha": "ee15052fcee3",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:48:16",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 16,
+  "output": 2389,
+  "cache_read": 13992,
+  "cache_creation": 10197
+ },
+ "cost_usd": 0.066109,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}\n\n{\"tool\":\"read_cell\",\"args\":{\"names\":[\"Description\",\"Legal Values\",\"Conditions\",\"Normative Rule Tag\"]}}\n\n{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 151,
+    "cache_read": 1749,
+    "cache_creation": 620
+   },
+   "cost_usd": 0.0041689,
+   "seconds": 4.1,
+   "message_sha": "8146da106b4b"
+  },
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 846
+   },
+   "cost_usd": 0.0040828999999999996,
+   "seconds": 3.0,
+   "message_sha": "849ecd4a3e95"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"args\">{\"name\":\"Smmpm\"}</parameter>\n</invoke>\n</function_calls>\n\n\n<invoke name=\"find_params\">\n<parameter name=\"args\">{\"text\":\"MXLEN\"}</parameter>\n</invoke>\n</function_calls>",
+   "tokens": {
+    "input": 2,
+    "output": 357,
+    "cache_read": 1749,
+    "cache_creation": 1023
+   },
+   "cost_usd": 0.007840900000000001,
+   "seconds": 3.6,
+   "message_sha": "2be10fb065df"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Smmpm\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 1202
+   },
+   "cost_usd": 0.005276899999999999,
+   "seconds": 2.8,
+   "message_sha": "d1676ddc4634"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"MXLEN\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 289,
+    "cache_read": 1749,
+    "cache_creation": 1279
+   },
+   "cost_usd": 0.0081849,
+   "seconds": 6.1,
+   "message_sha": "36b60a9d25a9"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\":{\"type\":\"boolean\"},\"definedBy\":{\"extension\":{\"name\":\"Smmpm\"}},\"evidence\":{\"schema\":\"boolean\",\"definedBy\":\"if Smmpm is implemented and MXLEN>32 then {0,1} else {0}\"},\"unsure\":[\"definedBy: MXLEN>32 is a comparison inside the if/then clause that limits values, so left out of the condition\"],\"notes\":\"Schema from Legal Values boolean; definedBy is Smmpm named in Conditions.\"}</parameter>\n</invoke>\n{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smmpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smmpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if/then clause that limits values, so left out of the condition\"], \"notes\": \"Schema from Legal Values boolean; definedBy is Smmpm named in Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 892,
+    "cache_read": 1749,
+    "cache_creation": 1347
+   },
+   "cost_usd": 0.014486900000000002,
+   "seconds": 7.6,
+   "message_sha": "50d51c4434e1"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smmpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smmpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if/then clause that limits values, so it is left out of the condition\"], \"notes\": \"Schema from Legal Values boolean; definedBy is Smmpm named in Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 418,
+    "cache_read": 1749,
+    "cache_creation": 1825
+   },
+   "cost_usd": 0.0116589,
+   "seconds": 5.8,
+   "message_sha": "3fcaa222bff8"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smmpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smmpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if/then clause that limits values, so it is left out of the condition\"], \"notes\": \"Schema from Legal Values boolean; definedBy is Smmpm named in Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 201,
+    "cache_read": 1749,
+    "cache_creation": 2055
+   },
+   "cost_usd": 0.0104089,
+   "seconds": 4.5,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

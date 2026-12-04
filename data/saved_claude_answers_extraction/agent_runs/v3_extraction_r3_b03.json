@@ -1,0 +1,56 @@
+{
+  "MSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Smstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "medium",
+    "notes": "Follows MSTATEEN*_TYPE family shape; JVT bit controls Zcmt state so Zcmt is added."
+  },
+  "MTVEC_ACCESS": {
+    "schema": {"type": "string", "enum": ["rw", "read-only"]},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "medium",
+    "notes": "MTVEC_BASE_ALIGNMENT_VECTORED compares MTVEC_ACCESS to \"rw\", so it is a string enum; read-only value name is a guess."
+  },
+  "SSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Ssstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "low",
+    "notes": "Supervisor-level analogue of MSTATEEN_JVT_TYPE; Ssstateen plus Zcmt is a guess."
+  },
+  "UXLEN": {
+    "schema": {"type": "array", "items": {"enum": [32, 64]}, "minItems": 1, "maxItems": 2, "uniqueItems": true},
+    "definedBy": {"extension": {"name": "U"}},
+    "confidence": "medium",
+    "notes": "Follows SXLEN shape with U-mode extension."
+  },
+  "VECTOR_FF_UPDATE_PAST_TRIM": {
+    "schema": {"type": "string", "enum": ["no_update", "custom"]},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Follows VECTOR_LOAD_SEG_FF_OVERWRITE_ELEMENTS_AFTER_FAULT shape; enum value names are a guess."
+  },
+  "VECTOR_LS_SEG_PARTIAL_ACCESS": {
+    "schema": {"type": "string", "enum": ["no_partial_access", "custom"]},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Follows VECTOR_FF_SEG_EXCEPTION_PARTIAL_LOAD shape; enum value names are a guess."
+  },
+  "VECTOR_LS_WHOLEREG_MISALIGNED_LEGAL": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "medium",
+    "notes": "Yes/no choice whether misaligned whole-register loads/stores raise an exception; vector params use Zvl32b."
+  },
+  "VENDOR_ID_BANK": {
+    "schema": {"type": "integer", "minimum": 0, "maximum": 33554431},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "mvendorid Bank field (25 bits) value; range from field width is a guess."
+  },
+  "VSSTATUS_VS_EXISTS": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "Whether mstatus.VS exists without misa.V; extension choice is a guess."
+  }
+}

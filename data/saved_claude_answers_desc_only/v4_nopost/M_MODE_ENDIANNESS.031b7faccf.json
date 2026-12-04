@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "little",
+   "big",
+   "dynamic"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as U_MODE_ENDIANNESS/VS_MODE_ENDIANNESS; mstatus.MBE belongs to M-mode, so the extension is Sm.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 132,
+   "cache_read": 0,
+   "cache_creation": 5504
+  },
+  "cost_usd": 0.04668,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 10050,
+  "seconds": 13.1,
+  "attempts": 1
+ }
+}

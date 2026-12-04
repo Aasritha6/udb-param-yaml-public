@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "HSXLEN",
+     "equal": 32,
+     "reason": "Sv32x4 G-stage translation mode is only relevant when HSXLEN is 32."
+    }
+   }
+  ]
+ },
+ "confidence": "high",
+ "notes": "Condition requires both H extension and HSXLEN=32, modeled as allOf with a param constraint.",
+ "_meta": {
+  "cells_sha": "93d42f530c9f",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

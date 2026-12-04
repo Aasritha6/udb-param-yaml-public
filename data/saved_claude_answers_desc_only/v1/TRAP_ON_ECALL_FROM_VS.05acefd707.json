@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "medium",
+ "notes": "'Whether or not' indicates a boolean; the baseline's extension I is kept because the row names no extension, though VS-mode suggests H may be the real definer.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.012524200000000001,
+  "duration_ms": 5103,
+  "effort": "high",
+  "seconds": 7.6,
+  "attempts": 1
+ }
+}

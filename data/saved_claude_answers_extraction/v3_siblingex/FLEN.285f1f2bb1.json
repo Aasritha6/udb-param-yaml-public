@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "F"
+  }
+ },
+ "confidence": "low",
+ "notes": "Width of FP registers, 32 with F and 64 with D; Q (128) not mentioned.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

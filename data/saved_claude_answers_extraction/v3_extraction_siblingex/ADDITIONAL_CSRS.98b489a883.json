@@ -1,0 +1,23 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 4095
+  },
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Set of extra CSR addresses; no close example, Sm from priv-csrs chapter.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

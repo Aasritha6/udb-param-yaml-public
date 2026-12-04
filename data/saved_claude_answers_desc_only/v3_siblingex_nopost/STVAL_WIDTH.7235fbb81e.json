@@ -1,0 +1,23 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "stval is an S-mode CSR, so a bit width of at most XLEN=64; the max(PHYS_ADDR_WIDTH, VA_SIZE) lower bound is a cross-parameter rule that a schema cannot express.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0364,
+  "duration_ms": 5317,
+  "effort": "high",
+  "seconds": 7.9,
+  "attempts": 1
+ }
+}

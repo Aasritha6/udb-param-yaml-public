@@ -1,0 +1,28 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sdtrig"
+    },
+    {
+     "name": "U"
+    }
+   ]
+  }
+ },
+ "confidence": "high",
+ "notes": "Follows SDTRIG_S_WRITABLE pattern with U-mode requiring the U extension.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.036176,
+  "duration_ms": 3561,
+  "effort": "high",
+  "seconds": 6.3,
+  "attempts": 1
+ }
+}

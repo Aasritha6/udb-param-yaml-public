@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as the other MCTRCTL_*_IMPLEMENTED booleans, which belong to the Smctr mctrctl CSR.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 103,
+   "cache_read": 4149,
+   "cache_creation": 616
+  },
+  "cost_usd": 0.007826,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6057,
+  "seconds": 9.5,
+  "attempts": 1
+ }
+}

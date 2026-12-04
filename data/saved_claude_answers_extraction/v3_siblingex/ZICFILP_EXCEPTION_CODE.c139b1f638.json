@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfilp"
+  }
+ },
+ "confidence": "low",
+ "notes": "Follows REPORT_CAUSE_IN_*TVAL_ON_LANDING_PAD_SOFTWARE_CHECK shape.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

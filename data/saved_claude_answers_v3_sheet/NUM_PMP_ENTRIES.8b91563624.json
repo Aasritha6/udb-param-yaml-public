@@ -1,0 +1,35 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   0,
+   16,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "Legal Values lists 0, 16 or 64 entries, so the schema is that enum; the rule tag resolves to Sm.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 313,
+   "cache_read": 0,
+   "cache_creation": 4013
+  },
+  "cost_usd": 0.038372,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8383,
+  "seconds": 10.9,
+  "attempts": 1,
+  "cells_sha": "e82d870b1161",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

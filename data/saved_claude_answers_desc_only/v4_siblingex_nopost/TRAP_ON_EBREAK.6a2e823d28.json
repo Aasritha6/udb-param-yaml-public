@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "type": "boolean",
+  "default": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as TRAP_ON_ECALL_FROM_M: a boolean with default true, defined by the base machine-mode extension Sm.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 158,
+   "cache_read": 0,
+   "cache_creation": 4034
+  },
+  "cost_usd": 0.03544,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 2720,
+  "seconds": 4.7,
+  "attempts": 1
+ }
+}

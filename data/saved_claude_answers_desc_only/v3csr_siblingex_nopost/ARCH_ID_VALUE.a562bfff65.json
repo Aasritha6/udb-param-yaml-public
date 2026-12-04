@@ -1,0 +1,40 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "MARCHID_IMPLEMENTED",
+     "equal": true,
+     "reason": "marchid value only matters when marchid is implemented"
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "The value is a full-width marchid CSR value, defined by Sm and tied to MARCHID_IMPLEMENTED, whose description says it uses this value.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 418,
+   "cache_read": 3610,
+   "cache_creation": 316
+  },
+  "cost_usd": 0.011618,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6722,
+  "seconds": 8.6,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "additive_identity",
+   "copy_other_input"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The two allowed behaviours named in the description become a string enum, and Zvl32b follows the sibling VFREDUSUM params; sibling params use a 'custom' option, so the enum values are uncertain.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 144,
+   "cache_read": 0,
+   "cache_creation": 4193
+  },
+  "cost_usd": 0.036432,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 2720,
+  "seconds": 5.7,
+  "attempts": 1
+ }
+}

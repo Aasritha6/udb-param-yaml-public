@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 13
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sdtrig"
+    }
+   },
+   {
+    "param": {
+     "name": "TDATA3_IMPLEMENTED",
+     "equal": true
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Same shape as SDTRIG_TEXTRA_SVALUE_LEN; maximum 13 is the textra64.mhvalue field width in the debug spec.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.040656,
+  "duration_ms": 12391,
+  "effort": "high",
+  "seconds": 14.7,
+  "attempts": 1
+ }
+}

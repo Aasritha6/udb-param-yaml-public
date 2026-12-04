@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Zcmt"
+    }
+   },
+   {
+    "param": {
+     "name": "JVT_BASE_TYPE",
+     "equal": "mask"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Mask of writable jvt.base bits, relevant only when base type is mask.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

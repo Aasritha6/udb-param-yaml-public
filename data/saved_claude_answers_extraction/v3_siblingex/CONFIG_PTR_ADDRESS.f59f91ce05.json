@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "mconfigptr is an M-mode CSR holding an address, so Sm and a 64-bit unsigned value.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "mask",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zcmt"
+  }
+ },
+ "confidence": "high",
+ "notes": "The description names two behaviours (mask, custom) for the jvt.BASE field, and jvt belongs to Zcmt, matching JVT_READ_ONLY.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 268,
+   "cache_read": 0,
+   "cache_creation": 5106
+  },
+  "cost_usd": 0.046216,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7241,
+  "seconds": 8.9,
+  "attempts": 1
+ }
+}

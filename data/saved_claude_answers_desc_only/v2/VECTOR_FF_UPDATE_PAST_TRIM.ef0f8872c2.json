@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "no_update",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Follows the sibling fault-only-first vector parameters, which use a no-op/custom string enum defined by Zvl32b.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.033084,
+  "duration_ms": 2377,
+  "effort": "high",
+  "seconds": 4.4,
+  "attempts": 1
+ }
+}

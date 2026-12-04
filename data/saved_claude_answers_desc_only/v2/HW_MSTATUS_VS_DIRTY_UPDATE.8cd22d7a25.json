@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "never",
+   "precise",
+   "imprecise"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "V"
+    },
+    {
+     "name": "Sm"
+    }
+   ]
+  }
+ },
+ "confidence": "high",
+ "notes": "Same pattern as HW_MSTATUS_FS_DIRTY_UPDATE, with V in place of F and the extra 'never' value the description lists.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.03604400000000001,
+  "duration_ms": 6027,
+  "effort": "high",
+  "seconds": 8.7,
+  "attempts": 1
+ }
+}

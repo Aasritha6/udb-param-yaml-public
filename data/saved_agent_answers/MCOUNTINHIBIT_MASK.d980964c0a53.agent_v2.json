@@ -1,0 +1,42 @@
+{
+ "name": "MCOUNTINHIBIT_MASK",
+ "cells_sha": "d980964c0a53",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:45:27",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 4,
+  "output": 469,
+  "cache_read": 3498,
+  "cache_creation": 1380
+ },
+ "cost_usd": 0.010568,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 618
+   },
+   "cost_usd": 0.0030608999999999996,
+   "seconds": 3.2,
+   "message_sha": "b46cffb2816e"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}, \"minItems\": 32, \"maxItems\": 32}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"array of 32 booleans; bit 1 is false\", \"definedBy\": \"Sm supported\"}, \"unsure\": [\"schema: the constraint that bit 1 is false is not expressed in the schema shape\"], \"notes\": \"Array of 32 booleans, defined by Sm.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 428,
+    "cache_read": 1749,
+    "cache_creation": 762
+   },
+   "cost_usd": 0.0075069,
+   "seconds": 5.7,
+   "message_sha": "50034b9167f5"
+  }
+ ]
+}

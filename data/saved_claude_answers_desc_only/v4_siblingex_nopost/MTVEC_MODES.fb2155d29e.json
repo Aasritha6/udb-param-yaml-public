@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "MTVEC_MODES is a list of the supported mtvec modes (0 direct, 1 vectored), since MTVEC_BASE_ALIGNMENT_VECTORED tests it with includes: 1, and it belongs to the machine-mode mtvec CSR (Sm).",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 272,
+   "cache_read": 0,
+   "cache_creation": 4989
+  },
+  "cost_usd": 0.04536,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7202,
+  "seconds": 8.9,
+  "attempts": 1
+ }
+}

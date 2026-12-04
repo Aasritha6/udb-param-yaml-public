@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "additive_identity",
+   "copy_other_input"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Description names two behaviours, so a string enum is used with Zvl32b as the vector extension, following the VFREDUSUM family.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.035008,
+  "duration_ms": 3259,
+  "effort": "high",
+  "seconds": 6.4,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "This is a list of the supported mtvec modes (0 direct, 1 vectored) with one or both entries, and mtvec belongs to Sm.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 246,
+   "cache_read": 0,
+   "cache_creation": 4857
+  },
+  "cost_usd": 0.043784,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9994,
+  "seconds": 12.6,
+  "attempts": 1
+ }
+}

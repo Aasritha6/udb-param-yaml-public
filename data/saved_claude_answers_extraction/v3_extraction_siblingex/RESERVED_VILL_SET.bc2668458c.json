@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "never",
+   "always",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same family as RESERVED_VSET_X0X0_VLMAX_CHANGE.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

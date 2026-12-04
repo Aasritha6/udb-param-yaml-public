@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Width of up to 64 bits on mhpmcounter11 (an Sm CSR); the condition on HPM_COUNTER_EN[11] is left out because the allowed param keys cannot express an array index, and the minimum of 1 is a guess.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 537,
+   "cache_read": 0,
+   "cache_creation": 3990
+  },
+  "cost_usd": 0.042668,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6573,
+  "seconds": 8.5,
+  "attempts": 1
+ }
+}

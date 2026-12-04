@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 33554431
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The mvendorid Bank field is bits 31:7 (25 bits), so the value is a 25-bit unsigned integer; the field is defined by Sm (machine mode), and I assumed no implemented-flag parameter condition.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 435,
+   "cache_read": 0,
+   "cache_creation": 5198
+  },
+  "cost_usd": 0.050292,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9180,
+  "seconds": 10.7,
+  "attempts": 1
+ }
+}

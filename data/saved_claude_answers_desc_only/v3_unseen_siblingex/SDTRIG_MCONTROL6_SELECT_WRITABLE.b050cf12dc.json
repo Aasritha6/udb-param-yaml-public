@@ -1,0 +1,32 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sdtrig"
+    }
+   },
+   {
+    "param": {
+     "name": "SDTRIG_MCONTROL6_SUPPORTED_TRIGGERS",
+     "includes": true,
+     "reason": "Only relevant if at least one trigger supports mcontrol6."
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Boolean like the *_WRITABLE params; gated on mcontrol6 support as in SDTRIG_MCONTROL6_MATCH_LEGAL_VALUES.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0118204,
+  "duration_ms": 8308,
+  "effort": "high",
+  "seconds": 12.1,
+  "attempts": 1
+ }
+}

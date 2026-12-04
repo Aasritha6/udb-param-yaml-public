@@ -1,0 +1,19 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 31
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfilp"
+  }
+ },
+ "confidence": "low",
+ "notes": "Register holding the expected label (x7); unclear if a real parameter.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

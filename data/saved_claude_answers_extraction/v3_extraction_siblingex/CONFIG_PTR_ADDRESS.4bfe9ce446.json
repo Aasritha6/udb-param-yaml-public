@@ -1,0 +1,18 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm",
+   "version": ">= 1.12.0"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Value of mconfigptr (may be zero), an M-mode CSR added in privileged 1.12.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zihpm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The 0 to 64 bit range comes from the description; the HPM_COUNTER_EN[20] dependency is left out because the allowed param keys cannot point at one array element.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 334,
+   "cache_read": 3221,
+   "cache_creation": 647
+  },
+  "cost_usd": 0.012508,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8292,
+  "seconds": 11.3,
+  "attempts": 1
+ }
+}

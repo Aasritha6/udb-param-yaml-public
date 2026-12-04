@@ -1,0 +1,44 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "H"
+    },
+    {
+     "name": "Ssaia"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same rw/read-only-0/read-only-1 enum as the MSTATEEN AIA family; hstateen0.IMSIC is assumed to need H, Ssaia and Ssstateen, which is a guess about the exact extension set.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 376,
+   "cache_read": 0,
+   "cache_creation": 4514
+  },
+  "cost_usd": 0.04364,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 4728,
+  "seconds": 8.7,
+  "attempts": 1
+ }
+}

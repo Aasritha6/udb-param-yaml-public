@@ -1,0 +1,19 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 33554431
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Value of the mvendorid Bank field (25 bits), 0 meaning not implemented; machine-mode register so Sm.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

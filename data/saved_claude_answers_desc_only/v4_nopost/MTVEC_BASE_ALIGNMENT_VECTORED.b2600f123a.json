@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 4
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "MTVEC_MODES",
+     "includes": 1,
+     "reason": "Only relevant when vectored mode is supported"
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "The description gives a minimum alignment of 4; the tie to vectored mode support through MTVEC_MODES is inferred from the name, not stated in the description.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 440,
+   "cache_read": 0,
+   "cache_creation": 4131
+  },
+  "cost_usd": 0.041856,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6197,
+  "seconds": 9.4,
+  "attempts": 1
+ }
+}

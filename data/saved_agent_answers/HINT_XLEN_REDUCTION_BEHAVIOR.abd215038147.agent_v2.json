@@ -1,0 +1,42 @@
+{
+ "name": "HINT_XLEN_REDUCTION_BEHAVIOR",
+ "cells_sha": "abd215038147",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:46:35",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 4,
+  "output": 424,
+  "cache_read": 3498,
+  "cache_creation": 1560
+ },
+ "cost_usd": 0.010838,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\", \"Normative Rule Tag resolves to extension\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 69,
+    "cache_read": 1749,
+    "cache_creation": 641
+   },
+   "cost_usd": 0.0034329,
+   "seconds": 3.4,
+   "message_sha": "324521754bab"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sm\"}, \"unsure\": [\"definedBy: Conditions cell mentions XLEN < MXLEN, a comparison on values, not used as a parameter condition\"], \"notes\": \"Boolean from Legal Values; extension Sm from the rule tag resolution.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 355,
+    "cache_read": 1749,
+    "cache_creation": 919
+   },
+   "cost_usd": 0.007404900000000001,
+   "seconds": 5.1,
+   "message_sha": "b7eafe4ecf5a"
+  }
+ ]
+}

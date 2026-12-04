@@ -1,0 +1,40 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 63
+  },
+  "maxItems": 64,
+  "minItems": 1,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sdtrig"
+    }
+   },
+   {
+    "param": {
+     "name": "SDTRIG_ITRIGGER_SUPPORTED_TRIGGERS",
+     "includes": true,
+     "reason": "Only relevant if at least one trigger supports itrigger."
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Mirrors the etrigger exceptions parameter; the gating param name SDTRIG_ITRIGGER_SUPPORTED_TRIGGERS is inferred by analogy.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.039220000000000005,
+  "duration_ms": 4876,
+  "effort": "high",
+  "seconds": 7.3,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "MXLEN is a machine-mode width that is either 32 or 64 bits, so it is defined by Sm.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.035652,
+  "duration_ms": 2503,
+  "effort": "high",
+  "seconds": 5.5,
+  "attempts": 1
+ }
+}

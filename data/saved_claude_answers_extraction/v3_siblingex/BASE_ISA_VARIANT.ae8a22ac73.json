@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "RV32I",
+   "RV64I"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "low",
+ "notes": "Choice between the two named base variants given in the description.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

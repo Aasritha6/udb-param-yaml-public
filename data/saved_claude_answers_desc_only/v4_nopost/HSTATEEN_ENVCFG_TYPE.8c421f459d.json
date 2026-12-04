@@ -1,0 +1,44 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "S"
+    },
+    {
+     "name": "H"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Uses the same string enum as MSTATEEN_ENVCFG_TYPE, and definedBy combines S with the H + Ssstateen pattern the other HSTATEEN_* params use.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 305,
+   "cache_read": 0,
+   "cache_creation": 4487
+  },
+  "cost_usd": 0.042004,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8318,
+  "seconds": 11.0,
+  "attempts": 1
+ }
+}

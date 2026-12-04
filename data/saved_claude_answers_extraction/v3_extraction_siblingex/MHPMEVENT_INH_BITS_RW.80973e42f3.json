@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sscofpmf"
+  }
+ },
+ "confidence": "low",
+ "notes": "xINH bits come from Sscofpmf; shape follows the boolean writable examples.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

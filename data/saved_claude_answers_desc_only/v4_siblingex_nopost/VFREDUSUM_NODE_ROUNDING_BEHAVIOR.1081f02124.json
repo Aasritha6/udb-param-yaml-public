@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "sew",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "low",
+ "notes": "Same VFREDUSUM family as its siblings, so I used a string enum with Zvl32b; the enum value names are a guess because the description does not name them.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 119,
+   "cache_read": 0,
+   "cache_creation": 4266
+  },
+  "cost_usd": 0.036516,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6227,
+  "seconds": 8.4,
+  "attempts": 1
+ }
+}

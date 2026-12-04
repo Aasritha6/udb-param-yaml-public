@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "no_overwrite",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same behaviour as VECTOR_LOAD_SEG_FF_OVERWRITE_ELEMENTS_AFTER_FAULT.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

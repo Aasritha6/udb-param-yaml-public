@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Physical address width is a machine-level width, so it is likely an integer bounded by 64 under Sm, mirroring MTVAL_WIDTH; the exact bounds are uncertain.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 423,
+   "cache_read": 0,
+   "cache_creation": 4675
+  },
+  "cost_usd": 0.045868,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 5348,
+  "seconds": 6.9,
+  "attempts": 1
+ }
+}

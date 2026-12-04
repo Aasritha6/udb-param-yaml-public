@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "HSXLEN",
+     "equal": 64,
+     "reason": "Sv39x4 G-stage translation mode is only available when HSXLEN=64."
+    }
+   }
+  ]
+ },
+ "confidence": "high",
+ "notes": "The condition requires both the H extension and HSXLEN=64, modeled as an allOf with an extension and a param constraint.",
+ "_meta": {
+  "cells_sha": "4853c70cb034",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "name": "SSTATEEN0_C_TYPE",
+ "cells_sha": "aec8e927783c",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:12:59",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 1186,
+  "cache_read": 10494,
+  "cache_creation": 6515
+ },
+ "cost_usd": 0.038993,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 618
+   },
+   "cost_usd": 0.0030608999999999996,
+   "seconds": 4.0,
+   "message_sha": "2f7ac9ae851d"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Smstateen\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 33,
+    "cache_read": 1749,
+    "cache_creation": 814
+   },
+   "cost_usd": 0.0037649000000000003,
+   "seconds": 3.8,
+   "message_sha": "29faee1b302f"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Ssstateen\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 30,
+    "cache_read": 1749,
+    "cache_creation": 893
+   },
+   "cost_usd": 0.0040509,
+   "seconds": 3.6,
+   "message_sha": "3995ab2e5a0b"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\":{\"type\":\"string\",\"enum\":[\"rw\",\"read-only-0\",\"read-only-1\"]},\"definedBy\":{\"extension\":{\"allOf\":[{\"name\":\"S\"},{\"anyOf\":[{\"name\":\"Smstateen\"},{\"name\":\"Ssstateen\"}]}]}},\"evidence\":{\"schema\":\"Enum of [rw, read-only-0, read-only-1]\",\"definedBy\":\"S and any of Smstateen, Ssstateen supported\"},\"unsure\":[],\"notes\":\"Enum from Legal Values; definedBy from Conditions.\"}</parameter>\n</invoke>\n\n{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"string\", \"enum\": [\"rw\", \"read-only-0\", \"read-only-1\"]}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"S\"}, {\"anyOf\": [{\"name\": \"Smstateen\"}, {\"name\": \"Ssstateen\"}]}]}}, \"evidence\": {\"schema\": \"Enum of [rw, read-only-0, read-only-1]\", \"definedBy\": \"S and any of Smstateen, Ssstateen supported\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; definedBy from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 645,
+    "cache_read": 1749,
+    "cache_creation": 972
+   },
+   "cost_usd": 0.0105169,
+   "seconds": 6.9,
+   "message_sha": "429ffbfa505e"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"string\", \"enum\": [\"rw\", \"read-only-0\", \"read-only-1\"]}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"S\"}, {\"anyOf\": [{\"name\": \"Smstateen\"}, {\"name\": \"Ssstateen\"}]}]}}, \"evidence\": {\"schema\": \"Enum of [rw, read-only-0, read-only-1]\", \"definedBy\": \"S and any of Smstateen, Ssstateen supported\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; definedBy from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 218,
+    "cache_read": 1749,
+    "cache_creation": 1485
+   },
+   "cost_usd": 0.0082989,
+   "seconds": 5.0,
+   "message_sha": "fa102fb7dae9"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"string\", \"enum\": [\"rw\", \"read-only-0\", \"read-only-1\"]}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"S\"}, {\"anyOf\": [{\"name\": \"Smstateen\"}, {\"name\": \"Ssstateen\"}]}]}}, \"evidence\": {\"schema\": \"Enum of [rw, read-only-0, read-only-1]\", \"definedBy\": \"S and any of Smstateen, Ssstateen supported\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; definedBy from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 219,
+    "cache_read": 1749,
+    "cache_creation": 1733
+   },
+   "cost_usd": 0.0093009,
+   "seconds": 4.7,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

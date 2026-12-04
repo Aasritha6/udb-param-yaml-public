@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "minItems": 32,
+  "maxItems": 32
+ },
+ "definedBy": {
+  "extension": {
+   "name": "U"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This follows the sibling HCOUNTENABLE_EN/SCOUNTENABLE_EN array shape; definedBy U is assumed because mcounteren exists only when U-mode is implemented.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 280,
+   "cache_read": 0,
+   "cache_creation": 6074
+  },
+  "cost_usd": 0.0542,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7954,
+  "seconds": 11.0,
+  "attempts": 1
+ }
+}

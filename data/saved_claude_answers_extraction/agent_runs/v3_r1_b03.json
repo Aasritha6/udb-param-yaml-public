@@ -1,0 +1,56 @@
+{
+  "MSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Smstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "medium",
+    "notes": "Follows the MSTATEEN*_TYPE family; JVT bit ties it to Zcmt as well."
+  },
+  "MTVEC_ACCESS": {
+    "schema": {"type": "string", "enum": ["ro", "rw"]},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "medium",
+    "notes": "MTVEC_BASE_ALIGNMENT_VECTORED compares MTVEC_ACCESS to \"rw\" and mentions read-only; mtvec is an Sm CSR."
+  },
+  "SSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Ssstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "low",
+    "notes": "Same shape as the MSTATEEN *_TYPE family, using the S-mode stateen extension and Zcmt for jvt."
+  },
+  "UXLEN": {
+    "schema": {"type": "array", "items": {"enum": [32, 64]}, "minItems": 1, "maxItems": 2, "uniqueItems": true},
+    "definedBy": {"extension": {"name": "U"}},
+    "confidence": "medium",
+    "notes": "Mirrors SXLEN for U-mode."
+  },
+  "VECTOR_FF_UPDATE_PAST_TRIM": {
+    "schema": {"type": "string", "enum": ["no_update", "custom"]},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Follows the fault-only-first family shape (string enum with custom); value names guessed."
+  },
+  "VECTOR_LS_SEG_PARTIAL_ACCESS": {
+    "schema": {"type": "string", "enum": ["no_partial_access", "custom"]},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Follows VECTOR_FF_SEG_EXCEPTION_PARTIAL_LOAD shape; value names guessed."
+  },
+  "VECTOR_LS_WHOLEREG_MISALIGNED_LEGAL": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Yes/no choice whether misaligned whole-register loads/stores are allowed without an exception."
+  },
+  "VENDOR_ID_BANK": {
+    "schema": {"type": "integer", "minimum": 0, "maximum": 33554431},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "Bank field of mvendorid (25 bits), 0 meaning not implemented; Sm CSR."
+  },
+  "VSSTATUS_VS_EXISTS": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "H"}},
+    "confidence": "low",
+    "notes": "Whether the VS field exists in vsstatus without V; vsstatus is an H CSR."
+  }
+}

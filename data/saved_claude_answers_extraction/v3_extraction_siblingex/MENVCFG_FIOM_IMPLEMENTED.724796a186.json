@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "U"
+  }
+ },
+ "confidence": "low",
+ "notes": "menvcfg exists with U-mode; FIOM may be read-only zero without S-mode or with Bare-only satp.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

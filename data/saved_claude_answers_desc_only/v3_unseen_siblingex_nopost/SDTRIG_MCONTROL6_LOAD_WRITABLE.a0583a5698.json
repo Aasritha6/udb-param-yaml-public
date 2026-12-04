@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "high",
+ "notes": "This is a yes/no choice about whether mcontrol6.LOAD is writable, so the schema is boolean, and the mcontrol6 trigger belongs to the Sdtrig extension.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 120,
+   "cache_read": 0,
+   "cache_creation": 3806
+  },
+  "cost_usd": 0.032856,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 3436,
+  "seconds": 6.8,
+  "attempts": 1
+ }
+}

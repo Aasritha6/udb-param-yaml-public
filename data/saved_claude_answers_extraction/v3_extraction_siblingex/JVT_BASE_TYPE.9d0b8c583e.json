@@ -1,0 +1,32 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "mask",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Zcmt"
+    }
+   },
+   {
+    "param": {
+     "name": "JVT_READ_ONLY",
+     "equal": false,
+     "reason": "Only relevant when jvt is writable."
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "WARL type of jvt.BASE; enum values not given in the description.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

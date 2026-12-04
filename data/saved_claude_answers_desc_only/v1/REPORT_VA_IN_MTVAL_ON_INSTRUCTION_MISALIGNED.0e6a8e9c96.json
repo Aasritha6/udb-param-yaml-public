@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The true/false options make this a boolean, but the row gives no extension, so I kept the baseline 'I' even though mtval suggests it may belong under Sm.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.012040200000000001,
+  "duration_ms": 5491,
+  "effort": "high",
+  "seconds": 8.4,
+  "attempts": 1
+ }
+}

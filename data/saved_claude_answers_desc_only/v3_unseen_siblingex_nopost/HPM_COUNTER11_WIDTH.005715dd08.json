@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "equal": true,
+     "reason": "Exists only when HPM_COUNTER_EN[11] is true"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Counter width is up to 64 bits; the grammar has no array-index key, so the condition on HPM_COUNTER_EN[11] is approximate and the extension (Sm vs Zihpm) is uncertain.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.040608,
+  "duration_ms": 5986,
+  "effort": "high",
+  "seconds": 9.1,
+  "attempts": 1
+ }
+}

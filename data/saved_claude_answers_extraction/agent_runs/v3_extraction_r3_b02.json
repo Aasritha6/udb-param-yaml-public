@@ -1,0 +1,16 @@
+{
+  "MARCHID_IMPLEMENTED": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"name": "Sm"}}, "confidence": "high", "notes": "Whether marchid is implemented (non-zero); ARCH_ID_VALUE conditions on it, machine-level so Sm."},
+  "MCOUNTINHIBIT_IMPLEMENTED": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"name": "Sm"}}, "confidence": "high", "notes": "Whether mcountinhibit is implemented; COUNTINHIBIT_EN conditions on it under Sm."},
+  "MIMPID_IMPLEMENTED": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"name": "Sm"}}, "confidence": "high", "notes": "Whether mimpid is implemented (may read 0); machine CSR so Sm."},
+  "MUTABLE_MISA_V": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"allOf": [{"name": "V"}, {"name": "Sm"}]}}, "confidence": "medium", "notes": "Follows MUTABLE_MISA_U shape with V in place of U."},
+  "MXLEN": {"schema": {"type": "integer", "enum": [32, 64]}, "definedBy": {"extension": {"name": "Sm"}}, "confidence": "medium", "notes": "Description gives 32 or 64; machine XLEN so Sm."},
+  "PMP_GRANULARITY": {"schema": {"type": "integer", "minimum": 2, "maximum": 66}, "definedBy": {"param": {"name": "NUM_PMP_ENTRIES", "greaterThan": 0}}, "confidence": "low", "notes": "Log2 granularity, smallest region four bytes (2); definedBy follows the PMP_* examples."},
+  "SATP_MODE_BARE": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"name": "S"}}, "confidence": "medium", "notes": "Whether satp.MODE Bare is supported; satp is an S-mode CSR."},
+  "SCOUNTENABLE_EN": {"schema": {"type": "array", "items": {"type": "boolean"}, "minItems": 32, "maxItems": 32}, "definedBy": {"extension": {"name": "S"}}, "confidence": "medium", "notes": "Per-bit writability of scounteren, same shape as MCOUNTENABLE_EN but under S."},
+  "SXLEN": {"schema": {"type": "array", "items": {"type": "integer", "enum": [32, 64]}, "minItems": 1, "maxItems": 2}, "definedBy": {"extension": {"name": "S"}}, "confidence": "medium", "notes": "Set of supported SXLEN values (MSTATEEN0_P1P13_TYPE uses SXLEN includes 32); S-mode."},
+  "S_MODE_ENDIANNESS": {"schema": {"type": "string", "enum": ["little", "big", "dynamic"]}, "definedBy": {"extension": {"name": "S"}}, "confidence": "low", "notes": "SBE may be fixed or writable; enum names not given in description."},
+  "U_MODE_ENDIANNESS": {"schema": {"type": "string", "enum": ["little", "big", "dynamic"]}, "definedBy": {"extension": {"name": "U"}}, "confidence": "low", "notes": "UBE may be fixed or writable; enum names not given in description."},
+  "VECTOR_FF_SEG_EXCEPTION_PARTIAL_LOAD": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"name": "Zvl32b"}}, "confidence": "medium", "notes": "Whether a subset of the segment is loaded; follows VECTOR_LS_SEG_PARTIAL_ACCESS."},
+  "VECTOR_LOAD_PAST_TRAP": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"name": "Zvl32b"}}, "confidence": "low", "notes": "Whether loads overwrite elements past the trap index; could be a no_overwrite/custom string enum like the closest example."},
+  "VMID_WIDTH": {"schema": {"type": "integer", "minimum": 0, "maximum": 14}, "definedBy": {"extension": {"name": "H"}}, "confidence": "medium", "notes": "Number of VMID bits, may be zero; hgatp VMID is up to 14 bits; H extension."}
+}

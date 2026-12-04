@@ -1,0 +1,32 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   8,
+   16,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   8192,
+   16384,
+   32768,
+   65536
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "V"
+  }
+ },
+ "confidence": "high",
+ "notes": "All listed values are powers of two from 8 to 65536, matching the RISC-V V spec constraint that VLEN must be a power of two.",
+ "_meta": {
+  "cells_sha": "b55a6fca8656",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

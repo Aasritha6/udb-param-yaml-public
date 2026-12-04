@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "An MXLEN-bit value is held as uint64 so it covers MXLEN=64, and the Conditions cell says Sm.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 166,
+   "cache_read": 0,
+   "cache_creation": 4114
+  },
+  "cost_usd": 0.03624,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8016,
+  "seconds": 11.2,
+  "attempts": 1,
+  "cells_sha": "034c7e10f95f",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

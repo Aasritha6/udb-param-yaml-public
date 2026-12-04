@@ -1,0 +1,30 @@
+```yaml
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: SDTRIG_VS_WRITABLE
+long_name: Whether the trigger `vs` bits are writable
+description: |
+  Indicates whether the `vs` field of the trigger data registers (e.g., `mcontrol6.vs`,
+  `icount.vs`, `itrigger.vs`, `etrigger.vs`, `tmexttrigger`) is writable.
+
+  When true, the `vs` bit can be set so that the trigger matches/fires
+  when the hart is executing in VS-mode.
+
+  When false, the `vs` bit is read-only zero, and triggers can never fire in VS-mode.
+schema:
+  type: boolean
+definedBy:
+  allOf:
+    - extension:
+        name: Sdtrig
+    - extension:
+        name: H
+requirements:
+  idl(): |
+    !implemented?(ExtensionName::H) -> (SDTRIG_VS_WRITABLE == false);
+  reason: |
+    The `vs` bit is only meaningful when the hypervisor extension is implemented;
+    without H, VS-mode does not exist and the bit must be read-only zero.
+```

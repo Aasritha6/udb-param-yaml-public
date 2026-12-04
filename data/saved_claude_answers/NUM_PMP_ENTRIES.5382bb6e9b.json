@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   0,
+   16,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "Enum values {0, 16, 64} match the RISC-V spec's allowed PMP entry counts exactly.",
+ "_meta": {
+  "cells_sha": "e82d870b1161",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

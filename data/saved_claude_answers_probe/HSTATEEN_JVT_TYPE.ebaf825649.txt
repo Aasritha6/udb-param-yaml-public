@@ -1,0 +1,36 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: HSTATEEN_JVT_TYPE
+long_name: Behavior of the hstateen0.JVT bit
+description: |
+  Behavior of the hstateen0.JVT bit:
+
+    * 'rw': read-write
+    * 'read-only-0': read-only, fixed to 0
+    * 'read-only-1': read-only, fixed to 1
+schema:
+  type: string
+  enum: [rw, read-only-0, read-only-1]
+definedBy:
+  allOf:
+    - extension:
+        name: H
+    - extension:
+        name: Ssstateen
+    - extension:
+        name: Zcmt
+requirements:
+  idl(): |
+    (MSTATEEN_JVT_TYPE == "read-only-0") -> (HSTATEEN_JVT_TYPE == "read-only-0");
+    (MSTATEEN_JVT_TYPE == "read-only-1") -> (HSTATEEN_JVT_TYPE == "read-only-1");
+  reason: |
+    When mstateen0.JVT is read-only, hstateen0.JVT must be read-only with the same value,
+    since the hypervisor-level state enable cannot grant access that machine level does not
+    allow (and cannot deny access that machine level hardwires as allowed).
+```

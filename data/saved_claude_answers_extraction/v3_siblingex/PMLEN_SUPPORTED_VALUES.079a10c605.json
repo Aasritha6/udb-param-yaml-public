@@ -1,0 +1,37 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    7,
+    16
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "anyOf": [
+    {
+     "name": "Smmpm"
+    },
+    {
+     "name": "Smnpm"
+    },
+    {
+     "name": "Ssnpm"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Follows SUPPORTED_PMLEN_* array shape with the two PMLEN values the description gives.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Up to 64-bit counter precision under Sm; the HPM_COUNTER_EN[11] condition is dropped because the allowed param keys cannot express an array-index condition.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 4,
+   "output": 613,
+   "cache_read": 9266,
+   "cache_creation": 1661
+  },
+  "cost_usd": 0.027417,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 5600,
+  "seconds": 17.0,
+  "attempts": 2
+ }
+}

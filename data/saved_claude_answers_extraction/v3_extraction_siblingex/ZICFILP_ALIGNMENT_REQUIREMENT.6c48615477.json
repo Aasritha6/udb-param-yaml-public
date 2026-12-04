@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfilp"
+  }
+ },
+ "confidence": "low",
+ "notes": "Unclear choice about the 4-byte pc alignment check for LPAD; Zicfilp.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

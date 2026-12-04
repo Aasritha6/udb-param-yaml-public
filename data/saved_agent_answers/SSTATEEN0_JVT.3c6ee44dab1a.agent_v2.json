@@ -1,0 +1,78 @@
+{
+ "name": "SSTATEEN0_JVT",
+ "cells_sha": "3c6ee44dab1a",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:45:26",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 944,
+  "cache_read": 9475,
+  "cache_creation": 3825
+ },
+ "cost_usd": 0.025708,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 2019,
+    "cache_creation": 350
+   },
+   "cost_usd": 0.0021259,
+   "seconds": 3.4,
+   "message_sha": "bf76772dc166"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Zcmt</parameter>\n</invoke>\n\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Ssstateen</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 312,
+    "cache_read": 2209,
+    "cache_creation": 350
+   },
+   "cost_usd": 0.0047449,
+   "seconds": 3.4,
+   "message_sha": "d4824b0c3830"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Zcmt\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 964
+   },
+   "cost_usd": 0.0043249,
+   "seconds": 3.5,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Ssstateen\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 30,
+    "cache_read": 1749,
+    "cache_creation": 1041
+   },
+   "cost_usd": 0.0046429,
+   "seconds": 4.3,
+   "message_sha": "4180c33bb7c7"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"string\", \"enum\": [\"read-only-1\", \"rw\", \"Copy (of mstateen.JVT)\"]}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Zcmt\"}, {\"name\": \"Ssstateen\"}]}}, \"evidence\": {\"schema\": \"- Read only 1 - Writable - Copy (of mstateen.JVT)\", \"definedBy\": \"Only exists when Zcmt and Ssstateen implemented\"}, \"unsure\": [], \"notes\": \"Enum from Legal Values; definedBy from Conditions.\"}</parameter>\n</invoke>\n</invoke>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 521,
+    "cache_read": 1749,
+    "cache_creation": 1120
+   },
+   "cost_usd": 0.0098689,
+   "seconds": 6.1,
+   "message_sha": "429ffbfa505e"
+  }
+ ]
+}

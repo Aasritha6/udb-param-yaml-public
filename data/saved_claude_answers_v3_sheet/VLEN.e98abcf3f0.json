@@ -1,0 +1,46 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   8,
+   16,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   8192,
+   16384,
+   32768,
+   65536
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "V"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Took the enum straight from Legal Values and V from the authoritative tag, though the spec needs VLEN >= ELEN (and >= 128 for full V), so 8 and 16 look questionable and similar examples use Zvl32b.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 322,
+   "cache_read": 0,
+   "cache_creation": 4039
+  },
+  "cost_usd": 0.03876,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 14616,
+  "seconds": 17.4,
+  "attempts": 1,
+  "cells_sha": "b55a6fca8656",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

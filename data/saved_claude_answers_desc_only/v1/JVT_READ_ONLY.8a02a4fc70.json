@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zcmt"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description implies a yes/no choice (whether JVT is read-only) and names Zcmt as the defining extension, overriding the baseline's 'I'; Legal Values were empty, so boolean is inferred.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0096562,
+  "duration_ms": 3580,
+  "effort": "high",
+  "seconds": 6.5,
+  "attempts": 1
+ }
+}

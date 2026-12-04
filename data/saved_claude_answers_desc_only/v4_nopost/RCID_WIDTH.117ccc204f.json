@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 12
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Ssqosid"
+  }
+ },
+ "confidence": "medium",
+ "notes": "RCID is the 12-bit field in the Ssqosid srmcfg CSR, so the width ranges up to 12, with 12 as the default.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 255,
+   "cache_read": 0,
+   "cache_creation": 4807
+  },
+  "cost_usd": 0.043564,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7596,
+  "seconds": 10.4,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,62 @@
+{
+  "HPM_COUNTER_EN": {
+    "schema": {"type": "array", "items": {"type": "boolean"}, "minItems": 32, "maxItems": 32},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "medium",
+    "notes": "Indexed by counter number (HPM_COUNTER_EN[3..31] in examples), so an array of 32 booleans like MCOUNTENABLE_EN, under Sm."
+  },
+  "MARCHID_IMPLEMENTED": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "high",
+    "notes": "Yes/no on whether marchid is implemented; ARCH_ID_VALUE depends on it under Sm."
+  },
+  "PMP_GRANULARITY": {
+    "schema": {"type": "integer", "minimum": 2, "maximum": 66},
+    "definedBy": {"param": {"name": "NUM_PMP_ENTRIES", "greaterThan": 0}},
+    "confidence": "low",
+    "notes": "Granularity as log2 bytes with minimum 4 bytes (2); upper bound guessed; definedBy follows the PMP family."
+  },
+  "REPORT_ENCODING_IN_STVAL_ON_ILLEGAL_INSTRUCTION": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "S"}},
+    "confidence": "high",
+    "notes": "Optional stval reporting is a yes/no choice like the REPORT_VA_IN_STVAL_* family under S."
+  },
+  "SXLEN": {
+    "schema": {"type": "array", "items": {"type": "integer", "enum": [32, 64]}, "minItems": 1, "maxItems": 2, "uniqueItems": true},
+    "definedBy": {"extension": {"name": "S"}},
+    "confidence": "medium",
+    "notes": "Another file tests SXLEN with includes 32, so it is a set of supported XLEN values; S-mode parameter."
+  },
+  "S_MODE_ENDIANNESS": {
+    "schema": {"type": "string", "enum": ["little", "big", "dynamic"]},
+    "definedBy": {"extension": {"name": "S"}},
+    "confidence": "low",
+    "notes": "Choice of S-mode endianness (fixed little, fixed big, or writable SBE); enum names not given in the description."
+  },
+  "U_MODE_ENDIANNESS": {
+    "schema": {"type": "string", "enum": ["little", "big", "dynamic"]},
+    "definedBy": {"extension": {"name": "U"}},
+    "confidence": "low",
+    "notes": "Choice of U-mode endianness (fixed little, fixed big, or writable UBE); enum names not given in the description."
+  },
+  "VECTOR_FF_SEG_EXCEPTION_PARTIAL_LOAD": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "medium",
+    "notes": "Whether a subset of the segment is loaded is a yes/no choice like VECTOR_LS_SEG_PARTIAL_ACCESS under Zvl32b."
+  },
+  "VECTOR_LOAD_PAST_TRAP": {
+    "schema": {"type": "string", "enum": ["no_overwrite", "custom"]},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Follows the closest overwrite-past-fault example (string enum, Zvl32b); could also be a boolean."
+  },
+  "VECTOR_LS_WHOLEREG_MISALIGNED_LEGAL": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "medium",
+    "notes": "Whether misaligned whole-register loads/stores are allowed or raise an exception is a yes/no choice; vector extension Zvl32b."
+  }
+}

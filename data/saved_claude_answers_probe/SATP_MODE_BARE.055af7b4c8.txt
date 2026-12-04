@@ -1,0 +1,23 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: SATP_MODE_BARE
+long_name: Whether or not satp.MODE == Bare is supported
+description: |
+  Whether or not satp.MODE == Bare is supported.
+
+  When true, writing the encoding for Bare (0) to `satp.MODE` is allowed,
+  and address translation and protection are disabled for S-mode and U-mode.
+  When false, the Bare encoding is not supported and a write of Bare to `satp.MODE`
+  is ignored (the CSR retains its previous value).
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: S
+```

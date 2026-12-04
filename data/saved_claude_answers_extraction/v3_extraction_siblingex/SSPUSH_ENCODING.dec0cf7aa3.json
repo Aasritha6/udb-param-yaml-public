@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfiss"
+  }
+ },
+ "confidence": "low",
+ "notes": "Fixed encoding in Zicfiss; no real choice given, boolean guessed.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

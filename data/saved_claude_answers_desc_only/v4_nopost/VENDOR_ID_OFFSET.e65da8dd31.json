@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 127
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The mvendorid Offset field is 7 bits, so 0 to 127 after dropping the parity bit, and it belongs to the Sm mvendorid CSR; I added no MVENDORID_IMPLEMENTED condition because the description gives none.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 365,
+   "cache_read": 0,
+   "cache_creation": 5178
+  },
+  "cost_usd": 0.048732,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 4239,
+  "seconds": 6.3,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zicsr"
+    },
+    {
+     "name": "S"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Follows the *_INTR_IMPL family (supervisor interrupts implemented or not).",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

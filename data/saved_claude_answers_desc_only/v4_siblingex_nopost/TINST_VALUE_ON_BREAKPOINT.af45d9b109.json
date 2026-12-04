@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always zero",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as TINST_VALUE_ON_VIRTUAL_INSTRUCTION, and the description lists the two enum values.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 110,
+   "cache_read": 0,
+   "cache_creation": 4459
+  },
+  "cost_usd": 0.03788,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6096,
+  "seconds": 9.8,
+  "attempts": 1
+ }
+}

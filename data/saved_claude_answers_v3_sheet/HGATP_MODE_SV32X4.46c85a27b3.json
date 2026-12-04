@@ -1,0 +1,40 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "SXLEN",
+     "includes": 32
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Requires H with HS-mode XLEN of 32; UDB has no HSXLEN parameter, so this uses SXLEN with 'includes', following the SV32_VSMODE_TRANSLATION pattern.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 316,
+   "cache_read": 0,
+   "cache_creation": 4025
+  },
+  "cost_usd": 0.038528,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 10245,
+  "seconds": 12.7,
+  "attempts": 1,
+  "cells_sha": "93d42f530c9f",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

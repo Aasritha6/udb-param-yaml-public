@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvksh"
+  }
+ },
+ "confidence": "low",
+ "notes": "Whether vsm3c is supported for SEW other than 32; vsm3c belongs to Zvksh.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

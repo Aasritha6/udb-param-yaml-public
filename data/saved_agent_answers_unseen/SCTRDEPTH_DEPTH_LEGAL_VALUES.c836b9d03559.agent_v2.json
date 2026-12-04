@@ -1,0 +1,66 @@
+{
+ "name": "SCTRDEPTH_DEPTH_LEGAL_VALUES",
+ "cells_sha": "c836b9d03559",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:59:34",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 8,
+  "output": 475,
+  "cache_read": 6996,
+  "cache_creation": 3395
+ },
+ "cost_usd": 0.019046,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 619
+   },
+   "cost_usd": 0.0031748999999999996,
+   "seconds": 2.9,
+   "message_sha": "339e70cf9ec3"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Smctr\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 32,
+    "cache_read": 1749,
+    "cache_creation": 799
+   },
+   "cost_usd": 0.0036949,
+   "seconds": 3.2,
+   "message_sha": "29fc4978ed0a"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"enum\": [16, 32, 64, 128, 256]}, \"minItems\": 1, \"maxItems\": 5, \"uniqueItems\": true}, \"definedBy\": {\"extension\": {\"name\": \"Smctr\"}}, \"evidence\": {\"schema\": \"{16, 32, 64, 128, 256}, the hart may support one or more of these\", \"definedBy\": \"Smctr supported\"}, \"unsure\": [], \"notes\": \"Set of supported CTR depths; defined by Smctr.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 195,
+    "cache_read": 1749,
+    "cache_creation": 876
+   },
+   "cost_usd": 0.0056329,
+   "seconds": 3.8,
+   "message_sha": "deebd5ebf291"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"enum\": [16, 32, 64, 128, 256]}, \"minItems\": 1, \"maxItems\": 5, \"uniqueItems\": true}, \"definedBy\": {\"extension\": {\"name\": \"Smctr\"}}, \"evidence\": {\"schema\": \"{16, 32, 64, 128, 256}, the hart may support one or more of these\", \"definedBy\": \"Smctr supported\"}, \"unsure\": [], \"notes\": \"Set of supported CTR depths; defined by Smctr.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 196,
+    "cache_read": 1749,
+    "cache_creation": 1101
+   },
+   "cost_usd": 0.0065429,
+   "seconds": 2.5,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

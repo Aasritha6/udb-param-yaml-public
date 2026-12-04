@@ -1,0 +1,36 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 4,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "anyOf": [
+    {
+     "name": "Zicbom"
+    },
+    {
+     "name": "Zicboz"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Set of legal xenvcfg CMO field values; shape from *_LEGAL_VALUES examples, values not given.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

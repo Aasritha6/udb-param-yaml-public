@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The schema comes from the listed options 0 and 1; the row gives no condition, so H is inferred because vstvec is a hypervisor CSR, replacing the baseline's likely-wrong I.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.015436199999999999,
+  "duration_ms": 5256,
+  "effort": "high",
+  "seconds": 8.1,
+  "attempts": 1
+ }
+}

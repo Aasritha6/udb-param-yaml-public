@@ -1,0 +1,42 @@
+{
+ "name": "SCTRDEPTH_DEPTH_LEGAL_VALUES",
+ "cells_sha": "c836b9d03559",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:22:38",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 128081,
+  "cache_read": 8103,
+  "cache_creation": 90607
+ },
+ "cost_usd": 1.644072,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 6,
+    "output": 53,
+    "cache_read": 3786,
+    "cache_creation": 1076
+   },
+   "cost_usd": 0.0052246,
+   "seconds": 5.7,
+   "message_sha": "b4ce698fa486"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Smctr\"}}",
+   "tokens": {
+    "input": 6,
+    "output": 128028,
+    "cache_read": 4317,
+    "cache_creation": 89531
+   },
+   "cost_usd": 1.6388477,
+   "seconds": 572.2,
+   "message_sha": "29fc4978ed0a"
+  }
+ ]
+}

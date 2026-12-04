@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint32"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "MCOUNTINHIBIT_IMPLEMENTED",
+     "equal": true,
+     "reason": "The legal values of `mcountinhibit` only matter when the `mcountinhibit` CSR is implemented."
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "I read 'mask-value' as a 32-bit mask over mcountinhibit, fixed the typo in the Conditions cell to MCOUNTINHIBIT_IMPLEMENTED == true, and used Sm instead of the parser's I to match the sibling COUNTINHIBIT_EN.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 418,
+   "cache_read": 0,
+   "cache_creation": 4286
+  },
+  "cost_usd": 0.042656,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9257,
+  "seconds": 12.0,
+  "attempts": 1,
+  "cells_sha": "e4082890c8c4",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

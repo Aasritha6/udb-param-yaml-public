@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "minItems": 32,
+  "maxItems": 32
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Indexed by counter number (HPM_COUNTER_EN[3..31] in examples), so an array of 32 booleans like MCOUNTENABLE_EN, under Sm.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

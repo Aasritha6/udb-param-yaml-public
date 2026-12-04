@@ -1,0 +1,16 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "The XLEN < MXLEN condition cannot be expressed in UDB definedBy grammar; only the authoritative extension Sm is captured.",
+ "_meta": {
+  "cells_sha": "abd215038147",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

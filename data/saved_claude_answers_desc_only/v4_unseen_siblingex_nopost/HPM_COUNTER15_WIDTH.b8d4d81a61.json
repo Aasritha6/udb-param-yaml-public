@@ -1,0 +1,42 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "equal": true,
+     "reason": "Only exists when HPM_COUNTER_EN[15] is true (mhpmcounter15 is implemented)"
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "The 1 to 64 width range follows the spec's limit of up to 64 bits, and the HPM_COUNTER_EN[15] dependency is approximated because the allowed grammar has no array-index key.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 698,
+   "cache_read": 4633,
+   "cache_creation": 648
+  },
+  "cost_usd": 0.020079,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8129,
+  "seconds": 10.4,
+  "attempts": 1
+ }
+}

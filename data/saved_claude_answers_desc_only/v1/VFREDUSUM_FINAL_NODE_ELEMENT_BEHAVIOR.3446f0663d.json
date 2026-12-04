@@ -1,0 +1,19 @@
+{
+ "schema": {},
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "low",
+ "notes": "Legal Values and Conditions are empty and there is no rule tag, so the baseline is unchanged; the description suggests a boolean defined by the vector extension, but the row does not state either.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0114082,
+  "duration_ms": 4368,
+  "effort": "high",
+  "seconds": 7.5,
+  "attempts": 1
+ }
+}

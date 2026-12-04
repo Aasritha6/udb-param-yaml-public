@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as the load and store/AMO GPA-in-tval parameters, which are boolean and defined by H.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0050458,
+  "duration_ms": 4930,
+  "effort": "high",
+  "seconds": 8.1,
+  "attempts": 1
+ }
+}

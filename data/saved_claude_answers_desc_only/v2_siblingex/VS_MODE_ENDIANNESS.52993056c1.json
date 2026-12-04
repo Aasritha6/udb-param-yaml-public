@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "little",
+   "big",
+   "dynamic"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "The description lists three named endianness behaviours for VS-mode, which exists only with the H extension.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.033100000000000004,
+  "duration_ms": 7522,
+  "effort": "high",
+  "seconds": 10.2,
+  "attempts": 1
+ }
+}

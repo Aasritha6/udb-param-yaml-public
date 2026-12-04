@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "high",
+ "notes": "Yes/no implementation choice for an mctrctl field, which belongs to the Smctr extension.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.007442600000000001,
+  "duration_ms": 4720,
+  "effort": "high",
+  "seconds": 7.4,
+  "attempts": 1
+ }
+}

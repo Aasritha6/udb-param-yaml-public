@@ -1,0 +1,32 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "string",
+   "enum": [
+    "00",
+    "01",
+    "11"
+   ]
+  },
+  "minItems": 1
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zicbom"
+    },
+    {
+     "name": "S"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "The legal values are a subset of other params' values, implying a set/array of allowed encodings rather than a single enum string; schema shape is uncertain without more UDB context.",
+ "_meta": {
+  "cells_sha": "f61eff42b3f6",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

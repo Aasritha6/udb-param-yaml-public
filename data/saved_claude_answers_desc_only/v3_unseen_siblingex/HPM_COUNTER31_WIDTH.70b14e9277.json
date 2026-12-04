@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Zihpm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "equal": true,
+     "reason": "HPM_COUNTER31_WIDTH exists only when HPM_COUNTER_EN[31] is true"
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Width up to 64 bits per the description, gated by Zihpm and HPM_COUNTER_EN[31]; the grammar has no index key, so element 31 appears only in the reason text.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.017019999999999997,
+  "duration_ms": 10001,
+  "effort": "high",
+  "seconds": 12.7,
+  "attempts": 1
+ }
+}

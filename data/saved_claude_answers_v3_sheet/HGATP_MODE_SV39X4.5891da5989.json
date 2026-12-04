@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "SXLEN",
+     "includes": 64,
+     "reason": "Sv39x4 G-stage translation exists only when HS-mode XLEN is 64"
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Same shape as the SV39_VSMODE_TRANSLATION example; I mapped HSXLEN to UDB's SXLEN param (HS-mode XLEN is SXLEN), and that mapping is an assumption.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 329,
+   "cache_read": 3317,
+   "cache_creation": 708
+  },
+  "cost_usd": 0.012915,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9591,
+  "seconds": 12.7,
+  "attempts": 1,
+  "cells_sha": "4853c70cb034",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

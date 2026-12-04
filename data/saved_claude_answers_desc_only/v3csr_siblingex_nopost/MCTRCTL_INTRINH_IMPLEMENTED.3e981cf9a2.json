@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "high",
+ "notes": "This is a yes/no implemented flag for an mctrctl field, so it is a boolean defined by Smctr, the extension that owns the CSR.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 103,
+   "cache_read": 3173,
+   "cache_creation": 738
+  },
+  "cost_usd": 0.008607,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6909,
+  "seconds": 9.2,
+  "attempts": 1
+ }
+}

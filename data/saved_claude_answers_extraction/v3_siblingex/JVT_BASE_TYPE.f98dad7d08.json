@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "mask",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zcmt"
+  }
+ },
+ "confidence": "low",
+ "notes": "How legal jvt values are described; Zcmt like JVT_READ_ONLY.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

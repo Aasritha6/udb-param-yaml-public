@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint32"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "MCOUNTINHIBIT_IMPLEMENTED",
+     "equal": true,
+     "reason": "The mask only applies when the `mcountinhibit` CSR is implemented."
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "The mcountinhibit mask is a 32-bit value, so the schema is uint32; the condition's misspelled name was taken to mean MCOUNTINHIBIT_IMPLEMENTED, and Sm follows the sibling parameters, replacing the parser's I.",
+ "_meta": {
+  "backend": "cli",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 353,
+   "cache_read": 0,
+   "cache_creation": 4534
+  },
+  "cost_usd": 0.04334,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 11899,
+  "seconds": 14.4,
+  "attempts": 1,
+  "cells_sha": "2a7c64b3fce6",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zawrs"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Whether the stall may terminate early; Zawrs boolean like ZAWRS_NTO_IS_NOP.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

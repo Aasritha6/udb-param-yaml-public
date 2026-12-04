@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "H"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Follows the shared rw/read-only-0/read-only-1 enum of the stateen family; hstateen0 needs H plus Ssstateen, though there may also be an unstated tie to the matching mstateen0.ENVCFG parameter.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 412,
+   "cache_read": 0,
+   "cache_creation": 4531
+  },
+  "cost_usd": 0.044496,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9475,
+  "seconds": 13.2,
+  "attempts": 1
+ }
+}

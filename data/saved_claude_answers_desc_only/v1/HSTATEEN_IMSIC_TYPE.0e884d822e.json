@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "low",
+ "notes": "The schema enum comes straight from the description, but the row names no extension or condition, so definedBy keeps the baseline 'I' (likely wrong; hstateen0.IMSIC suggests H plus a stateen/AIA extension).",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0103478,
+  "duration_ms": 5515,
+  "effort": "high",
+  "seconds": 7.9,
+  "attempts": 1
+ }
+}

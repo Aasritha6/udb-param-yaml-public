@@ -1,0 +1,20 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "VSXLEN is defined by the H extension and takes exactly the values 32 or 64 as given.",
+ "_meta": {
+  "cells_sha": "4e2da7dea882",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

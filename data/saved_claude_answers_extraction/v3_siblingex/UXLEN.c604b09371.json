@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "enum": [
+    32,
+    64
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "U"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Follows SXLEN shape (set of supported XLENs) with U-mode extension U.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

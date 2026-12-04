@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "ELEN is a power of two of at least 8 bits; in practice the vector spec only allows 32 or 64, and UDB vector parameters are defined by Zvl32b.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.034215999999999996,
+  "duration_ms": 2616,
+  "effort": "high",
+  "seconds": 4.6,
+  "attempts": 1
+ }
+}

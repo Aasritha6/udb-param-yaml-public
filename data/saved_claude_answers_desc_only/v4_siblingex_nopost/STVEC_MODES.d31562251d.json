@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The parameter lists the supported stvec.MODE values (0 Direct, 1 Vectored), at least one of them, so it is an array; stvec belongs to S-mode.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 299,
+   "cache_read": 0,
+   "cache_creation": 4478
+  },
+  "cost_usd": 0.041812,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6991,
+  "seconds": 9.2,
+  "attempts": 1
+ }
+}

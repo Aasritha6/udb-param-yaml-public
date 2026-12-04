@@ -1,0 +1,27 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: SDTRIG_MCONTROL6_MASKMAX6
+long_name: Largest NAPOT range supported by mcontrol6 triggers
+description: |
+  Specifies the largest naturally aligned power-of-two (NAPOT) range that an
+  `mcontrol6` (type 6) match control trigger can support when `match` is set to 1
+  (NAPOT matching).
+
+  The largest supported NAPOT range is 2^SDTRIG_MCONTROL6_MASKMAX6^ bytes.
+  A value of 0 means that NAPOT matching (match = 1) is not supported.
+
+  The value is reported in the read-only `maskmax6` field of `tdata1` when `tdata1.type` is 6.
+schema:
+  type: integer
+  minimum: 0
+  maximum: 63
+definedBy:
+  extension:
+    name: Sdtrig
+```

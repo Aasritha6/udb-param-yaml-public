@@ -1,0 +1,18 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 16
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "high",
+ "notes": "ASIDLEN is an integer from 0 to 16, defined when the S (supervisor) extension is supported.",
+ "_meta": {
+  "cells_sha": "5875b7127093",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

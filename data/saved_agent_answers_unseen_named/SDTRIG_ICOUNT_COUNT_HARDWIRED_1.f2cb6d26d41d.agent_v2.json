@@ -1,0 +1,90 @@
+{
+ "name": "SDTRIG_ICOUNT_COUNT_HARDWIRED_1",
+ "cells_sha": "f2cb6d26d41d",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:13:37",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 12,
+  "output": 822,
+  "cache_read": 10494,
+  "cache_creation": 6941
+ },
+ "cost_usd": 0.037057,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}\n\n{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}\n\n{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 156,
+    "cache_read": 1749,
+    "cache_creation": 641
+   },
+   "cost_usd": 0.0043029,
+   "seconds": 4.2,
+   "message_sha": "7571a570e822"
+  },
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 872
+   },
+   "cost_usd": 0.0041869,
+   "seconds": 3.5,
+   "message_sha": "849ecd4a3e95"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"SDTRIG_ICOUNT\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 40,
+    "cache_read": 1749,
+    "cache_creation": 1145
+   },
+   "cost_usd": 0.0051589,
+   "seconds": 2.9,
+   "message_sha": "7a7d2be695c3"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 134,
+    "cache_read": 1749,
+    "cache_creation": 1280
+   },
+   "cost_usd": 0.0066389000000000005,
+   "seconds": 4.2,
+   "message_sha": "53413a30a9b0"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"param\": {\"name\": \"SDTRIG_ICOUNT_SUPPORTED_TRIGGERS\", \"includes\": true}}]}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and SDTRIG_ICOUNT_SUPPORTED_TRIGGERS includes true\"}, \"unsure\": [], \"notes\": \"Boolean param defined by Sdtrig and the icount supported triggers param.\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 219,
+    "cache_read": 1749,
+    "cache_creation": 1359
+   },
+   "cost_usd": 0.0078049,
+   "seconds": 4.3,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"allOf\": [{\"extension\": {\"name\": \"Sdtrig\"}}, {\"param\": {\"name\": \"SDTRIG_ICOUNT_SUPPORTED_TRIGGERS\", \"includes\": true}}]}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and SDTRIG_ICOUNT_SUPPORTED_TRIGGERS includes true\"}, \"unsure\": [], \"notes\": \"Boolean param defined by Sdtrig and the icount supported triggers param.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 221,
+    "cache_read": 1749,
+    "cache_creation": 1644
+   },
+   "cost_usd": 0.008964900000000001,
+   "seconds": 4.2,
+   "message_sha": "bb2415ef6e08"
+  }
+ ]
+}

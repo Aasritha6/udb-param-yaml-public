@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "never",
+   "precise",
+   "imprecise"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "low",
+ "notes": "Choice of when hardware sets mstatus.VS to Dirty; enum names not given in the description.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

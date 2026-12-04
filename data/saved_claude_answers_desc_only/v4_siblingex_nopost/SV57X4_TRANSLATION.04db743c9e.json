@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "SXLEN",
+     "includes": 64
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Sv57x4 is the 64-bit G-stage mode from H, so the SV57_VSMODE_TRANSLATION pattern is followed with SXLEN (an assumed name) in place of VSXLEN.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 517,
+   "cache_read": 3549,
+   "cache_creation": 584
+  },
+  "cost_usd": 0.01573,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6623,
+  "seconds": 8.4,
+  "attempts": 1
+ }
+}

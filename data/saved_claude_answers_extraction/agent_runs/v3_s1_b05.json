@@ -1,0 +1,32 @@
+{
+  "MSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Smstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "medium",
+    "notes": "Same family as MSTATEEN0_C_TYPE (rw/read-only-0/read-only-1); the JVT bit only matters when Zcmt is present."
+  },
+  "SATP_MODE_BARE": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "S"}},
+    "confidence": "medium",
+    "notes": "Whether satp.MODE=Bare is supported; satp belongs to S-mode."
+  },
+  "SCOUNTENABLE_EN": {
+    "schema": {"type": "array", "items": {"type": "boolean"}, "minItems": 32, "maxItems": 32},
+    "definedBy": {"extension": {"name": "S"}},
+    "confidence": "low",
+    "notes": "Per-counter enable bits of scounteren, any of which may be read-only zero, written as 32 booleans like HPM_COUNTER_EN."
+  },
+  "SSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Ssstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "low",
+    "notes": "Supervisor counterpart of MSTATEEN_JVT_TYPE, same rw/read-only enum, under Ssstateen with Zcmt."
+  },
+  "VENDOR_ID_BANK": {
+    "schema": {"type": "integer", "minimum": 0, "maximum": 33554431},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "Bank field of mvendorid (25 bits); 0 means not implemented; machine-mode ID register so Sm."
+  }
+}

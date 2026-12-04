@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 33554431
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The mvendorid Bank field spans bits 31:7, so it holds a 25-bit unsigned value; the mvendorid CSR is defined by Sm.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 378,
+   "cache_read": 0,
+   "cache_creation": 3977
+  },
+  "cost_usd": 0.039384,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8631,
+  "seconds": 10.6,
+  "attempts": 1
+ }
+}

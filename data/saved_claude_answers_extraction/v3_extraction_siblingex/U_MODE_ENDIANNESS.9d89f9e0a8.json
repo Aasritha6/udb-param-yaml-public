@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "little",
+   "big",
+   "dynamic"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "U"
+  }
+ },
+ "confidence": "low",
+ "notes": "Endianness behaviour of U-mode (fixed little, fixed big, or UBE writable); values not given in description.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

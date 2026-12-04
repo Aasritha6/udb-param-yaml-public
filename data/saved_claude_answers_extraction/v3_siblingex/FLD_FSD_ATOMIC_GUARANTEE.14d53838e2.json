@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "D"
+  }
+ },
+ "confidence": "low",
+ "notes": "Yes/no on whether FLD/FSD are atomic; tied to D since FLD/FSD are D instructions.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

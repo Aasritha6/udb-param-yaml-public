@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "anyOf": [
+    {
+     "name": "Smmpm"
+    },
+    {
+     "name": "Smnpm"
+    },
+    {
+     "name": "Ssnpm"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Whether supported PMLEN values depend on privilege mode.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

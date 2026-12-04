@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfiss"
+  }
+ },
+ "confidence": "high",
+ "notes": "This follows the REPORT_CAUSE_IN_*_ON_LANDING_PAD_SOFTWARE_CHECK family (a boolean choice), and shadow-stack checks belong to Zicfiss.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 130,
+   "cache_read": 0,
+   "cache_creation": 4085
+  },
+  "cost_usd": 0.035288,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6590,
+  "seconds": 8.9,
+  "attempts": 1
+ }
+}

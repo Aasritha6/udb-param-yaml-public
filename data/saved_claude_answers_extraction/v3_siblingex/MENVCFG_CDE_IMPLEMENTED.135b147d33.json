@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smcdeleg"
+  }
+ },
+ "confidence": "medium",
+ "notes": "CDE tied to Smcdeleg per description; implemented flag is boolean.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

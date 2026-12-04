@@ -1,0 +1,42 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "includes": true,
+     "reason": "Exists only when HPM_COUNTER_EN[20] is true"
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Width up to 64 bits, defined under Sm like mhpmcounter20; the 'includes true' form cannot point to element [20], so this condition is only approximate.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 577,
+   "cache_read": 4633,
+   "cache_creation": 648
+  },
+  "cost_usd": 0.017659,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 11038,
+  "seconds": 13.4,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "schema": {},
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "low",
+ "notes": "Legal Values and Conditions are empty, so the baseline is returned unchanged; the description suggests an array of FS encodings, but the row does not specify it.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0118642,
+  "duration_ms": 6256,
+  "effort": "high",
+  "seconds": 8.5,
+  "attempts": 1
+ }
+}

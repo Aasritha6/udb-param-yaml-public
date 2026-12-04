@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   0,
+   16,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Description gives zero, 16 or 64 entries.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

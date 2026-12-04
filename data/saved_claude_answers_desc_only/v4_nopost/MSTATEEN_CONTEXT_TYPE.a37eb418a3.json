@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sdtrig"
+    },
+    {
+     "name": "Smstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Mirrors HSTATEEN_CONTEXT_TYPE (Sdtrig-gated CONTEXT bit), with Smstateen replacing H and Ssstateen for the machine-level CSR.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 246,
+   "cache_read": 0,
+   "cache_creation": 4498
+  },
+  "cost_usd": 0.040912,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 10238,
+  "seconds": 11.7,
+  "attempts": 1
+ }
+}

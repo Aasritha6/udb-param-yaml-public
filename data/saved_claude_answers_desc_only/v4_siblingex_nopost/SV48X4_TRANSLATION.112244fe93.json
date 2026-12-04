@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "SXLEN",
+     "includes": 64
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Sv48x4 is the hypervisor's G-stage mode and needs a 64-bit HS-mode, so it is tied to H with SXLEN including 64, following the VS-stage examples.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 265,
+   "cache_read": 3549,
+   "cache_creation": 584
+  },
+  "cost_usd": 0.01069,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7442,
+  "seconds": 9.6,
+  "attempts": 1
+ }
+}

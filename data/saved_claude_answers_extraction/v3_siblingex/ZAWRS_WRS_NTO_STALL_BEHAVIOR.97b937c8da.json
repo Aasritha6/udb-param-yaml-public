@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zawrs"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same family as ZAWRS_NTO_IS_NOP; yes/no stall behaviour of WRS.NTO.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

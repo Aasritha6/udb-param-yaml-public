@@ -1,0 +1,42 @@
+{
+ "name": "SUPPORTED_PMLEN_SMNPM7",
+ "cells_sha": "0a6bf0d1fa9f",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:48:25",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 4,
+  "output": 620,
+  "cache_read": 3498,
+  "cache_creation": 1417
+ },
+ "cost_usd": 0.012226,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 620
+   },
+   "cost_usd": 0.0031789,
+   "seconds": 2.3,
+   "message_sha": "3dfce7562fc2"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Smnpm</parameter>\n</invoke>\n\n\n\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smnpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smnpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if-then clause, so it limits values and is left out\"], \"notes\": \"Schema from Legal Values; definedBy is Smnpm named in Conditions.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 568,
+    "cache_read": 1749,
+    "cache_creation": 797
+   },
+   "cost_usd": 0.0090469,
+   "seconds": 6.3,
+   "message_sha": "d309f362e67f"
+  }
+ ]
+}

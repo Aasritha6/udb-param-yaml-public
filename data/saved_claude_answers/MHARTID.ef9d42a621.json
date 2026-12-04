@@ -1,0 +1,16 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "low",
+ "notes": "No legal values specified; uint64 is assumed since mhartid is a full XLEN-wide CSR, but the exact schema type is not given in the row.",
+ "_meta": {
+  "cells_sha": "29be2419baf6",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

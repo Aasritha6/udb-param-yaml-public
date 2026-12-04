@@ -1,0 +1,78 @@
+{
+ "name": "VSTVEC_MODES",
+ "cells_sha": "65add320ddfd",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:13:32",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 936,
+  "cache_read": 8745,
+  "cache_creation": 5778
+ },
+ "cost_usd": 0.033367,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 618
+   },
+   "cost_usd": 0.0030608999999999996,
+   "seconds": 4.1,
+   "message_sha": "929fd4c4e9fe"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">H</parameter>\n</invoke>\n\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"enum\": [0, 1]}, \"minItems\": 1, \"maxItems\": 2, \"uniqueItems\": true}, \"definedBy\": {\"extension\": {\"name\": \"H\"}}, \"evidence\": {\"schema\": \"{0, 1}, the hart may support one or more of these\", \"definedBy\": \"H supported\"}, \"unsure\": [], \"notes\": \"Set of modes with implementation support; defined by H.\"}</parameter>\n</invoke>\n\n<invoke name=\"submit\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"enum\": [0, 1]}, \"minItems\": 1, \"maxItems\": 2, \"uniqueItems\": true}, \"definedBy\": {\"extension\": {\"name\": \"H\"}}, \"evidence\": {\"schema\": \"{0, 1}, the hart may support one or more of these\", \"definedBy\": \"H supported\"}, \"unsure\": [], \"notes\": \"Set of modes with implementation support; defined by H.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 533,
+    "cache_read": 1749,
+    "cache_creation": 855
+   },
+   "cost_usd": 0.0089289,
+   "seconds": 5.9,
+   "message_sha": "33d5c5673f94"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"H\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 25,
+    "cache_read": 1749,
+    "cache_creation": 1323
+   },
+   "cost_usd": 0.0057209,
+   "seconds": 2.8,
+   "message_sha": "5d4394fac738"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"enum\": [0, 1]}, \"minItems\": 1, \"maxItems\": 2, \"uniqueItems\": true}, \"definedBy\": {\"extension\": {\"name\": \"H\"}}, \"evidence\": {\"schema\": \"{0, 1}, the hart may support one or more of these\", \"definedBy\": \"H supported\"}, \"unsure\": [], \"notes\": \"Set of modes with implementation support; defined by H.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 168,
+    "cache_read": 1749,
+    "cache_creation": 1392
+   },
+   "cost_usd": 0.0074269,
+   "seconds": 4.2,
+   "message_sha": "8f4ee3bf0784"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"enum\": [0, 1]}, \"minItems\": 1, \"maxItems\": 2, \"uniqueItems\": true}, \"definedBy\": {\"extension\": {\"name\": \"H\"}}, \"evidence\": {\"schema\": \"{0, 1}, the hart may support one or more of these\", \"definedBy\": \"H supported\"}, \"unsure\": [], \"notes\": \"Set of modes with implementation support; defined by H.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 169,
+    "cache_read": 1749,
+    "cache_creation": 1590
+   },
+   "cost_usd": 0.0082289,
+   "seconds": 4.1,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

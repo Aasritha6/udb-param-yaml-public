@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "S"
+    },
+    {
+     "name": "Smstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same three-value enum as the other mstateen0 bit-type parameters; S plus Smstateen is a guess because SE0 gates sstateen0/hstateen0, which need S-mode.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 348,
+   "cache_read": 3840,
+   "cache_creation": 717
+  },
+  "cost_usd": 0.013472,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8830,
+  "seconds": 12.4,
+  "attempts": 1
+ }
+}

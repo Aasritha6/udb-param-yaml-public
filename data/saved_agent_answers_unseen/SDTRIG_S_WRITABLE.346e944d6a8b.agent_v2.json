@@ -1,0 +1,78 @@
+{
+ "name": "SDTRIG_S_WRITABLE",
+ "cells_sha": "346e944d6a8b",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T09:01:11",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 387,
+  "cache_read": 8745,
+  "cache_creation": 4461
+ },
+ "cost_usd": 0.022609,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 619
+   },
+   "cost_usd": 0.0030648999999999997,
+   "seconds": 3.0,
+   "message_sha": "b7c75d5e5e9d"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 30,
+    "cache_read": 1749,
+    "cache_creation": 823
+   },
+   "cost_usd": 0.0037708999999999998,
+   "seconds": 2.7,
+   "message_sha": "7d8ba78f3432"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"S\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 25,
+    "cache_read": 1749,
+    "cache_creation": 902
+   },
+   "cost_usd": 0.0040369,
+   "seconds": 2.9,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Sdtrig\"}, {\"name\": \"S\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and S supported\"}, \"unsure\": [], \"notes\": \"Boolean param defined by Sdtrig and S.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 145,
+    "cache_read": 1749,
+    "cache_creation": 971
+   },
+   "cost_usd": 0.005512899999999999,
+   "seconds": 3.6,
+   "message_sha": "17b8b88f8348"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Sdtrig\"}, {\"name\": \"S\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and S supported\"}, \"unsure\": [], \"notes\": \"Boolean param defined by Sdtrig and S.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 146,
+    "cache_read": 1749,
+    "cache_creation": 1146
+   },
+   "cost_usd": 0.0062229,
+   "seconds": 4.8,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

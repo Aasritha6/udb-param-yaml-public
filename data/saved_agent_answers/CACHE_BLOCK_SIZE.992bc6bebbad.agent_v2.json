@@ -1,0 +1,102 @@
+{
+ "name": "CACHE_BLOCK_SIZE",
+ "cells_sha": "992bc6bebbad",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:45:32",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 14,
+  "output": 895,
+  "cache_read": 12243,
+  "cache_creation": 7040
+ },
+ "cost_usd": 0.038362,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 1749,
+    "cache_creation": 618
+   },
+   "cost_usd": 0.0030608999999999996,
+   "seconds": 3.5,
+   "message_sha": "e44300398981"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Zicbom</parameter>\n</invoke>\n\n\n\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Zicboz</parameter>\n</invoke>\n\n\n\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Zicbop</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 232,
+    "cache_read": 1749,
+    "cache_creation": 755
+   },
+   "cost_usd": 0.0055189,
+   "seconds": 3.5,
+   "message_sha": "cecf1a8c23fa"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Zicbom\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 945
+   },
+   "cost_usd": 0.0042489,
+   "seconds": 3.3,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Zicboz\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 1022
+   },
+   "cost_usd": 0.004556899999999999,
+   "seconds": 4.5,
+   "message_sha": "47784e34f33e"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Zicbop\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 1099
+   },
+   "cost_usd": 0.0048649,
+   "seconds": 3.5,
+   "message_sha": "0e7edefda0c1"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n</invoke>\n```json\n{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": {\"extension\": {\"anyOf\": [{\"name\": \"Zicbom\"}, {\"name\": \"Zicboz\"}, {\"name\": \"Zicbop\"}]}}, \"evidence\": {\"schema\": \"2, 4, 8, ...\", \"definedBy\": \"Any of Zicbom, Zicboz, Zicbop are supported\"}, \"unsure\": [\"schema: Legal Values list ends in '...' with no last value\"], \"notes\": \"definedBy is any of the three cache-block extensions; schema left null.\"}}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 335,
+    "cache_read": 1749,
+    "cache_creation": 1176
+   },
+   "cost_usd": 0.0082329,
+   "seconds": 4.4,
+   "message_sha": "b372f0fe36af"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": {\"extension\": {\"anyOf\": [{\"name\": \"Zicbom\"}, {\"name\": \"Zicboz\"}, {\"name\": \"Zicbop\"}]}}, \"evidence\": {\"schema\": \"2, 4, 8, ...\", \"definedBy\": \"Any of Zicbom, Zicboz, Zicbop are supported\"}, \"unsure\": [\"schema: Legal Values list ends in '...' with no last value\"], \"notes\": \"definedBy is any of the three cache-block extensions; schema left null.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 200,
+    "cache_read": 1749,
+    "cache_creation": 1425
+   },
+   "cost_usd": 0.007878900000000001,
+   "seconds": 4.0,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

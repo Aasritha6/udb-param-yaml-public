@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "additive_identity",
+   "copy"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as VFREDUSUM_FINAL_NODE_ELEMENT_BEHAVIOR; the description names the two behaviours, additive identity or copy.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.033892,
+  "duration_ms": 2663,
+  "effort": "high",
+  "seconds": 4.8,
+  "attempts": 1
+ }
+}

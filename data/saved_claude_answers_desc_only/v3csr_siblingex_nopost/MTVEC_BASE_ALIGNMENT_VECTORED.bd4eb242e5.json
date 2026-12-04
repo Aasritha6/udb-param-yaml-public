@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 4
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The alignment is a byte count with a minimum of 4 stated in the description, and mtvec is defined by Sm; no upper bound is given and no tie to another parameter's value is stated.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 491,
+   "cache_read": 0,
+   "cache_creation": 3996
+  },
+  "cost_usd": 0.041796,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 11254,
+  "seconds": 13.4,
+  "attempts": 1
+ }
+}

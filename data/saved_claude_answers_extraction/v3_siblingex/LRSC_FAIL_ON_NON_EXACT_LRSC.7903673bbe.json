@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zalrsc"
+  }
+ },
+ "confidence": "high",
+ "notes": "Yes/no SC failure behaviour, same family as LRSC_FAIL_ON_VA_SYNONYM.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

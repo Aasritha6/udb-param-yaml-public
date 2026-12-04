@@ -65,7 +65,7 @@ python scripts/pipeline.py --xlsx ../SHEET.xlsx --udb ../riscv-unified-db -o out
 Which backend `auto` picks, and how to set a key safely: "Choosing a Claude backend" below. New answers go to `llm_cache/`; replay them
 with `--llm cached --llm-cache llm_cache`. A new prompt: copy an existing version to a new folder `prompts/<new version>/` (never edit an existing one), edit `system.md`,
 run with `--prompt-version v2 --log-results`, compare with the v1 line in `results/RESULTS_LOG.md`.
-(Saved answers are not in this public copy.) Each prompt version other than v1 keeps its own folders: saved answers `data/saved_claude_answers_<version>/` (what `--llm cached` replays) and new answers `llm_cache/<version>/`. `--prompt-version v3_sheet` retrieves similar real UDB files as examples per row (never a "Current UDB name" of the sheet, never the row itself); replay: `--llm cached --prompt-version v3_sheet` (both 9/20, the same as the rules, with UXLEN's schema worse, so it is not the default).
+Each prompt version other than v1 keeps its own folders: saved answers `data/saved_claude_answers_<version>/` (what `--llm cached` replays) and new answers `llm_cache/<version>/`. `--prompt-version v3_sheet` retrieves similar real UDB files as examples per row (never a "Current UDB name" of the sheet, never the row itself); replay: `--llm cached --prompt-version v3_sheet` (both 9/20, the same as the rules, with UXLEN's schema worse, so it is not the default).
 
 ## 5. New UDB parameters for the sheet
 Moved to `udb-param-sheet-sync` (its own HOW_TO_RUN.md).
@@ -120,7 +120,7 @@ python scripts/benchmark_description_only.py --gt ../ground_truth.json --udb ../
 ```
 Every new answer is saved with its backend, model, effort, tokens and cost (`_meta`), and each run writes the same to `run_manifest.json`,
 so `--llm cached` replays answers from either backend. A real sheet run with `api` or `cli` saves new answers to `llm_cache/` (git-ignored),
-not to the saved-answers folder, so it never changes what `--llm cached` replays.
+not to `data/saved_claude_answers/`, so it never changes what `--llm cached` replays.
 
 Measured cost per full run (`claude -p`, claude-opus-5-5, effort high, cost as reported by the CLI; from the `_meta` of the saved answers):
 

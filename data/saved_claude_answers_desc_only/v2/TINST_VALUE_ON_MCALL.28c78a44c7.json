@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always zero",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as TINST_VALUE_ON_SCALL/VSCALL, which use a two-value string enum and are defined by H.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.03402,
+  "duration_ms": 2611,
+  "effort": "high",
+  "seconds": 5.1,
+  "attempts": 1
+ }
+}

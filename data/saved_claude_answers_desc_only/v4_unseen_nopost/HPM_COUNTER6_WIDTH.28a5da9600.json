@@ -1,0 +1,42 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "includes": true,
+     "reason": "mhpmcounter6 is implemented only when HPM_COUNTER_EN[6] is true"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Width is an integer up to 64 bits; it exists only when counter 6 is enabled, and that per-index condition is approximated here with a param condition on HPM_COUNTER_EN.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 207,
+   "cache_read": 4633,
+   "cache_creation": 648
+  },
+  "cost_usd": 0.010259,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6014,
+  "seconds": 8.3,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvksed"
+  }
+ },
+ "confidence": "low",
+ "notes": "Whether vsm4r is supported for SEW other than 32; vsm4r belongs to Zvksed.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

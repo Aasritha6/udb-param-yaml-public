@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "read-only-0",
+   "read-only-1",
+   "rw"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdext"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same three-way field-behaviour string enum as the *STATEEN_*_TYPE family, ordered as in the description, defined by Sdext which owns dcsr.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 132,
+   "cache_read": 3591,
+   "cache_creation": 781
+  },
+  "cost_usd": 0.009614,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7126,
+  "seconds": 9.1,
+  "attempts": 1
+ }
+}

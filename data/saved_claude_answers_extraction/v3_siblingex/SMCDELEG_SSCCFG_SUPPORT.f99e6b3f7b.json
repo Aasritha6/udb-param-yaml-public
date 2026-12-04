@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smcdeleg"
+  }
+ },
+ "confidence": "low",
+ "notes": "Counter delegation to S-mode via Smcdeleg/Ssccfg; boolean.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

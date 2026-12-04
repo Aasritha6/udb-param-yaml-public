@@ -1,0 +1,43 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "extension": {
+     "anyOf": [
+      {
+       "name": "Smstateen"
+      },
+      {
+       "name": "Ssstateen"
+      }
+     ]
+    }
+   },
+   {
+    "extension": {
+     "name": "Ssaia"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Follows HSTATEEN0_C_TYPE shape with AIA (IMSIC) extension added.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

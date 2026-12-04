@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zfinx"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Follows the *STATEEN_*_TYPE family, assuming Zfinx owns the FCSR bit and Ssstateen owns sstateen0; S or the other Z*inx extensions may also appear.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 352,
+   "cache_read": 3591,
+   "cache_creation": 781
+  },
+  "cost_usd": 0.014014,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8814,
+  "seconds": 10.3,
+  "attempts": 1
+ }
+}

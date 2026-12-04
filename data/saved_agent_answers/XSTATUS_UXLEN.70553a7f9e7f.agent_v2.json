@@ -1,0 +1,66 @@
+{
+ "name": "XSTATUS_UXLEN",
+ "cells_sha": "70553a7f9e7f",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:47:20",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 8,
+  "output": 1533,
+  "cache_read": 6996,
+  "cache_creation": 3222
+ },
+ "cost_usd": 0.028934,
+ "tries": [
+  {
+   "reply": "",
+   "tokens": {
+    "input": 2,
+    "output": 749,
+    "cache_read": 1749,
+    "cache_creation": 620
+   },
+   "cost_usd": 0.0101489,
+   "seconds": 7.0,
+   "message_sha": "82851be23d57"
+  },
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 699
+   },
+   "cost_usd": 0.0034948999999999996,
+   "seconds": 3.2,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"U\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 240,
+    "cache_read": 1749,
+    "cache_creation": 917
+   },
+   "cost_usd": 0.0062469,
+   "seconds": 3.1,
+   "message_sha": "a3e411ed6da7"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"string\", \"enum\": [\"ro1\", \"ro2\", \"rw\"]}, \"definedBy\": {\"extension\": {\"name\": \"U\"}}, \"evidence\": {\"schema\": \"{ro1, ro2, rw}\", \"definedBy\": \"If U-mode unimplemented then ro0 else if S-mode is implemented then PARAM_23 \u2264 SXLEN else PARAM_23 \u2264 MXLEN\"}, \"unsure\": [\"definedBy: S-mode/SXLEN and MXLEN comparisons only select the value, so they are left out\"], \"notes\": \"WARL codes kept as written; U is the condition from the first if-clause.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 492,
+    "cache_read": 1749,
+    "cache_creation": 986
+   },
+   "cost_usd": 0.0090429,
+   "seconds": 5.3,
+   "message_sha": "9891b6d0e04c"
+  }
+ ]
+}

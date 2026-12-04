@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "M"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description implies a boolean, and M replaces the baseline's I because the parameter controls misa.M, though the row gives no explicit condition.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0100602,
+  "duration_ms": 6521,
+  "effort": "high",
+  "seconds": 9.2,
+  "attempts": 1
+ }
+}

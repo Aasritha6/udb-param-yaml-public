@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "No_reentrancy_support",
+   "Use_interrupt_enables",
+   "Use_tcontrol"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description names three behaviours, so this is a string enum defined by Sdtrig like its sibling parameters; the Use_tcontrol tie to TCONTROL_IMPLEMENTED applies to one value only, so it is left out of definedBy.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.037616,
+  "duration_ms": 7480,
+  "effort": "high",
+  "seconds": 10.2,
+  "attempts": 1
+ }
+}

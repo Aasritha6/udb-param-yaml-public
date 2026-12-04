@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zkr"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Implemented-or-read-zero choice for the entropy-source test CSR mnoise (Zkr).",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

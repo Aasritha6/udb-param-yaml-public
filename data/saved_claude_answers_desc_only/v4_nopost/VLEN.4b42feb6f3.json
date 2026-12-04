@@ -1,0 +1,43 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   8192,
+   16384,
+   32768,
+   65536
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "VLEN is a power of two from 32 (Zvl32b minimum) up to 65536 (2^16 spec limit), and vector params use Zvl32b in definedBy.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 332,
+   "cache_read": 0,
+   "cache_creation": 4510
+  },
+  "cost_usd": 0.042728,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6961,
+  "seconds": 9.3,
+  "attempts": 1
+ }
+}

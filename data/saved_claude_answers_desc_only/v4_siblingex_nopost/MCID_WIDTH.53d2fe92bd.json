@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 12
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Ssqosid"
+  }
+ },
+ "confidence": "medium",
+ "notes": "MCID is a field of the Ssqosid srmcfg CSR at bits 27:16, so its width is an integer up to 12; the lower bound of 1 is a guess.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 262,
+   "cache_read": 0,
+   "cache_creation": 5281
+  },
+  "cost_usd": 0.047496,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6840,
+  "seconds": 9.9,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "H"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Uses the same rw/read-only-0/read-only-1 enum as the MSTATEEN_*_TYPE examples; definedBy assumes the H and Ssstateen pair, and leaves out Sdtrig (which defines the CONTEXT state) and any version constraint.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 468,
+   "cache_read": 0,
+   "cache_creation": 4517
+  },
+  "cost_usd": 0.045504,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9239,
+  "seconds": 12.8,
+  "attempts": 1
+ }
+}

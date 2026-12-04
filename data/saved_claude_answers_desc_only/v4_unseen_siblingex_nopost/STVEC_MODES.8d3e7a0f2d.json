@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "A list of the supported stvec.MODE encodings (0 = Direct, 1 = Vectored), defined by the S extension, following the MTVEC_MODES pattern from memory since none was in the examples.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 248,
+   "cache_read": 0,
+   "cache_creation": 4455
+  },
+  "cost_usd": 0.040608,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7966,
+  "seconds": 10.0,
+  "attempts": 1
+ }
+}

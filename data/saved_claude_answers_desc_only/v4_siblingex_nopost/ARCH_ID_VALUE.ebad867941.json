@@ -1,0 +1,40 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "MARCHID_IMPLEMENTED",
+     "equal": true,
+     "reason": "marchid value only matters when marchid is implemented"
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "The MARCHID_IMPLEMENTED example says this value applies only when marchid is implemented, and marchid is an MXLEN-wide CSR, so uint64 is the likely schema.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 468,
+   "cache_read": 0,
+   "cache_creation": 4054
+  },
+  "cost_usd": 0.0418,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8384,
+  "seconds": 10.5,
+  "attempts": 1
+ }
+}

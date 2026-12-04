@@ -1,0 +1,37 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "S"
+    },
+    {
+     "noneOf": [
+      {
+       "name": "Sv32"
+      },
+      {
+       "name": "Sv39"
+      },
+      {
+       "name": "Sv48"
+      },
+      {
+       "name": "Sv57"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Applies only when satp.MODE is read-only Bare, like TRAP_ON_SFENCE_VMA_WHEN_SATP_MODE_IS_READ_ONLY.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

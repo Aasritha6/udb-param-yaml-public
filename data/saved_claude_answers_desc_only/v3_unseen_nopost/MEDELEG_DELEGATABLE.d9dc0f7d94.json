@@ -1,0 +1,87 @@
+{
+ "schema": {
+  "type": "array",
+  "items": [
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "const": false
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "type": "boolean"
+   },
+   {
+    "const": false
+   }
+  ],
+  "additionalItems": {
+   "type": "boolean"
+  },
+  "minItems": 64,
+  "maxItems": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "low",
+ "notes": "Modeled on the HPM_COUNTER_EN per-bit boolean array, with entries 11 and 16 fixed to false; medeleg exists only with S-mode, and the 64-entry length is a guess.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 587,
+   "cache_read": 0,
+   "cache_creation": 4308
+  },
+  "cost_usd": 0.046212,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9002,
+  "seconds": 11.0,
+  "attempts": 1
+ }
+}

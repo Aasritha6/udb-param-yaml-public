@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a yes/no choice on whether a trigger-module (Sdtrig textra) mhselect option is supported; it may also require H, since VMID comes from hgatp.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 214,
+   "cache_read": 0,
+   "cache_creation": 5223
+  },
+  "cost_usd": 0.046072,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7342,
+  "seconds": 9.7,
+  "attempts": 1
+ }
+}

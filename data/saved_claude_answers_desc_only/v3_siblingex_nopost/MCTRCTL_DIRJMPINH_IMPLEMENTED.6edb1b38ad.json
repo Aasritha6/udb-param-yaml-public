@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "high",
+ "notes": "mctrctl is the M-mode CTR control CSR from Smctr; yes/no implemented choice is a boolean.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0075826,
+  "duration_ms": 2387,
+  "effort": "high",
+  "seconds": 5.3,
+  "attempts": 1
+ }
+}

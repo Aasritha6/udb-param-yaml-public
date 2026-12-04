@@ -1,0 +1,78 @@
+{
+ "name": "HEDELEG_IAM_WRITABLE",
+ "cells_sha": "3ccf36418c08",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:57:31",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 424,
+  "cache_read": 8745,
+  "cache_creation": 5170
+ },
+ "cost_usd": 0.025815,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 619
+   },
+   "cost_usd": 0.0031748999999999996,
+   "seconds": 5.0,
+   "message_sha": "fbd3ed728b37"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"H\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 40,
+    "cache_read": 1749,
+    "cache_creation": 1004
+   },
+   "cost_usd": 0.0045949,
+   "seconds": 5.4,
+   "message_sha": "8c2da3ffa23b"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Zca\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 27,
+    "cache_read": 1749,
+    "cache_creation": 1073
+   },
+   "cost_usd": 0.0047409,
+   "seconds": 4.4,
+   "message_sha": "8f4ee3bf0784"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"H\"}, {\"name\": \"Zca\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"H and Zca supported\"}, \"unsure\": [], \"notes\": \"Boolean schema from Legal Values; definedBy from Conditions naming H and Zca.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 152,
+    "cache_read": 1749,
+    "cache_creation": 1146
+   },
+   "cost_usd": 0.006282900000000001,
+   "seconds": 4.6,
+   "message_sha": "11317b8547c3"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"H\"}, {\"name\": \"Zca\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"H and Zca supported\"}, \"unsure\": [], \"notes\": \"Boolean schema from Legal Values; definedBy from Conditions naming H and Zca.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 153,
+    "cache_read": 1749,
+    "cache_creation": 1328
+   },
+   "cost_usd": 0.0070209,
+   "seconds": 3.2,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

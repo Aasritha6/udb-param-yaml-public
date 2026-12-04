@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm",
+   "version": ">= 1.12.0"
+  }
+ },
+ "confidence": "medium",
+ "notes": "mconfigptr is an MXLEN-wide M-mode CSR added in privileged spec 1.12, so the parameter is a uint64 address defined by Sm >= 1.12.0.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 356,
+   "cache_read": 0,
+   "cache_creation": 4164
+  },
+  "cost_usd": 0.04044,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7896,
+  "seconds": 12.7,
+  "attempts": 1
+ }
+}

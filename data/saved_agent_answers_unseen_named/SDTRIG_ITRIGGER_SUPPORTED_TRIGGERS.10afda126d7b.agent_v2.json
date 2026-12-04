@@ -1,0 +1,78 @@
+{
+ "name": "SDTRIG_ITRIGGER_SUPPORTED_TRIGGERS",
+ "cells_sha": "10afda126d7b",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:13:57",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 2135,
+  "cache_read": 8745,
+  "cache_creation": 6686
+ },
+ "cost_usd": 0.048989,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 34,
+    "cache_read": 1749,
+    "cache_creation": 641
+   },
+   "cost_usd": 0.0030829,
+   "seconds": 3.3,
+   "message_sha": "2ad0ccd0141a"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Sdtrig</parameter>\n</invoke>\n\n{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 268,
+    "cache_read": 1749,
+    "cache_creation": 792
+   },
+   "cost_usd": 0.0060269,
+   "seconds": 5.1,
+   "message_sha": "9f33d3b6345b"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, a parameter, not a number, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans; Sdtrig from Conditions.\"}</parameter>\n</invoke>\n\n{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, a parameter, not a number, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans; Sdtrig from Conditions.\"}}}\n\n\n<invoke name=\"submit\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, a parameter, not a number, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans; Sdtrig from Conditions.\"}</parameter>\n</invoke>\n\n{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, a parameter, not a number, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans; Sdtrig from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 1198,
+    "cache_read": 1749,
+    "cache_creation": 909
+   },
+   "cost_usd": 0.0157949,
+   "seconds": 9.1,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, a parameter, not a number, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans; Sdtrig from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 251,
+    "cache_read": 1749,
+    "cache_creation": 2007
+   },
+   "cost_usd": 0.0107169,
+   "seconds": 4.3,
+   "message_sha": "746e1ab55646"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Indicates which triggers support itrigger. Entry i is true if the trigger selected by tselect=i supports itrigger. Must have exactly SDTRIG_NUM_TRIGGERS entries.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: no cell says 'array' or gives a type and length. The length is the parameter SDTRIG_NUM_TRIGGERS, not a number, so the schema is left null.\"], \"notes\": \"definedBy is Sdtrig from the Conditions cell; schema is null because no cell states the type.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 384,
+    "cache_read": 1749,
+    "cache_creation": 2337
+   },
+   "cost_usd": 0.013366900000000001,
+   "seconds": 4.9,
+   "message_sha": "d1b8fd640eff"
+  }
+ ]
+}

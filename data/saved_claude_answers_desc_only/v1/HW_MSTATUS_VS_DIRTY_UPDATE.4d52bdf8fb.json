@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "never",
+   "precise",
+   "imprecise"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "V"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The enum comes straight from the values table; the row names no extension, so V is inferred from the mstatus.VS and vector-register wording, replacing the baseline's I.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0131762,
+  "duration_ms": 4931,
+  "effort": "high",
+  "seconds": 7.8,
+  "attempts": 1
+ }
+}

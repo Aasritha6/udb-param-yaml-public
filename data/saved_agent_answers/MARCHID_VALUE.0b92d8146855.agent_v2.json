@@ -1,0 +1,42 @@
+{
+ "name": "MARCHID_VALUE",
+ "cells_sha": "0b92d8146855",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:45:12",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 4,
+  "output": 390,
+  "cache_read": 4179,
+  "cache_creation": 700
+ },
+ "cost_usd": 0.007126,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 2015,
+    "cache_creation": 350
+   },
+   "cost_usd": 0.0021255,
+   "seconds": 3.8,
+   "message_sha": "f62a028e4353"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"$ref\": \"schema_defs.json#/$defs/uint64\"}, \"definedBy\": null, \"evidence\": {\"schema\": \"MXLEN bit integer\", \"definedBy\": \"\"}, \"unsure\": [\"definedBy: no cell names an extension or a parameter condition; the Conditions and Normative Rule Tag cells are empty.\"], \"notes\": \"Legal Values says 'MXLEN bit integer', so the schema is uint64; definedBy is null.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 338,
+    "cache_read": 2164,
+    "cache_creation": 350
+   },
+   "cost_usd": 0.0050003999999999995,
+   "seconds": 3.7,
+   "message_sha": "0cc0395d8ba5"
+  }
+ ]
+}

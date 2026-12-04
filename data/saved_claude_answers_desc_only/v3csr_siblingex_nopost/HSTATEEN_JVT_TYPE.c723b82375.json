@@ -1,0 +1,44 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "H"
+    },
+    {
+     "name": "Ssstateen"
+    },
+    {
+     "name": "Zcmt"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Uses the same three-way string enum as the MSTATEEN_*_TYPE examples, defined by hstateen0's H and Ssstateen plus Zcmt, which owns the JVT state; leaving out Smstateen is a guess.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 472,
+   "cache_read": 3566,
+   "cache_creation": 790
+  },
+  "cost_usd": 0.016481,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 21109,
+  "seconds": 23.1,
+  "attempts": 1
+ }
+}

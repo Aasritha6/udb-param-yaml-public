@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Writability choice for an Sdtrig mcontrol6 field is a yes/no flag, so a boolean defined by Sdtrig.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 104,
+   "cache_read": 0,
+   "cache_creation": 4353
+  },
+  "cost_usd": 0.036912,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6850,
+  "seconds": 9.9,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,28 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: MCTRCTL_DIRLJMPINH_IMPLEMENTED
+long_name: Whether or not mctrctl.DIRLJMPINH is implemented
+description: |
+  Indicates whether or not the `mctrctl.DIRLJMPINH` field is implemented.
+
+  `mctrctl.DIRLJMPINH` lets software stop control transfer records from being
+  recorded for direct jumps with linkage. These are `jal` instructions with
+  `rd` != `x0`, and `c.jal` instructions that are not counted as direct calls.
+
+  When true, `mctrctl.DIRLJMPINH` is writable.
+  When false, `mctrctl.DIRLJMPINH` is read-only zero. Recording of direct jumps
+  with linkage then cannot be inhibited.
+
+  This field is mirrored in `sctrctl.DIRLJMPINH` and `vsctrctl.DIRLJMPINH`.
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: Smctr
+```

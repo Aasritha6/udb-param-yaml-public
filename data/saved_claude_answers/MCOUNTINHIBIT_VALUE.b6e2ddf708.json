@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint32"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "I"
+    }
+   },
+   {
+    "param": {
+     "name": "MCOUNTINHIBIT_IMPLEMENTED",
+     "equal": true,
+     "reason": "MCOUNTINHIBIT_VALUE only applies when the mcountinhibit CSR is implemented."
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Legal values cell says 'mask-value, copy not allowed' which is opaque; assuming a 32-bit mask value as the most plausible schema for mcountinhibit, but this is uncertain.",
+ "_meta": {
+  "cells_sha": "e4082890c8c4",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

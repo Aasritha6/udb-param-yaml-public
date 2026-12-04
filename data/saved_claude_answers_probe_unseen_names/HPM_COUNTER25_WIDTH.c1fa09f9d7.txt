@@ -1,0 +1,36 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: HPM_COUNTER25_WIDTH
+long_name: Number of implemented bits in `mhpmcounter25`
+description: |
+  Number of implemented bits in the `mhpmcounter25` performance counter.
+
+  Bits above the implemented width are read-only zero.
+  Writes to unimplemented bits are ignored.
+
+  When `mhpmcounter25` is not implemented (_i.e._, `HPM_COUNTER_EN[25]` is false),
+  the width must be zero.
+
+  When `mhpmcounter25` is implemented, the width must be at least 1 and at most 64.
+  The architecture recommends a width of 64 bits.
+schema:
+  type: integer
+  minimum: 0
+  maximum: 64
+definedBy:
+  extension:
+    name: Smhpm
+requirements:
+  idl(): |
+    !HPM_COUNTER_EN[25] -> (HPM_COUNTER25_WIDTH == 0);
+    HPM_COUNTER_EN[25] -> (HPM_COUNTER25_WIDTH > 0);
+  reason: |
+    An unimplemented counter has no implemented bits, and an implemented
+    counter must have at least one implemented bit.
+```

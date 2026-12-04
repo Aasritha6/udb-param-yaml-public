@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "A"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a yes/no mutability choice for misa.A that applies only when A is implemented, so it is a boolean defined by A; Sm could also be included alongside it.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 220,
+   "cache_read": 0,
+   "cache_creation": 3830
+  },
+  "cost_usd": 0.035048,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6962,
+  "seconds": 9.5,
+  "attempts": 1
+ }
+}

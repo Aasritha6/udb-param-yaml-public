@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always raise misaligned exception",
+   "always raise access fault",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zalrsc"
+  }
+ },
+ "confidence": "low",
+ "notes": "Choice between misaligned and access-fault exceptions for misaligned LR/SC.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

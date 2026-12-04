@@ -1,0 +1,16 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Legal values specify an XLEN-wide address in a valid memory region; uint64 is used as the broadest honest upper bound since XLEN is not fixed here, but the true constraint (alignment, valid memory map region) cannot be expressed in plain JSON Schema.",
+ "_meta": {
+  "cells_sha": "dbb852f5e250",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

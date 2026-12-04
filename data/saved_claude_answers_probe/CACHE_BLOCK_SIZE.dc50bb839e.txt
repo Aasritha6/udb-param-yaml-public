@@ -1,0 +1,26 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: CACHE_BLOCK_SIZE
+long_name: Size of a cache block, in bytes
+description: |
+  The observable size of a cache block, in bytes.
+  This is the size of the naturally aligned block of memory operated on by
+  the cache-block management (Zicbom), cache-block zero (Zicboz), and
+  cache-block prefetch (Zicbop) instructions.
+schema:
+  type: integer
+  minimum: 1
+  maximum: 0xFFFFFFFFFFFFFFFF
+definedBy:
+  extension:
+    anyOf:
+      - name: Zicbom
+      - name: Zicboz
+      - name: Zicbop
+```

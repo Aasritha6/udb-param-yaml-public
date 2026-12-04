@@ -1,0 +1,42 @@
+{
+ "schema": {
+  "type": "array",
+  "items": [
+   {
+    "type": "boolean"
+   },
+   {
+    "const": false
+   }
+  ],
+  "additionalItems": {
+   "type": "boolean"
+  },
+  "minItems": 32,
+  "maxItems": 32
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This follows the 32-entry per-counter boolean array family (like HPM_COUNTER_EN), with index 1 pinned to false because mcountinhibit.TM is read-only-0, and it is defined by Sm because mcountinhibit is an M-mode CSR.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 440,
+   "cache_read": 0,
+   "cache_creation": 5883
+  },
+  "cost_usd": 0.055872,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6142,
+  "seconds": 10.9,
+  "attempts": 1
+ }
+}

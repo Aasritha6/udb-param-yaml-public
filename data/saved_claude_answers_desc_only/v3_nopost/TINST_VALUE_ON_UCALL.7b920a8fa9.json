@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always zero",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "This matches the other TINST_VALUE_ON_*CALL parameters exactly: a two-value string enum defined by H.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0079468,
+  "duration_ms": 2677,
+  "effort": "high",
+  "seconds": 5.2,
+  "attempts": 1
+ }
+}

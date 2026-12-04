@@ -1,0 +1,32 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 2,
+  "maximum": 66
+ },
+ "definedBy": {
+  "param": {
+   "name": "NUM_PMP_ENTRIES",
+   "greaterThan": 0
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is log2 of the smallest region, equal to G+2, so the minimum is 2 (4-byte regions); the maximum of 66 is my estimate, and the NUM_PMP_ENTRIES > 0 condition follows the sibling PMP_TOR/NAPOT parameters.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 344,
+   "cache_read": 0,
+   "cache_creation": 4371
+  },
+  "cost_usd": 0.041856,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7273,
+  "seconds": 10.2,
+  "attempts": 1
+ }
+}

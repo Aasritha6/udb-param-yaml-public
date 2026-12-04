@@ -1,0 +1,44 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "H"
+    },
+    {
+     "name": "Sscsrind"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "The schema matches the MSTATEEN_*_TYPE family; the extensions (H for hstateen0, Sscsrind for CSRIND, Ssstateen for hstateen) are inferred, and UDB may also add a condition on the matching MSTATEEN parameter.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 439,
+   "cache_read": 0,
+   "cache_creation": 4457
+  },
+  "cost_usd": 0.044444,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 5568,
+  "seconds": 7.2,
+  "attempts": 1
+ }
+}

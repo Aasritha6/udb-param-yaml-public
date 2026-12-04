@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "low",
+   "high"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description names two behaviours, low and high, so the schema is a string enum; the extension is the base privileged Sm like the similar trap parameters, and the limit on \"high\" is left out of definedBy.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 418,
+   "cache_read": 0,
+   "cache_creation": 4283
+  },
+  "cost_usd": 0.042632,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9465,
+  "seconds": 12.3,
+  "attempts": 1
+ }
+}

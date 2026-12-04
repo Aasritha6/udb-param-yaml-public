@@ -1,0 +1,56 @@
+{
+  "MSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Smstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "medium",
+    "notes": "Follows the MSTATEEN*_TYPE family enum; JVT state comes from Zcmt, so both extensions are required."
+  },
+  "MTVEC_ACCESS": {
+    "schema": {"type": "string", "enum": ["ro", "rw"]},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "medium",
+    "notes": "MTVEC_BASE_ALIGNMENT_VECTORED tests MTVEC_ACCESS equal 'rw', so it is a string enum of read-only vs read-write."
+  },
+  "SSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Ssstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "low",
+    "notes": "Supervisor-level counterpart of MSTATEEN_JVT_TYPE, same enum shape; extension pairing is a guess."
+  },
+  "UXLEN": {
+    "schema": {"type": "array", "items": {"enum": [32, 64]}, "minItems": 1, "maxItems": 2, "uniqueItems": true},
+    "definedBy": {"extension": {"name": "U"}},
+    "confidence": "high",
+    "notes": "Same family as SXLEN: set of supported XLENs, defined by the U-mode extension."
+  },
+  "VECTOR_FF_UPDATE_PAST_TRIM": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Yes/no choice whether fault-only-first loads update elements past the trim point; similar params use a string enum but values are not given."
+  },
+  "VECTOR_LS_SEG_PARTIAL_ACCESS": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Whether a subset of a faulting segment's accesses are performed; closest example uses a string enum with custom, names not given."
+  },
+  "VECTOR_LS_WHOLEREG_MISALIGNED_LEGAL": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "medium",
+    "notes": "Yes/no whether misaligned whole-register loads/stores are legal or raise an exception; vector params use Zvl32b."
+  },
+  "VENDOR_ID_BANK": {
+    "schema": {"type": "integer", "minimum": 0, "maximum": 33554431},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "Value of the mvendorid Bank field (25 bits), 0 meaning not implemented; machine-mode register so Sm."
+  },
+  "VSSTATUS_VS_EXISTS": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "Whether the mstatus.VS field exists even when misa.V is clear; extension is a guess from the mstatus context."
+  }
+}

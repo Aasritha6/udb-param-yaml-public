@@ -1,0 +1,42 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "includes": true,
+     "reason": "mhpmcounter26 must be implemented (HPM_COUNTER_EN[26] true)"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "The width is an integer up to 64 bits, tied to Sm and HPM_COUNTER_EN; the exact form of the per-index param condition and the lower bound are uncertain.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 205,
+   "cache_read": 4633,
+   "cache_creation": 648
+  },
+  "cost_usd": 0.010219,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7159,
+  "seconds": 9.6,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "U"
+  }
+ },
+ "confidence": "high",
+ "notes": "This is a yes/no choice about the misa.U field, so it is defined by the U extension, which owns that field, like the other MUTABLE_MISA_<X> parameters.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 174,
+   "cache_read": 3687,
+   "cache_creation": 316
+  },
+  "cost_usd": 0.006753,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8046,
+  "seconds": 10.2,
+  "attempts": 1
+ }
+}

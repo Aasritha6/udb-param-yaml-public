@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "This is a yes/no choice on trapping ECALL from M-mode, so it is a boolean defined by Sm, like other M-mode trap parameters.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.034392,
+  "duration_ms": 7941,
+  "effort": "high",
+  "seconds": 9.7,
+  "attempts": 1
+ }
+}

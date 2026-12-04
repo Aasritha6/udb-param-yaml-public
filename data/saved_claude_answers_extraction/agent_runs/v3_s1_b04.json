@@ -1,0 +1,1 @@
+{"MIMPID_IMPLEMENTED": {"schema": {"type": "boolean"}, "definedBy": {"extension": {"name": "Sm"}}, "confidence": "high", "notes": "Whether mimpid is implemented (non-zero) is a yes/no choice on an M-mode CSR, so boolean under Sm."}}

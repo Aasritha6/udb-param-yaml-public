@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This follows the mtval family's boolean on Sm, though a page fault needs S-mode virtual memory, so the extension could be S instead.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 540,
+   "cache_read": 0,
+   "cache_creation": 4052
+  },
+  "cost_usd": 0.043224,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9541,
+  "seconds": 11.2,
+  "attempts": 1
+ }
+}

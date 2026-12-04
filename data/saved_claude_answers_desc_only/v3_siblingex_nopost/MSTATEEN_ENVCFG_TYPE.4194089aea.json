@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smstateen"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Uses the same three-way enum as the other mstateen0 bit parameters; it may also need S-mode, since ENVCFG gates senvcfg/henvcfg.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.041316,
+  "duration_ms": 4622,
+  "effort": "high",
+  "seconds": 7.5,
+  "attempts": 1
+ }
+}

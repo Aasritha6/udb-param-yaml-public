@@ -1,0 +1,38 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "enum": [
+    32,
+    64
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as UXLEN/VUXLEN (array of supported XLENs); S-mode parameter so defined by the S extension.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 135,
+   "cache_read": 0,
+   "cache_creation": 5846
+  },
+  "cost_usd": 0.049476,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 2174,
+  "seconds": 4.1,
+  "attempts": 1
+ }
+}

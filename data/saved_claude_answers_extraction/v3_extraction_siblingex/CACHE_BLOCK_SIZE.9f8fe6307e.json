@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "extension": {
+   "anyOf": [
+    {
+     "name": "Zicbom"
+    },
+    {
+     "name": "Zicbop"
+    },
+    {
+     "name": "Zicboz"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "Cache block size is an implementation-specific value used by the CMO extensions; exact range not given.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

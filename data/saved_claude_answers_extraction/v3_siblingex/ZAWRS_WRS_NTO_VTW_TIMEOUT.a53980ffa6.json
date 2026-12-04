@@ -1,0 +1,24 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zawrs"
+    },
+    {
+     "name": "H"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "VS/VU modes and hstatus.VTW imply H in addition to Zawrs.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

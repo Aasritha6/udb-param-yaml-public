@@ -1,0 +1,26 @@
+```yaml
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: SDTRIG_S_WRITABLE
+long_name: Whether the S bit of trigger match controls is writable
+description: |
+  Indicates whether or not the `s` field of the trigger match control registers
+  (`mcontrol`/`mcontrol6`, `icount`, `itrigger`, `etrigger`) is writable.
+
+  When true, software may set or clear the `s` bit to enable or disable the trigger
+  when the hart is executing in S-mode.
+
+  When false, the `s` bit is read-only zero, and triggers never fire in S-mode.
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: Sdtrig
+requirements:
+  idl(): |
+    !implemented?(ExtensionName::S) -> !SDTRIG_S_WRITABLE;
+  reason: |
+    The `s` bit can only be writable if S-mode is implemented.
+```

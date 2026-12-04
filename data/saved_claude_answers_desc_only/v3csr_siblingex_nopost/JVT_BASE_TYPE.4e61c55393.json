@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "mask",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zcmt"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description names two behaviours (mask, custom), so this is a string enum, and the jvt CSR belongs to Zcmt; a possible JVT_READ_ONLY condition was left out because the description does not state it.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 245,
+   "cache_read": 0,
+   "cache_creation": 4647
+  },
+  "cost_usd": 0.042084,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7495,
+  "seconds": 10.3,
+  "attempts": 1
+ }
+}

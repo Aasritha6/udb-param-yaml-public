@@ -1,0 +1,28 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sm",
+     "version": ">= 1.12"
+    },
+    {
+     "name": "Zkr"
+    },
+    {
+     "name": "U"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same family as USEED_READ_ONLY_ZERO.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

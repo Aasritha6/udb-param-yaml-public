@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a yes/no implementation choice for a supervisor-level interrupt, so it is a boolean tied to S; Sstc is also plausible because stimecmp is mentioned.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.033292,
+  "duration_ms": 8522,
+  "effort": "high",
+  "seconds": 11.8,
+  "attempts": 1
+ }
+}

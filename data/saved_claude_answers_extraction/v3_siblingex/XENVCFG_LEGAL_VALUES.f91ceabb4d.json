@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "$ref": "schema_defs.json#/$defs/uint64"
+  },
+  "minItems": 1,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Set of legal xenvcfg values; description gives no values, shape follows *_LEGAL_VALUES examples.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "MISALIGNED_LDST",
+     "equal": true,
+     "reason": "Decomposition is only relevant when misaligned load/stores might execute without an exception."
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Granularity of component accesses; definedBy follows MISALIGNED_SPLIT_STRATEGY.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

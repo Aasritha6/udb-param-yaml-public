@@ -1,0 +1,42 @@
+{
+ "name": "RST_ADDR",
+ "cells_sha": "dbb852f5e250",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:46:13",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 4,
+  "output": 527,
+  "cache_read": 3498,
+  "cache_creation": 1552
+ },
+ "cost_usd": 0.011836,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\", \"Normative Rule Tag resolves to extension\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 69,
+    "cache_read": 1749,
+    "cache_creation": 641
+   },
+   "cost_usd": 0.0034329,
+   "seconds": 3.2,
+   "message_sha": "ea6d7a1a956c"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": null, \"definedBy\": {\"extension\": {\"name\": \"Sm\"}}, \"evidence\": {\"schema\": \"XLEN bits wide, contained in a defined memory-map region.\", \"definedBy\": \"Sm\"}, \"unsure\": [\"schema: Legal Values says 'XLEN bits wide' without stating MXLEN or a bit width, and the memory-map region constraint is not expressible, so no schema was guessed\"], \"notes\": \"definedBy from the Normative Rule Tag resolution to Sm; schema left null.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 458,
+    "cache_read": 1749,
+    "cache_creation": 911
+   },
+   "cost_usd": 0.0084029,
+   "seconds": 5.8,
+   "message_sha": "a8889762f8be"
+  }
+ ]
+}

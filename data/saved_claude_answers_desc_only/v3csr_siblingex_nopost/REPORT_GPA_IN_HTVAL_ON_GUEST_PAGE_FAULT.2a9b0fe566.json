@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as the REPORT_GPA_IN_TVAL_ON_*_GUEST_PAGE_FAULT examples: a yes/no choice about htval reporting, defined by H.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 116,
+   "cache_read": 0,
+   "cache_creation": 3972
+  },
+  "cost_usd": 0.034104,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 2562,
+  "seconds": 6.0,
+  "attempts": 1
+ }
+}

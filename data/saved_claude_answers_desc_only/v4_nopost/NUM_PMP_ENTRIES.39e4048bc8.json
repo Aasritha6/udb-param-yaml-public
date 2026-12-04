@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Integer count 0-64 from the description; PMP belongs to machine-mode (Sm), and Smpmp is not a listed extension.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 4,
+   "output": 352,
+   "cache_read": 3433,
+   "cache_creation": 5740
+  },
+  "cost_usd": 0.053663,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6133,
+  "seconds": 16.9,
+  "attempts": 2
+ }
+}

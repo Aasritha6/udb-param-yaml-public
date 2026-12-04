@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   1,
+   2,
+   3
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Description gives 1 to 3 privilege modes.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint32"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfilp"
+  }
+ },
+ "confidence": "low",
+ "notes": "Encoding fact, not a clear choice; given a 32-bit encoding value.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

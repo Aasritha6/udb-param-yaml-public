@@ -1,0 +1,42 @@
+{
+ "name": "SDTRIG_ICOUNT_SUPPORTED_TRIGGERS",
+ "cells_sha": "1380c1a0b38d",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:22:56",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 8,
+  "output": 128064,
+  "cache_read": 6034,
+  "cache_creation": 94738
+ },
+ "cost_usd": 1.660211,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 34,
+    "cache_read": 1749,
+    "cache_creation": 640
+   },
+   "cost_usd": 0.0030789000000000003,
+   "seconds": 2.8,
+   "message_sha": "230436492c1a"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 6,
+    "output": 128030,
+    "cache_read": 4285,
+    "cache_creation": 94098
+   },
+   "cost_usd": 1.6571325,
+   "seconds": 573.2,
+   "message_sha": "72048b69d0b8"
+  }
+ ]
+}

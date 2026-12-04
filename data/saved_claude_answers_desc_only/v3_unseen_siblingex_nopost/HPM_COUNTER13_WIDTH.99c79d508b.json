@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "includes": true,
+     "reason": "Only exists when HPM_COUNTER_EN[13] is true"
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "The width is an integer up to the 64 bits the spec allows, and the HPM_COUNTER_EN[13] dependency is only approximated because the grammar has no array-index key.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.016264199999999996,
+  "duration_ms": 6144,
+  "effort": "high",
+  "seconds": 7.4,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Legal values are 32 or 64 subject to MXLEN and implementation constraints; the enum captures the two possible values but runtime constraint (SXLEN \u2264 MXLEN) cannot be expressed in JSON Schema alone.",
+ "_meta": {
+  "cells_sha": "978bc9228a11",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

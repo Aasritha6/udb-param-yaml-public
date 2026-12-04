@@ -1,0 +1,28 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Zcmt"
+    }
+   },
+   {
+    "param": {
+     "name": "JVT_READ_ONLY",
+     "equal": false,
+     "reason": "Only relevant when jvt is writable."
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "Mask of writable jvt.BASE bits, only when jvt is writable (JVT_READ_ONLY false).",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

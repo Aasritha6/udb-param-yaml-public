@@ -1,0 +1,47 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "maxItems": 4,
+  "minItems": 1,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sm"
+    },
+    {
+     "anyOf": [
+      {
+       "name": "Zvl32b"
+      },
+      {
+       "name": "S"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "I followed MSTATUS_FS_LEGAL_VALUES and used Zvl32b for the vector extension instead of F.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.039580000000000004,
+  "duration_ms": 4427,
+  "effort": "high",
+  "seconds": 7.0,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "minItems": 0,
+  "maxItems": 4096
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Per-trigger boolean array indexed by tselect under Sdtrig; the exact length must equal SDTRIG_NUM_TRIGGERS, which plain JSON Schema cannot express, so only a bound is given.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 279,
+   "cache_read": 4826,
+   "cache_creation": 644
+  },
+  "cost_usd": 0.011705,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7229,
+  "seconds": 9.4,
+  "attempts": 1
+ }
+}

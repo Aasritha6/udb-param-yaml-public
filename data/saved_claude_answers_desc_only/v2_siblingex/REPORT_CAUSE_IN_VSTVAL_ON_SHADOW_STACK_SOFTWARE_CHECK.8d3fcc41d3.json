@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zicfiss"
+  }
+ },
+ "confidence": "high",
+ "notes": "Mirrors the Zicfilp landing-pad vstval parameter, but shadow stack checks belong to Zicfiss.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.032952,
+  "duration_ms": 3185,
+  "effort": "high",
+  "seconds": 9.8,
+  "attempts": 1
+ }
+}

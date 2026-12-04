@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description is a yes/no choice about raising illegal-instruction on unreachable vstart values, so it is a boolean defined by the vector extension (Zvl32b), following the similar vector parameters.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 174,
+   "cache_read": 0,
+   "cache_creation": 5042
+  },
+  "cost_usd": 0.043824,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6927,
+  "seconds": 9.0,
+  "attempts": 1
+ }
+}

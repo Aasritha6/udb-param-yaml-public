@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smcntrpmf"
+  }
+ },
+ "confidence": "low",
+ "notes": "mcyclecfg is an Smcntrpmf CSR; supervisor access is a yes/no choice.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

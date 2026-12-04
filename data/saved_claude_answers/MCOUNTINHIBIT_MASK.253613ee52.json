@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint32"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "I"
+    }
+   },
+   {
+    "param": {
+     "name": "MCOUNTINHIBIT_IMPLEMENTED",
+     "equal": true,
+     "reason": "`MCOUNTINHIBIT_MASK` only applies when the `mcountinhibit` CSR is implemented."
+    }
+   }
+  ]
+ },
+ "confidence": "low",
+ "notes": "Schema inferred as uint32 bitmask from 'mask-value' cell; extension 'I' taken from baseline but Sm is plausible; param name in condition has a typo in the source ('MCOUNTINIBIT_IMPLEMENTED') \u2014 assumed to be 'MCOUNTINHIBIT_IMPLEMENTED'.",
+ "_meta": {
+  "cells_sha": "2a7c64b3fce6",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

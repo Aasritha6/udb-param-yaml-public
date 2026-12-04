@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "medium",
+ "notes": "A yes/no choice on whether a supervisor interrupt is implemented, so it is a boolean; the normative rule belongs to the S extension.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 100,
+   "cache_read": 0,
+   "cache_creation": 5153
+  },
+  "cost_usd": 0.043232,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6630,
+  "seconds": 9.9,
+  "attempts": 1
+ }
+}

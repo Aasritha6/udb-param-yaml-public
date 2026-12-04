@@ -1,0 +1,26 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always zero",
+   "always transformed standard instruction",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same TINST family as the load/store fault examples; the description's VirtualInstruction mention looks like a copy-paste slip, but the listed three values match the misaligned-exception siblings.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.035452,
+  "duration_ms": 4599,
+  "effort": "high",
+  "seconds": 7.4,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "param": {
+   "name": "NUM_PMP_ENTRIES",
+   "greaterThan": 0
+  }
+ },
+ "confidence": "medium",
+ "notes": "Optional behaviour is a yes/no choice; PMP family definedBy.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

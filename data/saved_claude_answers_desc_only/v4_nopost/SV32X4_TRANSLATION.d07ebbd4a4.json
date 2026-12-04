@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "param": {
+     "name": "SXLEN",
+     "includes": 32
+    }
+   }
+  ]
+ },
+ "confidence": "high",
+ "notes": "Follows the SV39X4/SV48X4 family pattern, using SXLEN including 32 because Sv32x4 is the RV32 G-stage mode.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 138,
+   "cache_read": 0,
+   "cache_creation": 4157
+  },
+  "cost_usd": 0.036024,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6630,
+  "seconds": 9.5,
+  "attempts": 1
+ }
+}

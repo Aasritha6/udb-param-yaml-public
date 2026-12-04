@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "MTVEC_BASE_ALIGNMENT_VECTORED tests MTVEC_MODES with 'includes: 1', so it is a list of the supported mode values 0/1 under Sm.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 252,
+   "cache_read": 0,
+   "cache_creation": 4894
+  },
+  "cost_usd": 0.0442,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6976,
+  "seconds": 8.8,
+  "attempts": 1
+ }
+}

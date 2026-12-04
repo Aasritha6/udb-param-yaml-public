@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdext"
+  }
+ },
+ "confidence": "high",
+ "notes": "dcsr belongs to the debug extension Sdext; the rw/read-only-0/read-only-1 string enum matches the *_TYPE family.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 126,
+   "cache_read": 3840,
+   "cache_creation": 672
+  },
+  "cost_usd": 0.008672,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6136,
+  "seconds": 8.6,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This is a yes/no choice about misa.V being writable; it follows the UDB convention of naming vector parameters' extension Zvl32b.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 287,
+   "cache_read": 3448,
+   "cache_creation": 706
+  },
+  "cost_usd": 0.012086,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 8331,
+  "seconds": 10.8,
+  "attempts": 1
+ }
+}

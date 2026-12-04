@@ -1,0 +1,20 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "low",
+ "notes": "Legal values are 32 or 64 but subject to MXLEN, SXLEN, and implementation constraints that cannot be fully expressed in JSON Schema without additional param conditions; U-mode requirement is also implicit.",
+ "_meta": {
+  "cells_sha": "5508bf6594ec",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

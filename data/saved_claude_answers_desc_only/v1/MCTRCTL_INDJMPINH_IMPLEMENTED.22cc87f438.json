@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Boolean implemented-flag; the row names no extension, so Smctr is inferred from the mctrctl CSR rather than the baseline's 'I'.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0117522,
+  "duration_ms": 4490,
+  "effort": "high",
+  "seconds": 7.4,
+  "attempts": 1
+ }
+}

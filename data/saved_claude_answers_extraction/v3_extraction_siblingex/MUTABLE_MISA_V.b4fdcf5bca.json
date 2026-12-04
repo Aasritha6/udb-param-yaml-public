@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "V"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Whether misa.V is writable; follows MUTABLE_MISA_U shape, tied to the V extension bit.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "H"
+    }
+   },
+   {
+    "extension": {
+     "anyOf": [
+      {
+       "name": "Smstateen"
+      },
+      {
+       "name": "Ssstateen"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "confidence": "medium",
+ "notes": "hstateen0.AIA bit behaviour, same shape as HSTATEEN0_C_TYPE.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

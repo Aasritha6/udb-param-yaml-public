@@ -1,0 +1,20 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "I"
+  }
+ },
+ "confidence": "high",
+ "notes": "Standard RV32/RV64 MXLEN values 32 and 64 match the two well-known configurations.",
+ "_meta": {
+  "cells_sha": "d7ca63287bb4",
+  "cells_from": "Oct 16 sheet (2dec772b1c18), the sheet these answers were made on; fingerprint added 2026-11-25"
+ }
+}

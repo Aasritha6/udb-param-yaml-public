@@ -1,0 +1,49 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 12,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sdtrig"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Follows the *_LEGAL_VALUES array pattern; the enum lists the match encodings the Sdtrig spec defines for the 4-bit mcontrol6.match field (0-5, 8-13).",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 274,
+   "cache_read": 0,
+   "cache_creation": 5363
+  },
+  "cost_usd": 0.048392,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 7464,
+  "seconds": 9.6,
+  "attempts": 1
+ }
+}

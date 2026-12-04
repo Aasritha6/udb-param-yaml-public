@@ -1,0 +1,27 @@
+```yaml
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause-Clear
+
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: SDTRIG_ICOUNT_COUNT_HARDWIRED_1
+long_name: Whether the `icount.count` field is hardwired to 1
+description: |
+  Indicates whether the `count` field of an instruction count (`icount`) trigger
+  is hard-wired to 1.
+
+  When true, the `count` field of `tdata1` (when `tdata1.type` is `icount`) is
+  read-only with a value of 1. Writes to `count` are ignored, and the trigger
+  can only be used to fire after a single retired instruction (e.g., for
+  single-stepping).
+
+  When false, `count` is a writable field that holds the number of instructions
+  remaining before the trigger fires.
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: Sdtrig
+```

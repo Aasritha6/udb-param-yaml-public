@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "illegal_instruction",
+   "constant"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zihpm"
+  }
+ },
+ "confidence": "low",
+ "notes": "Two named behaviours from description; Zihpm for HPM counters.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

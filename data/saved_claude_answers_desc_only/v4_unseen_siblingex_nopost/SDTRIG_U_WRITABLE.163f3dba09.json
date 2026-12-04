@@ -1,0 +1,36 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sdtrig"
+    },
+    {
+     "name": "U"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description is a yes/no writability choice for the Sdtrig trigger U bit, which only matters when U-mode exists, following the allOf pattern of MUTABLE_MISA_U.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 138,
+   "cache_read": 0,
+   "cache_creation": 4766
+  },
+  "cost_usd": 0.040896,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6913,
+  "seconds": 9.3,
+  "attempts": 1
+ }
+}

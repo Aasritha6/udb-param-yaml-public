@@ -1,0 +1,23 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "minItems": 1,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smcsrind"
+  }
+ },
+ "confidence": "low",
+ "notes": "Set of legal miselect values; values not given in the description.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

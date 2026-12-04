@@ -1,0 +1,78 @@
+{
+ "name": "SDTRIG_VS_WRITABLE",
+ "cells_sha": "e35bb66754de",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:12:27",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 427,
+  "cache_read": 6996,
+  "cache_creation": 6217
+ },
+ "cost_usd": 0.029858,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 0,
+    "cache_creation": 2367
+   },
+   "cost_usd": 0.009882,
+   "seconds": 4.4,
+   "message_sha": "067f1c2e25c5"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 34,
+    "cache_read": 1749,
+    "cache_creation": 823
+   },
+   "cost_usd": 0.0038109,
+   "seconds": 3.5,
+   "message_sha": "d9bab6abd2a7"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"H\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 57,
+    "cache_read": 1749,
+    "cache_creation": 904
+   },
+   "cost_usd": 0.0043649,
+   "seconds": 3.9,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Sdtrig\"}, {\"name\": \"H\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and H supported\"}, \"unsure\": [], \"notes\": \"Boolean parameter defined by Sdtrig and H.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 147,
+    "cache_read": 1749,
+    "cache_creation": 973
+   },
+   "cost_usd": 0.0055409,
+   "seconds": 5.0,
+   "message_sha": "8f4ee3bf0784"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"allOf\": [{\"name\": \"Sdtrig\"}, {\"name\": \"H\"}]}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"Sdtrig and H supported\"}, \"unsure\": [], \"notes\": \"Boolean parameter defined by Sdtrig and H.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 148,
+    "cache_read": 1749,
+    "cache_creation": 1150
+   },
+   "cost_usd": 0.0062588999999999995,
+   "seconds": 5.1,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

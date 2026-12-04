@@ -1,0 +1,18 @@
+{
+ "schema": {
+  "$ref": "schema_defs.json#/$defs/uint64"
+ },
+ "definedBy": {
+  "param": {
+   "name": "NUM_PMP_ENTRIES",
+   "greaterThan": 0
+  }
+ },
+ "confidence": "low",
+ "notes": "Mask of implemented pmpaddr bits; PMP family is defined by NUM_PMP_ENTRIES > 0.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

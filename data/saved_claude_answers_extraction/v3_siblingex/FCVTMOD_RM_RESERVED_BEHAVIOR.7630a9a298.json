@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "illegal_instruction",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zfa"
+  }
+ },
+ "confidence": "low",
+ "notes": "Behaviour for reserved rm values of fcvtmod.w.d (Zfa); value names not given, guessed from similar reserved-behaviour params.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

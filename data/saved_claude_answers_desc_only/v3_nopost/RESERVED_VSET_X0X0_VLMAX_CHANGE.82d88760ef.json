@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "set_vill",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "low",
+ "notes": "Reserved-behavior choice modeled as a string enum (set vill or custom) like the similar vector behavior params, defined by Zvl32b.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.037776,
+  "duration_ms": 4160,
+  "effort": "high",
+  "seconds": 6.1,
+  "attempts": 1
+ }
+}

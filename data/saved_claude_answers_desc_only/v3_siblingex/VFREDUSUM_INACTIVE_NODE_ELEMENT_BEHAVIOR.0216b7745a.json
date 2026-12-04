@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "additive_identity",
+   "copy_other_input"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The description names two behaviours, so the schema is a string enum; definedBy follows the sibling VFREDUSUM parameters (Zvl32b).",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.03656,
+  "duration_ms": 7264,
+  "effort": "high",
+  "seconds": 9.1,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "high",
+ "notes": "mctrctl is defined by Smctr, and the description asks a yes/no implemented question, so the schema is a boolean.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0075534,
+  "duration_ms": 9167,
+  "effort": "high",
+  "seconds": 11.1,
+  "attempts": 1
+ }
+}

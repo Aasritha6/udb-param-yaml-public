@@ -1,0 +1,31 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 64
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Counter width capped at 64 bits per the spec, defined by Sm like mhpmcounter19; the HPM_COUNTER_EN[19] dependency is left out because the param grammar has no array index key.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 505,
+   "cache_read": 3221,
+   "cache_creation": 769
+  },
+  "cost_usd": 0.016904,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 12789,
+  "seconds": 15.2,
+  "attempts": 1
+ }
+}

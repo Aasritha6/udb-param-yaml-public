@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always zero",
+   "always pseudoinstruction"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as the other TINST_VALUE_* H parameters; the enum lists the two values the description gives.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.035628,
+  "duration_ms": 5756,
+  "effort": "high",
+  "seconds": 8.3,
+  "attempts": 1
+ }
+}

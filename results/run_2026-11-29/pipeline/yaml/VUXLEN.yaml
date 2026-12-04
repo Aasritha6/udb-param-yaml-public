@@ -1,0 +1,18 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: VUXLEN
+long_name: VUXLEN
+description: Effective XLEN when executing in VU-mode
+schema:
+  type: array
+  items:
+    enum:
+    - 32
+    - 64
+  minItems: 1
+  maxItems: 2
+  uniqueItems: true
+definedBy:
+  extension:
+    name: H

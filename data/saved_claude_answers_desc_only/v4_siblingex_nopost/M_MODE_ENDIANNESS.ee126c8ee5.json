@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "little",
+   "big",
+   "dynamic"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Sm"
+  }
+ },
+ "confidence": "high",
+ "notes": "The description lists three named behaviours (little, big, dynamic) and refers to mstatus.MBE in M-mode, so this is a string enum defined by Sm.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 123,
+   "cache_read": 0,
+   "cache_creation": 5037
+  },
+  "cost_usd": 0.042764,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6023,
+  "seconds": 9.0,
+  "attempts": 1
+ }
+}

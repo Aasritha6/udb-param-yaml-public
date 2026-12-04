@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 0,
+  "maximum": 64
+ },
+ "definedBy": {
+  "allOf": [
+   {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   {
+    "param": {
+     "name": "HPM_COUNTER_EN",
+     "index": 29,
+     "equal": true
+    }
+   }
+  ]
+ },
+ "confidence": "high",
+ "notes": "Same as the other HPM_COUNTERn_WIDTH parameters, with index 29.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.008813,
+  "duration_ms": 7857,
+  "effort": "high",
+  "seconds": 12.2,
+  "attempts": 1
+ }
+}

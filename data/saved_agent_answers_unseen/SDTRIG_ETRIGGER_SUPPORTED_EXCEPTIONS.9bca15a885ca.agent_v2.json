@@ -1,0 +1,78 @@
+{
+ "name": "SDTRIG_ETRIGGER_SUPPORTED_EXCEPTIONS",
+ "cells_sha": "9bca15a885ca",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T13:12:31",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 1037,
+  "cache_read": 6996,
+  "cache_creation": 8082
+ },
+ "cost_usd": 0.043418,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 0,
+    "cache_creation": 2365
+   },
+   "cost_usd": 0.009984,
+   "seconds": 4.8,
+   "message_sha": "0ca4599fdac3"
+  },
+  {
+   "reply": "\n<invoke name=\"find_params\">\n<parameter name=\"text\">ETRIGGER</parameter>\n</invoke>\n\n\n\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Sdtrig</parameter>\n</invoke>\n\n\n\n<invoke name=\"find_params\">\n<parameter name=\"text\">SDTRIG</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 258,
+    "cache_read": 1749,
+    "cache_creation": 870
+   },
+   "cost_usd": 0.0062389,
+   "seconds": 4.8,
+   "message_sha": "c59061e87d96"
+  },
+  {
+   "reply": "{\"tool\": \"find_params\", \"args\": {\"text\": \"SDTRIG\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 1062
+   },
+   "cost_usd": 0.0047168999999999996,
+   "seconds": 3.7,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 180,
+    "cache_read": 1749,
+    "cache_creation": 1853
+   },
+   "cost_usd": 0.0093909,
+   "seconds": 5.0,
+   "message_sha": "b52386cac325"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": null, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"\", \"definedBy\": \"Sdtrig and SDTRIG_ETRIGGER_SUPPORTED_TRIGGERS includes true\"}, \"unsure\": [\"schema: Legal Values cell is empty and the description gives no values\", \"definedBy: SDTRIG_ETRIGGER_SUPPORTED_TRIGGERS is not a name find_params returns, so the param condition is left out\"], \"notes\": \"Only the Sdtrig extension is supported by the cells and tools.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 518,
+    "cache_read": 1749,
+    "cache_creation": 1932
+   },
+   "cost_usd": 0.0130869,
+   "seconds": 7.5,
+   "message_sha": "864a5853de66"
+  }
+ ]
+}

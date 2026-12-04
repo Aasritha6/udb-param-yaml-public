@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "param": {
+   "name": "NUM_PMP_ENTRIES",
+   "greaterThan": 0
+  }
+ },
+ "confidence": "high",
+ "notes": "Same family as PMP_NAPOT_SUPPORTED and PMP_TOR_SUPPORTED: a boolean defined only when PMP entries exist.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 128,
+   "cache_read": 0,
+   "cache_creation": 3808
+  },
+  "cost_usd": 0.033032,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6141,
+  "seconds": 7.8,
+  "attempts": 1
+ }
+}

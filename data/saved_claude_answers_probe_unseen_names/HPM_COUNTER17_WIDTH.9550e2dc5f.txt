@@ -1,0 +1,27 @@
+```yaml
+# yaml-language-server: $schema=../../../schemas/param_schema.json
+
+$schema: param_schema.json#
+kind: parameter
+name: HPM_COUNTER17_WIDTH
+long_name: Width of hpmcounter17
+description: |
+  Number of implemented bits in the `mhpmcounter17` (and, when present, `hpmcounter17`) counter.
+
+  Bits at or above the implemented width are read-only zero.
+  When the counter is implemented (i.e., `HPM_COUNTER_EN[17]` is true), the width must be
+  at least 1 and at most 64. When the counter is not implemented, the width is 0.
+schema:
+  type: integer
+  minimum: 0
+  maximum: 64
+definedBy:
+  extension:
+    name: Zihpm
+requirements:
+  idl(): |
+    !HPM_COUNTER_EN[17] -> (HPM_COUNTER17_WIDTH == 0);
+    HPM_COUNTER_EN[17] -> (HPM_COUNTER17_WIDTH > 0);
+  reason: |
+    An unimplemented counter has no bits; an implemented counter must have at least one bit.
+```

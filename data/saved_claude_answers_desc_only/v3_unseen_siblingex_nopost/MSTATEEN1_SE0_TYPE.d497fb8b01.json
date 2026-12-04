@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smstateen"
+  }
+ },
+ "confidence": "medium",
+ "notes": "This follows MSTATEEN0_C_TYPE's three-way enum and plain Smstateen definedBy; the hypervisor rule limits which values are allowed but does not change where the parameter is defined.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 287,
+   "cache_read": 0,
+   "cache_creation": 4304
+  },
+  "cost_usd": 0.04018,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6925,
+  "seconds": 9.9,
+  "attempts": 1
+ }
+}

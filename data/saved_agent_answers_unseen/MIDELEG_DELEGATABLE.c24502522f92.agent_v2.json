@@ -1,0 +1,66 @@
+{
+ "name": "MIDELEG_DELEGATABLE",
+ "cells_sha": "c24502522f92",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:59:20",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 8,
+  "output": 418,
+  "cache_read": 6996,
+  "cache_creation": 4262
+ },
+ "cost_usd": 0.021944,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 619
+   },
+   "cost_usd": 0.0031748999999999996,
+   "seconds": 3.0,
+   "message_sha": "18d2c13996d7"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"S\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 63,
+    "cache_read": 1749,
+    "cache_creation": 1108
+   },
+   "cost_usd": 0.0052409,
+   "seconds": 3.0,
+   "message_sha": "d5ff1393370b"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}, \"minItems\": 64, \"maxItems\": 64}, \"definedBy\": {\"extension\": {\"name\": \"S\"}}, \"evidence\": {\"schema\": \"array of 64 booleans\", \"definedBy\": \"S supported\"}, \"unsure\": [], \"notes\": \"Schema from Legal Values, definedBy from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 151,
+    "cache_read": 1749,
+    "cache_creation": 1177
+   },
+   "cost_usd": 0.0063969000000000005,
+   "seconds": 3.3,
+   "message_sha": "17b8b88f8348"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}, \"minItems\": 64, \"maxItems\": 64}, \"definedBy\": {\"extension\": {\"name\": \"S\"}}, \"evidence\": {\"schema\": \"array of 64 booleans\", \"definedBy\": \"S supported\"}, \"unsure\": [], \"notes\": \"Schema from Legal Values, definedBy from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 152,
+    "cache_read": 1749,
+    "cache_creation": 1358
+   },
+   "cost_usd": 0.007130900000000001,
+   "seconds": 3.1,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

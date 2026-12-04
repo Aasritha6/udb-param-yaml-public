@@ -1,0 +1,39 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ]
+  },
+  "minItems": 1,
+  "maxItems": 2,
+  "uniqueItems": true
+ },
+ "definedBy": {
+  "extension": {
+   "name": "S"
+  }
+ },
+ "confidence": "high",
+ "notes": "Modeled as an array of supported stvec.MODE values like MTVEC_MODES, defined by S since stvec belongs to S.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 217,
+   "cache_read": 3525,
+   "cache_creation": 815
+  },
+  "cost_usd": 0.011573,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6350,
+  "seconds": 8.5,
+  "attempts": 1
+ }
+}

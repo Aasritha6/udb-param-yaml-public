@@ -1,0 +1,25 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 4095
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Sscsrind"
+    },
+    {
+     "name": "H"
+    }
+   ]
+  }
+ },
+ "confidence": "low",
+ "notes": "vsiselect is the VS-level indirect CSR select (Sscsrind with H); maximum value at least 0xFFF.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

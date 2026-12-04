@@ -1,0 +1,36 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Zcmt"
+    },
+    {
+     "name": "H"
+    },
+    {
+     "name": "Ssstateen"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "The JVT bit gates the Zcmt jvt CSR, so this follows the HSTATEEN_AIA/IMSIC pattern with Zcmt, H and Ssstateen.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0104326,
+  "duration_ms": 2958,
+  "effort": "high",
+  "seconds": 5.9,
+  "attempts": 1
+ }
+}

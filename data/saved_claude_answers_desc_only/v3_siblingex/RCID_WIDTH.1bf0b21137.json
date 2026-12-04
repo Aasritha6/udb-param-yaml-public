@@ -1,0 +1,23 @@
+{
+ "schema": {
+  "type": "integer",
+  "minimum": 1,
+  "maximum": 12
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Ssqosid"
+  }
+ },
+ "confidence": "medium",
+ "notes": "RCID is the Resource Control ID field of the Ssqosid srmcfg CSR, which is at most 12 bits wide, and the description gives 12 as the default.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.037592,
+  "duration_ms": 7898,
+  "effort": "high",
+  "seconds": 10.1,
+  "attempts": 1
+ }
+}

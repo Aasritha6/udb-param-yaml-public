@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Same vstval REPORT_VA family as sibling H-defined boolean params; IALIGN note does not add a param condition.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.033564000000000004,
+  "duration_ms": 2240,
+  "effort": "high",
+  "seconds": 4.1,
+  "attempts": 1
+ }
+}

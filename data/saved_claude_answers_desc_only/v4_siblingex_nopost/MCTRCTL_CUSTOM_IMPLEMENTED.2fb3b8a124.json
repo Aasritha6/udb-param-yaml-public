@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smctr"
+  }
+ },
+ "confidence": "high",
+ "notes": "The yes/no 'whether implemented' wording makes it a boolean, and mctrctl is the machine-level CTR control CSR defined by Smctr.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 106,
+   "cache_read": 0,
+   "cache_creation": 4362
+  },
+  "cost_usd": 0.037024,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6053,
+  "seconds": 8.9,
+  "attempts": 1
+ }
+}

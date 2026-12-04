@@ -1,0 +1,102 @@
+{
+ "name": "SUPPORTED_PMLEN_SMNPM16",
+ "cells_sha": "b28f83055dc5",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:48:58",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 14,
+  "output": 2529,
+  "cache_read": 12243,
+  "cache_creation": 9704
+ },
+ "cost_usd": 0.065358,
+ "tries": [
+  {
+   "reply": "",
+   "tokens": {
+    "input": 2,
+    "output": 439,
+    "cache_read": 1749,
+    "cache_creation": 620
+   },
+   "cost_usd": 0.0070489,
+   "seconds": 6.4,
+   "message_sha": "3bc8020934fe"
+  },
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 699
+   },
+   "cost_usd": 0.0034948999999999996,
+   "seconds": 4.5,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Smnpm</parameter>\n</invoke>\n\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smnpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smnpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 comparison treated as value limit, not a condition\"], \"notes\": \"Schema from Legal Values; definedBy from Smnpm in Conditions.\"}</parameter>\n</invoke>\n\n<invoke name=\"read_cell\">\n<parameter name=\"names\">[\"Description\"]</parameter>\n</invoke>\n\n<invoke name=\"submit\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smnpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smnpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 comparison treated as value limit, not a condition\"], \"notes\": \"Schema from Legal Values; definedBy from Smnpm in Conditions.\"}</parameter>\n</invoke>\n\n<invoke name=\"read_cell\">\n<parameter name=\"names\">[\"Conditions\"]</parameter>\n</invoke>\n\n<invoke name=\"find_params\">\n<parameter name=\"text\">MXLEN</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 885,
+    "cache_read": 1749,
+    "cache_creation": 876
+   },
+   "cost_usd": 0.012532900000000001,
+   "seconds": 6.9,
+   "message_sha": "d309f362e67f"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Smnpm\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 29,
+    "cache_read": 1749,
+    "cache_creation": 1490
+   },
+   "cost_usd": 0.0064288999999999995,
+   "seconds": 2.6,
+   "message_sha": "c0552c6ffea2"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smnpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smnpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if-then clause, treated as a value limit, not a condition\"], \"notes\": \"Schema from Legal Values; definedBy from Smnpm in Conditions.\"}</parameter>\n</invoke>\n{\"tool\": \"check\", \"args\": {}}\n</invoke>\n\nWait, I need to reply with a single JSON object.\n\n\n<invoke name=\"check\">\n</invoke>\n\nI apologize; here is the properly formatted call:\n\n{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smnpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smnpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if-then clause, treated as a value limit, not a condition\"], \"notes\": \"Schema from Legal Values; definedBy from Smnpm in Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 735,
+    "cache_read": 1749,
+    "cache_creation": 1567
+   },
+   "cost_usd": 0.0137969,
+   "seconds": 5.3,
+   "message_sha": "9a75550ce9ed"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smnpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smnpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if-then clause, so it limits values and is not a condition\"], \"notes\": \"Schema from Legal Values; definedBy from Smnpm in Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 194,
+    "cache_read": 1749,
+    "cache_creation": 2114
+   },
+   "cost_usd": 0.0105749,
+   "seconds": 4.1,
+   "message_sha": "67d253b9c880"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"boolean\"}, \"definedBy\": {\"extension\": {\"name\": \"Smnpm\"}}, \"evidence\": {\"schema\": \"boolean\", \"definedBy\": \"if Smnpm is implemented and MXLEN>32 then {0,1} else {0}\"}, \"unsure\": [\"definedBy: MXLEN>32 is a comparison inside the if-then clause, so it limits values and is not a condition\"], \"notes\": \"Schema from Legal Values; definedBy from Smnpm in Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 195,
+    "cache_read": 1749,
+    "cache_creation": 2338
+   },
+   "cost_usd": 0.011480899999999999,
+   "seconds": 3.8,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

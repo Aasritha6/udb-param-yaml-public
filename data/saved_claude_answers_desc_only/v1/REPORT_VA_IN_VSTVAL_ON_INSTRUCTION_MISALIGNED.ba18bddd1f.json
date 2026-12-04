@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The true/false description gives a boolean; the row names no extension, so H is inferred from the H-only `vstval` CSR instead of the baseline's I.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.012380200000000001,
+  "duration_ms": 4217,
+  "effort": "high",
+  "seconds": 7.4,
+  "attempts": 1
+ }
+}

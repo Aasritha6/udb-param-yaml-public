@@ -1,0 +1,27 @@
+{
+ "schema": {
+  "type": "integer",
+  "enum": [
+   8,
+   16,
+   32,
+   64
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zvl32b"
+  }
+ },
+ "confidence": "medium",
+ "notes": "SEW_MIN is the narrowest supported element width, so it takes one of the standard SEW values; it is defined by the vector extension as Zvl32b, following the sibling vector parameters.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.035623999999999996,
+  "duration_ms": 3531,
+  "effort": "high",
+  "seconds": 5.7,
+  "attempts": 1
+ }
+}

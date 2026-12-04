@@ -1,0 +1,42 @@
+{
+ "name": "VSXLEN",
+ "cells_sha": "4e2da7dea882",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:49:33",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 4,
+  "output": 549,
+  "cache_read": 3498,
+  "cache_creation": 1487
+ },
+ "cost_usd": 0.011796,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\", \"Normative Rule Tag resolves to extension\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 69,
+    "cache_read": 1749,
+    "cache_creation": 641
+   },
+   "cost_usd": 0.0034329,
+   "seconds": 3.2,
+   "message_sha": "286122c9d677"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": {\"type\": \"array\", \"items\": {\"enum\": [32, 64]}, \"minItems\": 1, \"maxItems\": 2, \"uniqueItems\": true}, \"definedBy\": {\"extension\": {\"name\": \"H\"}}, \"evidence\": {\"schema\": \"{32, 64}\", \"definedBy\": \"H extension implemented, subject to HSXLEN and implementation support\"}, \"unsure\": [\"definedBy: 'subject to HSXLEN' is a limit on values, not stated as a condition, so left out\"], \"notes\": \"Set of {32, 64} with implementation support; defined by H per the rule tag.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 480,
+    "cache_read": 1749,
+    "cache_creation": 846
+   },
+   "cost_usd": 0.0083629,
+   "seconds": 6.2,
+   "message_sha": "e7715b321ba3"
+  }
+ ]
+}

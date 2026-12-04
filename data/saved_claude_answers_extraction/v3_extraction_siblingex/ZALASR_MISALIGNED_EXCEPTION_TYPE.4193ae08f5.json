@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "address-misaligned",
+   "access-fault"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zalasr"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Choice between the two exception kinds the description names.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

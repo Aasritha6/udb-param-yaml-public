@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smrnmi"
+  }
+ },
+ "confidence": "low",
+ "notes": "Yes/no choice about RNMI cause support; RNMI is the Smrnmi extension.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

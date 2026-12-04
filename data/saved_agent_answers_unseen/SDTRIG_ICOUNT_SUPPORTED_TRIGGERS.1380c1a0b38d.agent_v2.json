@@ -1,0 +1,78 @@
+{
+ "name": "SDTRIG_ICOUNT_SUPPORTED_TRIGGERS",
+ "cells_sha": "1380c1a0b38d",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T09:00:09",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 10,
+  "output": 1154,
+  "cache_read": 8745,
+  "cache_creation": 4777
+ },
+ "cost_usd": 0.031543,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 52,
+    "cache_read": 1749,
+    "cache_creation": 617
+   },
+   "cost_usd": 0.0031669000000000003,
+   "seconds": 3.5,
+   "message_sha": "666a8f2826d7"
+  },
+  {
+   "reply": "\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Sdtrig</parameter>\n</invoke>\n\n\n\n<invoke name=\"is_extension\">\n<parameter name=\"name\">Sdtrig</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 289,
+    "cache_read": 1749,
+    "cache_creation": 812
+   },
+   "cost_usd": 0.0063169,
+   "seconds": 5.0,
+   "message_sha": "89d5aedc4fa8"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"Sdtrig\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 30,
+    "cache_read": 1749,
+    "cache_creation": 967
+   },
+   "cost_usd": 0.0043469,
+   "seconds": 3.2,
+   "message_sha": "54e1bb0a304d"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n</invoke>\n```json\n{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"array\", \"items\": {\"type\": \"boolean\"}}, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"Entry i is true if the trigger selected by tselect=i supports icount.\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: array length is SDTRIG_NUM_TRIGGERS, a parameter not a number, so minItems/maxItems omitted\"], \"notes\": \"Array of booleans per trigger; defined by Sdtrig.\"}}}\n```",
+   "tokens": {
+    "input": 2,
+    "output": 425,
+    "cache_read": 1749,
+    "cache_creation": 1046
+   },
+   "cost_usd": 0.0086129,
+   "seconds": 5.8,
+   "message_sha": "864a5853de66"
+  },
+  {
+   "reply": "\n<invoke name=\"submit\">\n<parameter name=\"answer\">{\"schema\": null, \"definedBy\": {\"extension\": {\"name\": \"Sdtrig\"}}, \"evidence\": {\"schema\": \"\", \"definedBy\": \"Sdtrig supported\"}, \"unsure\": [\"schema: no cell says 'array' or gives a legal-values list; length is SDTRIG_NUM_TRIGGERS, not a number\"], \"notes\": \"Schema left null; definedBy is Sdtrig from the Conditions cell.\"}</parameter>\n</invoke>\n```",
+   "tokens": {
+    "input": 2,
+    "output": 358,
+    "cache_read": 1749,
+    "cache_creation": 1335
+   },
+   "cost_usd": 0.0090989,
+   "seconds": 5.0,
+   "message_sha": "a43b24cade82"
+  }
+ ]
+}

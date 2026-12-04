@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "U"
+  }
+ },
+ "confidence": "high",
+ "notes": "This is a yes/no choice about whether misa.U is writable, so it is a boolean defined by the U extension, like the other MUTABLE_MISA_* parameters.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 170,
+   "cache_read": 0,
+   "cache_creation": 5193
+  },
+  "cost_usd": 0.044952,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6623,
+  "seconds": 8.7,
+  "attempts": 1
+ }
+}

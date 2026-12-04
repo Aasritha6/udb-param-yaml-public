@@ -1,0 +1,17 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Zalasr"
+  }
+ },
+ "confidence": "low",
+ "notes": "Whether the misaligned atomicity granule PMA relaxes Zalasr alignment.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

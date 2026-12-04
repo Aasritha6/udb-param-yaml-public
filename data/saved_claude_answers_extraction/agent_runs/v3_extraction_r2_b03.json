@@ -1,0 +1,56 @@
+{
+  "MSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Smstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "medium",
+    "notes": "Follows the MSTATEEN*_TYPE family; JVT bit only exists with Zcmt."
+  },
+  "MTVEC_ACCESS": {
+    "schema": {"type": "string", "enum": ["rw", "read-only"]},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "medium",
+    "notes": "MTVEC_BASE_ALIGNMENT_VECTORED tests MTVEC_ACCESS equal 'rw', so a string enum with rw and a read-only value."
+  },
+  "SSTATEEN_JVT_TYPE": {
+    "schema": {"type": "string", "enum": ["rw", "read-only-0", "read-only-1"]},
+    "definedBy": {"extension": {"allOf": [{"name": "Ssstateen"}, {"name": "Zcmt"}]}},
+    "confidence": "low",
+    "notes": "Same shape as the mstateen family; sstateen side assumed to be Ssstateen plus Zcmt."
+  },
+  "UXLEN": {
+    "schema": {"type": "array", "items": {"enum": [32, 64]}, "minItems": 1, "maxItems": 2, "uniqueItems": true},
+    "definedBy": {"extension": {"name": "U"}},
+    "confidence": "high",
+    "notes": "Mirrors SXLEN with the U-mode extension."
+  },
+  "VECTOR_FF_UPDATE_PAST_TRIM": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Yes/no choice whether fault-only-first loads update elements past the trim point; could instead be a string enum with custom."
+  },
+  "VECTOR_LS_SEG_PARTIAL_ACCESS": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "low",
+    "notes": "Whether a subset of a faulting segment is accessed; sibling uses a string enum with custom, values not given here."
+  },
+  "VECTOR_LS_WHOLEREG_MISALIGNED_LEGAL": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Zvl32b"}},
+    "confidence": "medium",
+    "notes": "Yes/no whether misaligned whole-register loads/stores raise an exception; vector params use Zvl32b."
+  },
+  "VENDOR_ID_BANK": {
+    "schema": {"type": "integer", "minimum": 0, "maximum": 33554431},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "Bank field of mvendorid (25 bits), 0 means not implemented; defined by Sm like the other ID parameters."
+  },
+  "VSSTATUS_VS_EXISTS": {
+    "schema": {"type": "boolean"},
+    "definedBy": {"extension": {"name": "Sm"}},
+    "confidence": "low",
+    "notes": "Whether mstatus.VS exists when misa.V is clear; extension not stated, Sm assumed."
+  }
+}

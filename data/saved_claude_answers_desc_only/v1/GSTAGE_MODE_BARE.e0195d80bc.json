@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "medium",
+ "notes": "The 'whether or not' wording means a boolean; H is inferred because the hgatp register belongs to the H extension, since the row gives no explicit extension and the baseline 'I' looks wrong.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.0112242,
+  "duration_ms": 4466,
+  "effort": "high",
+  "seconds": 7.2,
+  "attempts": 1
+ }
+}

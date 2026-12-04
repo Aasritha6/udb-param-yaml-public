@@ -1,0 +1,66 @@
+{
+ "name": "MHARTID",
+ "cells_sha": "29be2419baf6",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:46:28",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 8,
+  "output": 806,
+  "cache_read": 6996,
+  "cache_creation": 3801
+ },
+ "cost_usd": 0.02398,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Normative Rule Tag\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 39,
+    "cache_read": 1749,
+    "cache_creation": 616
+   },
+   "cost_usd": 0.0030329,
+   "seconds": 1.7,
+   "message_sha": "6f4355f7040e"
+  },
+  {
+   "reply": "\n<invoke name=\"check\">\n<parameter name=\"answer\">{\"schema\": null, \"definedBy\": null, \"evidence\": {\"schema\": \"\", \"definedBy\": \"\"}, \"unsure\": [\"schema: Legal Values cell is empty and the Description gives no type or values\", \"definedBy: Conditions cell is empty and the Normative Rule Tag does not say it resolves to an extension\"], \"notes\": \"The cells give no schema or extension, so both fields are null.\"}</parameter>\n</invoke>\n\n\n\n<invoke name=\"submit\">\n<parameter name=\"answer\">{\"schema\": null, \"definedBy\": null, \"evidence\": {\"schema\": \"\", \"definedBy\": \"\"}, \"unsure\": [\"schema: Legal Values cell is empty and the Description gives no type or values\", \"definedBy: Conditions cell is empty and the Normative Rule Tag does not say it resolves to an extension\"], \"notes\": \"The cells give no schema or extension, so both fields are null.\"}</parameter>\n</invoke>",
+   "tokens": {
+    "input": 2,
+    "output": 464,
+    "cache_read": 1749,
+    "cache_creation": 734
+   },
+   "cost_usd": 0.0077549,
+   "seconds": 6.1,
+   "message_sha": "c5fbf7b104a0"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": null, \"evidence\": {\"schema\": \"\", \"definedBy\": \"\"}, \"unsure\": [\"schema: Legal Values cell is empty and the Description gives no type or values\", \"definedBy: Conditions cell is empty and the Normative Rule Tag does not say it resolves to an extension\"], \"notes\": \"The cells give no schema or extension, so both fields are null.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 151,
+    "cache_read": 1749,
+    "cache_creation": 1135
+   },
+   "cost_usd": 0.0062289,
+   "seconds": 3.8,
+   "message_sha": "da3b683faa09"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": null, \"definedBy\": null, \"evidence\": {\"schema\": \"\", \"definedBy\": \"\"}, \"unsure\": [\"schema: Legal Values cell is empty and the Description gives no type or values\", \"definedBy: Conditions cell is empty and the Normative Rule Tag does not say it resolves to an extension\"], \"notes\": \"The cells give no schema or extension, so both fields are null.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 152,
+    "cache_read": 1749,
+    "cache_creation": 1316
+   },
+   "cost_usd": 0.006962899999999999,
+   "seconds": 3.4,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "schema": {
+  "type": "boolean"
+ },
+ "definedBy": {
+  "extension": {
+   "name": "M"
+  }
+ },
+ "confidence": "high",
+ "notes": "Yes/no choice about whether misa.M can disable the M extension, defined by M as in the UDB MUTABLE_MISA_* family.",
+ "_meta": {
+  "backend": "claude-cli",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.031956,
+  "duration_ms": 5050,
+  "effort": "high",
+  "seconds": 8.9,
+  "attempts": 1
+ }
+}

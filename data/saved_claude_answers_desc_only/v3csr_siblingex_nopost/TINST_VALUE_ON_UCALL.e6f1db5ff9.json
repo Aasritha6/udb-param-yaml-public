@@ -1,0 +1,33 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "always zero",
+   "custom"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "H"
+  }
+ },
+ "confidence": "high",
+ "notes": "Matches TINST_VALUE_ON_VIRTUAL_INSTRUCTION exactly: two-value string enum from description, defined by H (htinst/mtinst).",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 125,
+   "cache_read": 3559,
+   "cache_creation": 764
+  },
+  "cost_usd": 0.009332,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 6914,
+  "seconds": 9.1,
+  "attempts": 1
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "allOf": [
+    {
+     "name": "Smstateen"
+    },
+    {
+     "name": "Zcmt"
+    }
+   ]
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same family as MSTATEEN0_C_TYPE (rw/read-only-0/read-only-1); the JVT bit only matters when Zcmt is present.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

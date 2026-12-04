@@ -1,0 +1,34 @@
+{
+ "schema": {
+  "type": "string",
+  "enum": [
+   "rw",
+   "read-only-0",
+   "read-only-1"
+  ]
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Ssstateen"
+  }
+ },
+ "confidence": "medium",
+ "notes": "Same rw/read-only-0/read-only-1 enum as the other *STATEEN_*_TYPE parameters; the C (custom) bit lives in sstateen0, so I tied it to Ssstateen alone, since it needs no other extension.",
+ "_meta": {
+  "backend": "cli",
+  "label": "claude-cli:default:effort-high",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "tokens": {
+   "input": 2,
+   "output": 284,
+   "cache_read": 0,
+   "cache_creation": 4473
+  },
+  "cost_usd": 0.041472,
+  "cost_source": "claude -p total_cost_usd",
+  "duration_ms": 9810,
+  "seconds": 12.0,
+  "attempts": 1
+ }
+}

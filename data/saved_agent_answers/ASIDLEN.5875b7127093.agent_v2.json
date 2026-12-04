@@ -1,0 +1,66 @@
+{
+ "name": "ASIDLEN",
+ "cells_sha": "5875b7127093",
+ "prompt_version": "agent_v2",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-cli:claude-sonnet-5-5:effort-medium",
+ "time": "2026-12-03T08:45:18",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "tokens": {
+  "input": 8,
+  "output": 335,
+  "cache_read": 7647,
+  "cache_creation": 2468
+ },
+ "cost_usd": 0.014003,
+ "tries": [
+  {
+   "reply": "{\"tool\": \"read_cell\", \"args\": {\"names\": [\"Description\", \"Legal Values\", \"Conditions\"]}}",
+   "tokens": {
+    "input": 2,
+    "output": 41,
+    "cache_read": 2017,
+    "cache_creation": 350
+   },
+   "cost_usd": 0.0020157,
+   "seconds": 3.4,
+   "message_sha": "cff1f2c18032"
+  },
+  {
+   "reply": "{\"tool\": \"is_extension\", \"args\": {\"name\": \"S\"}}",
+   "tokens": {
+    "input": 2,
+    "output": 25,
+    "cache_read": 2132,
+    "cache_creation": 350
+   },
+   "cost_usd": 0.0018672,
+   "seconds": 3.3,
+   "message_sha": "c9ba7cb9d2c3"
+  },
+  {
+   "reply": "{\"tool\": \"check\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 16}, \"definedBy\": {\"extension\": {\"name\": \"S\"}}, \"evidence\": {\"schema\": \"range(0,16)\", \"definedBy\": \"Only when S supported\"}, \"unsure\": [], \"notes\": \"Range from Legal Values; S from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 134,
+    "cache_read": 1749,
+    "cache_creation": 802
+   },
+   "cost_usd": 0.0047269,
+   "seconds": 2.1,
+   "message_sha": "17b8b88f8348"
+  },
+  {
+   "reply": "{\"tool\": \"submit\", \"args\": {\"answer\": {\"schema\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 16}, \"definedBy\": {\"extension\": {\"name\": \"S\"}}, \"evidence\": {\"schema\": \"range(0,16)\", \"definedBy\": \"Only when S supported\"}, \"unsure\": [], \"notes\": \"Range from Legal Values; S from Conditions.\"}}}",
+   "tokens": {
+    "input": 2,
+    "output": 135,
+    "cache_read": 1749,
+    "cache_creation": 966
+   },
+   "cost_usd": 0.0053929,
+   "seconds": 4.3,
+   "message_sha": "0cbd0a1bc641"
+  }
+ ]
+}

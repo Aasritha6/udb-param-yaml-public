@@ -1,0 +1,22 @@
+{
+ "schema": {
+  "type": "array",
+  "items": {
+   "type": "boolean"
+  },
+  "maxItems": 4,
+  "minItems": 4
+ },
+ "definedBy": {
+  "extension": {
+   "name": "Smcntrpmf"
+  }
+ },
+ "confidence": "low",
+ "notes": "Writable flags for bits 61:58; shape guessed.",
+ "_meta": {
+  "backend": "agent",
+  "label": "agent:claude-opus-5-5",
+  "src": "batch file, one agent per batch"
+ }
+}

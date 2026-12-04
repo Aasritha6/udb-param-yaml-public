@@ -1,0 +1,12 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: HINT_XLEN_REDUCTION_BEHAVIOR
+long_name: HINT_XLEN_REDUCTION_BEHAVIOR
+description: Whether a qualifying HINT executed with XLEN < MXLEN leaves destination-register
+  bits MXLEN:XLEN unchanged or overwrites them with copies of bit XLEN-1.
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: Sm

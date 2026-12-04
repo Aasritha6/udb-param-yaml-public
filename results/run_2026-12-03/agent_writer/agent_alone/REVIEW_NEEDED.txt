@@ -1,0 +1,131 @@
+32 files written by the AI agent alone (prompt agent_v2); an empty schema or extension I marks a field with no supported answer. Not for UDB: compare with agent_cross/ and rules/.
+============================================================
+
+MARCHID_VALUE:
+  - AI AGENT [schema]: {"$ref": "schema_defs.json#/$defs/uint64"} | evidence: 'MXLEN bit integer' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: left empty by the agent (definedBy: no cell names an extension or a parameter condition; the Conditions and Normative Rule Tag cells are empty.) | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+SSTATEEN0_JVT:
+  - AI AGENT [schema]: {"type": "string", "enum": ["read-only-1", "rw", "Copy (of mstateen.JVT)"]} | evidence: '- Read only 1 - Writable - Copy (of mstateen.JVT)' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 2, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"allOf": [{"name": "Zcmt"}, {"name": "Ssstateen"}]}} | evidence: 'Only exists when Zcmt and Ssstateen implemented' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 2, "submit": 1})
+
+ASIDLEN:
+  - AI AGENT [schema]: {"type": "integer", "minimum": 0, "maximum": 16} | evidence: 'range(0,16)' | tries: 1 (turns 4, tools {"read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "S"}} | evidence: 'Only when S supported' | tries: 1 (turns 4, tools {"read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+
+CACHE_BLOCK_SIZE:
+  - AI AGENT [schema]: left empty by the agent (schema: Legal Values list ends in '...' with no last value) | tries: 1 (turns 7, tools {"read_cell": 1, "?": 1, "is_extension": 3, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"anyOf": [{"name": "Zicbom"}, {"name": "Zicboz"}, {"name": "Zicbop"}]}} | evidence: 'Any of Zicbom, Zicboz, Zicbop are supported' | tries: 1 (turns 7, tools {"read_cell": 1, "?": 1, "is_extension": 3, "check": 1, "submit": 1})
+
+MCONFIGPTR_VALUE:
+  - AI AGENT [schema]: {"$ref": "schema_defs.json#/$defs/uint64"} | evidence: 'MXLEN bit int' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Sm"}} | evidence: 'Sm supported' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 1, "check": 1, "submit": 1})
+
+MCOUNTINHIBIT_MASK:
+  - AI AGENT [schema]: {"type": "array", "items": {"type": "boolean"}, "minItems": 32, "maxItems": 32} | evidence: 'array of 32 booleans; bit 1 is false' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Sm"}} | evidence: 'Sm supported' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+MCOUNTINHIBIT_VALUE:
+  - AI AGENT [schema]: {"type": "array", "items": {"type": "boolean"}, "minItems": 32, "maxItems": 32} | evidence: 'array of 32 booleans; bit 1 is false; bit i cannot be true where MCOUNTINHIBIT_MASK bit i is true' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Sm"}} | evidence: 'Sm supported' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+ELEN:
+  - AI AGENT [schema]: {"type": "integer", "enum": [8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536]} | evidence: '8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536' | tries: 1 (turns 4, tools {"read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Zvl32b"}} | evidence: 'Zvl32b supported' | tries: 1 (turns 4, tools {"read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+
+MENVCFG_CBIE_LEGAL:
+  - AI AGENT [schema]: {"type": "string", "enum": ["RO0", "RO1", "RW"]} | evidence: 'Enum of [RO0, RO1, RW]' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 2, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"allOf": [{"name": "Zicbom"}, {"name": "Sm"}]}} | evidence: 'Zicbom and Sm supported' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 2, "submit": 1})
+
+SENVCFG_CBIE_LEGAL:
+  - AI AGENT [schema]: left empty by the agent (schema: 'subset of MENVCFG_CBIE_LEGAL' gives no values, so schema is null) | tries: 1 (turns 7, tools {"read_cell": 1, "?": 2, "is_extension": 2, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"allOf": [{"name": "Zicbom"}, {"name": "S"}]}} | evidence: 'Zicbom and S supported' | tries: 1 (turns 7, tools {"read_cell": 1, "?": 2, "is_extension": 2, "check": 1, "submit": 1})
+
+HENVCFG_CBIE_LEGAL:
+  - AI AGENT [schema]: left empty by the agent (schema: 'subset of SENVCFG_CBIE_LEGAL' gives no values) | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"allOf": [{"name": "Zicbom"}, {"name": "H"}]}} | evidence: 'Zicbom and H supported' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+HGATP_MODE_SV32X4:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 2 (turns 5, tools {"submit": 2, "read_cell": 1, "is_extension": 1, "find_params": 1})
+  - AI AGENT [definedBy]: {"allOf": [{"extension": {"name": "H"}}, {"param": {"name": "SXLEN", "includes": 32}}]} | evidence: 'H extension implemented AND HSXLEN = 32' | tries: 2 (turns 5, tools {"submit": 2, "read_cell": 1, "is_extension": 1, "find_params": 1})
+
+HGATP_MODE_SV39X4:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 6, tools {"read_cell": 1, "find_params": 1, "?": 1, "is_extension": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"allOf": [{"extension": {"name": "H"}}, {"param": {"name": "SXLEN", "includes": 64}}]} | evidence: 'H extension implemented AND HSXLEN = 64' | tries: 1 (turns 6, tools {"read_cell": 1, "find_params": 1, "?": 1, "is_extension": 1, "check": 1, "submit": 1})
+
+HGATP_MODE_SV48X4:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 1, "find_params": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"allOf": [{"extension": {"name": "H"}}, {"param": {"name": "SXLEN", "includes": 64}}]} | evidence: 'H extension implemented AND HSXLEN = 64' | tries: 1 (turns 5, tools {"read_cell": 1, "?": 1, "is_extension": 1, "find_params": 1, "submit": 1})
+
+HGATP_MODE_SV57X5:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 7, tools {"?": 2, "read_cell": 1, "is_extension": 1, "find_params": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"allOf": [{"extension": {"name": "H"}}, {"param": {"name": "SXLEN", "includes": 64}}]} | evidence: 'H extension implemented AND HSXLEN = 64' | tries: 1 (turns 7, tools {"?": 2, "read_cell": 1, "is_extension": 1, "find_params": 1, "check": 1, "submit": 1})
+
+RST_ADDR:
+  - AI AGENT [schema]: left empty by the agent (schema: Legal Values says 'XLEN bits wide' without stating MXLEN or a bit width, and the memory-map region constraint is not expressible, so no schema was guessed) | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Sm"}} | evidence: 'Sm' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+NUM_PMP_ENTRIES:
+  - AI AGENT [schema]: {"type": "integer", "enum": [0, 16, 64]} | evidence: '{0,16,64}' | tries: 1 (turns 4, tools {"read_cell": 1, "check": 2, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Sm"}} | evidence: 'Sm' | tries: 1 (turns 4, tools {"read_cell": 1, "check": 2, "submit": 1})
+
+MHARTID:
+  - AI AGENT [schema]: left empty by the agent (schema: Legal Values cell is empty and the Description gives no type or values) | tries: 1 (turns 4, tools {"read_cell": 1, "?": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: left empty by the agent (definedBy: Conditions cell is empty and the Normative Rule Tag does not say it resolves to an extension) | tries: 1 (turns 4, tools {"read_cell": 1, "?": 1, "check": 1, "submit": 1})
+
+VFREDUSUM_NODE_ROUNDING_PRECISION:
+  - AI AGENT [schema]: left empty by the agent (schema: the Description cell only says 'change name to PARAM_19'; Legal Values is empty, so no type or values are given) | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: left empty by the agent (definedBy: Conditions and Normative Rule Tag are empty and the Description names no extension) | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+HINT_XLEN_REDUCTION_BEHAVIOR:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Sm"}} | evidence: 'Sm' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+MXLEN:
+  - AI AGENT [schema]: {"type": "string", "enum": ["ro1", "ro2"]} | evidence: '{ro1,ro2}' | tries: 1 (turns 4, tools {"read_cell": 1, "?": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Sm"}} | evidence: 'Sm' | tries: 1 (turns 4, tools {"read_cell": 1, "?": 1, "check": 1, "submit": 1})
+
+XSTATUS_SXLEN:
+  - AI AGENT [schema]: {"type": "string", "enum": ["ro1", "ro2", "rw"]} | evidence: '{ro1, ro2, rw}' | tries: 1 (turns 6, tools {"?": 1, "is_extension": 2, "check": 1, "read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "S"}} | evidence: 'If S-mode unimplemented then ro0 else PARAM_22 ≤ MXLEN' | tries: 1 (turns 6, tools {"?": 1, "is_extension": 2, "check": 1, "read_cell": 1, "submit": 1})
+
+XSTATUS_UXLEN:
+  - AI AGENT [schema]: {"type": "string", "enum": ["ro1", "ro2", "rw"]} | evidence: '{ro1, ro2, rw}' | tries: 1 (turns 4, tools {"?": 1, "read_cell": 1, "is_extension": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "U"}} | evidence: 'If U-mode unimplemented then ro0 else if S-mode is implemented then PARAM_23 ≤ SXLEN else PARAM_23 ≤ MXLEN' | tries: 1 (turns 4, tools {"?": 1, "read_cell": 1, "is_extension": 1, "submit": 1})
+
+SUPPORTED_PMLEN_SMMPM7:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 4, tools {"?": 1, "read_cell": 1, "is_extension": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Smmpm"}} | evidence: 'if Smmpm is implemented and MXLEN>32 then {0,1} else {0}' | tries: 1 (turns 4, tools {"?": 1, "read_cell": 1, "is_extension": 1, "submit": 1})
+
+SUPPORTED_PMLEN_SMMPM16:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 8, tools {"?": 3, "read_cell": 1, "is_extension": 1, "find_params": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Smmpm"}} | evidence: 'if Smmpm is implemented and MXLEN>32 then {0,1} else {0}' | tries: 1 (turns 8, tools {"?": 3, "read_cell": 1, "is_extension": 1, "find_params": 1, "check": 1, "submit": 1})
+
+SUPPORTED_PMLEN_SMNPM7:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Smnpm"}} | evidence: 'if Smnpm is implemented and MXLEN>32 then {0,1} else {0}' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+SUPPORTED_PMLEN_SMNPM16:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 7, tools {"?": 3, "read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "Smnpm"}} | evidence: 'if Smnpm is implemented and MXLEN>32 then {0,1} else {0}' | tries: 1 (turns 7, tools {"?": 3, "read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+
+SUPPORTED_PMLEN_SSNPM7:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 9, tools {"?": 3, "read_cell": 2, "is_extension": 2, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"allOf": [{"name": "Ssnpm"}, {"name": "H"}]}} | evidence: 'if Ssnpm and H extensions are implemented and MXLEN>32 then {0,1} else {0}' | tries: 1 (turns 9, tools {"?": 3, "read_cell": 2, "is_extension": 2, "check": 1, "submit": 1})
+
+SUPPORTED_PMLEN_SSNPM16:
+  - AI AGENT [schema]: {"type": "boolean"} | evidence: 'boolean' | tries: 1 (turns 6, tools {"?": 1, "read_cell": 1, "is_extension": 2, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"allOf": [{"name": "Ssnpm"}, {"name": "H"}]}} | evidence: 'if Ssnpm and H extensions are implemented and MXLEN>32 then {0,1} else {0}' | tries: 1 (turns 6, tools {"?": 1, "read_cell": 1, "is_extension": 2, "check": 1, "submit": 1})
+
+VLEN:
+  - AI AGENT [schema]: {"type": "integer", "enum": [8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536]} | evidence: '8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536' | tries: 1 (turns 4, tools {"read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "V"}} | evidence: 'Vector extension implemented' | tries: 1 (turns 4, tools {"read_cell": 1, "is_extension": 1, "check": 1, "submit": 1})
+
+VSXLEN:
+  - AI AGENT [schema]: {"type": "array", "items": {"enum": [32, 64]}, "minItems": 1, "maxItems": 2, "uniqueItems": true} | evidence: '{32, 64}' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "H"}} | evidence: 'H extension implemented, subject to HSXLEN and implementation support' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+
+VUXLEN:
+  - AI AGENT [schema]: {"type": "integer", "enum": [32, 64]} | evidence: '{32, 64}' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+  - AI AGENT [definedBy]: {"extension": {"name": "H"}} | evidence: 'H extension implemented, subject to VSXLEN and implementation support' | tries: 1 (turns 2, tools {"read_cell": 1, "submit": 1})
+

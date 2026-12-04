@@ -1,0 +1,95 @@
+# Allen Baum's written review, as cell edits for a LOCAL COPY of the Parm SIG sheet (scripts/apply_review.py).
+# The shared sheet is never changed. Only what Allen wrote is applied; where his email and his later sheet edits
+# disagree, the cell is left as the sheet has it and the point is listed under "questions".
+# mode: replace (the cell becomes `value`) or prepend (`value` + "; " + the sheet's text).
+edits:
+  - row: U005m
+    column: Legal Values
+    mode: replace
+    value: "array of 32 booleans; bit 1 is false"
+    source: "Allen, email 2026-11-07 (U005): 32-boolean arrays in UDB's MCOUNTENABLE_EN form; TM (bit 1) is read-only. His Nov sheet: '{0,1}' per bit, 'bit 1 must be 0'. He saw the array YAML and replied it looks OK."
+  - row: U005v
+    column: Legal Values
+    mode: replace
+    value: "array of 32 booleans; bit 1 is false; bit i cannot be true where MCOUNTINHIBIT_MASK bit i is true"
+    source: "Allen, email 2026-11-07 (U005): MCOUNTINHIBIT_VALUE is the reset value; TM (bit 1) must be 0. Same email: for the other bits VALUE cannot be 1 if MASK is 1 (mask:value 11 = copy, not allowed)."
+  - row: U005m
+    column: Conditions
+    mode: replace
+    value: "Sm supported"
+    source: "Allen, email 2026-11-07 (U005): Conditions is Sm. Same email: countinhibit_en and countinhibit_implemented should be deleted in favour of countinhibit_mask and countinhibit_value, so the MCOUNTINHIBIT_IMPLEMENTED == True condition is dropped."
+  - row: U005v
+    column: Conditions
+    mode: replace
+    value: "Sm supported"
+    source: "Allen, email 2026-11-07 (U005): Conditions is Sm. Same email: MCOUNTINHIBIT_IMPLEMENTED is deleted, so its condition is dropped."
+  - row: U005_pre
+    column: Assessment
+    mode: replace
+    value: "No (deleted: Allen)"
+    source: "Allen, email 2026-11-07 (U005): countinhibit_en and countinhibit_implemented should be deleted in favour of countinhibit_mask and countinhibit_value."
+  - row: U099.7
+    column: Name
+    mode: replace
+    value: "SUPPORTED_PMLEN_SMMPM7"
+    source: "Allen, email 2026-11-10 (U099): split into 6 binary parameters, one per privilege level and PMLEN (7 or 16), as Sail has; names as he wrote them."
+  - row: U099.7
+    column: Legal Values
+    mode: replace
+    value: "boolean"
+    source: "Allen, email 2026-11-10 (U099): 2 binary parameters per privilege level, one enables PMLEN 7, the other PMLEN 16."
+  - row: U099.16
+    column: Name
+    mode: replace
+    value: "SUPPORTED_PMLEN_SMMPM16"
+    source: "Allen, email 2026-11-10 (U099): split into 6 binary parameters, one per privilege level and PMLEN (7 or 16), as Sail has; names as he wrote them."
+  - row: U099.16
+    column: Legal Values
+    mode: replace
+    value: "boolean"
+    source: "Allen, email 2026-11-10 (U099): 2 binary parameters per privilege level, one enables PMLEN 7, the other PMLEN 16."
+  - row: U099m.7
+    column: Name
+    mode: replace
+    value: "SUPPORTED_PMLEN_SMNPM7"
+    source: "Allen, email 2026-11-10 (U099): split into 6 binary parameters, one per privilege level and PMLEN (7 or 16), as Sail has; names as he wrote them."
+  - row: U099m.7
+    column: Legal Values
+    mode: replace
+    value: "boolean"
+    source: "Allen, email 2026-11-10 (U099): 2 binary parameters per privilege level, one enables PMLEN 7, the other PMLEN 16."
+  - row: U099m.16
+    column: Name
+    mode: replace
+    value: "SUPPORTED_PMLEN_SMNPM16"
+    source: "Allen, email 2026-11-10 (U099): split into 6 binary parameters, one per privilege level and PMLEN (7 or 16), as Sail has; names as he wrote them."
+  - row: U099m.16
+    column: Legal Values
+    mode: replace
+    value: "boolean"
+    source: "Allen, email 2026-11-10 (U099): 2 binary parameters per privilege level, one enables PMLEN 7, the other PMLEN 16."
+  - row: U099s.7
+    column: Name
+    mode: replace
+    value: "SUPPORTED_PMLEN_SSNPM7"
+    source: "Allen, email 2026-11-10 (U099): split into 6 binary parameters, one per privilege level and PMLEN (7 or 16), as Sail has; names as he wrote them."
+  - row: U099s.7
+    column: Legal Values
+    mode: replace
+    value: "boolean"
+    source: "Allen, email 2026-11-10 (U099): 2 binary parameters per privilege level, one enables PMLEN 7, the other PMLEN 16."
+  - row: U099s16
+    column: Name
+    mode: replace
+    value: "SUPPORTED_PMLEN_SSNPM16"
+    source: "Allen, email 2026-11-10 (U099): split into 6 binary parameters, one per privilege level and PMLEN (7 or 16), as Sail has; names as he wrote them."
+  - row: U099s16
+    column: Legal Values
+    mode: replace
+    value: "boolean"
+    source: "Allen, email 2026-11-10 (U099): 2 binary parameters per privilege level, one enables PMLEN 7, the other PMLEN 16."
+questions:
+  - "MHARTID (P045), Allen 2026-11-10: only meaningful with several harts; 'value_undefined' implies 0. How UDB handles several harts needs investigation: to raise at the next UDB/parameter meeting. Not encoded."
+  - "VFREDUSUM_NODE_ROUNDING_PRECISION (U212-precision), Allen 2026-11-10: the precision can differ per addition; testing needs the reduction tree topology, the precision per node, how masked-off elements are treated and whether a final NaN canonicalization happens. Not encoded."
+  - "MXLEN / xstatus_sxlen / xstatus_uxlen WARL codes: Allen said in a meeting to keep them as written (relayed by Aasrita 2026-11-29, not in writing). Written as a string enum of the codes."
+  - "Boolean arrays: Allen asked that mask:value pairs be written like other CSRs such as medeleg. UDB's MEDELEG_DELEGATABLE is a boolean array, the same form already used for U005, so nothing changed."

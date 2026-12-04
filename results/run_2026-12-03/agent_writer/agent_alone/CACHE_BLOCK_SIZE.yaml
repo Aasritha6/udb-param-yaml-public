@@ -1,0 +1,13 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: CACHE_BLOCK_SIZE
+long_name: CACHE_BLOCK_SIZE
+description: The observable cache block size, in bytes
+schema: {}
+definedBy:
+  extension:
+    anyOf:
+    - name: Zicbom
+    - name: Zicboz
+    - name: Zicbop

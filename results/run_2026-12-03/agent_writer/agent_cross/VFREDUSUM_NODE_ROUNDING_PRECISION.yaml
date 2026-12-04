@@ -1,0 +1,10 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: VFREDUSUM_NODE_ROUNDING_PRECISION
+long_name: VFREDUSUM_NODE_ROUNDING_PRECISION
+description: change name to VFREDUSUM_NODE_ROUNDING_PRECISION
+schema: {}
+definedBy:
+  extension:
+    name: I

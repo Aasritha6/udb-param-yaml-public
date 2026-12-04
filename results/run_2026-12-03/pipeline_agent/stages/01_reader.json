@@ -1,0 +1,14 @@
+{
+ "n": 1,
+ "agent": "reader",
+ "role": "reads the Yes rows; extension from a tagged rule or checked text; parses Legal Values and Conditions",
+ "status": "ok",
+ "seconds": 3.04,
+ "summary": {
+  "rows_read": 32,
+  "entries": 32,
+  "skipped": 0,
+  "extension_from_a_real_tagged_rule": 7,
+  "real_udb_extensions_checked_against": 186
+ }
+}

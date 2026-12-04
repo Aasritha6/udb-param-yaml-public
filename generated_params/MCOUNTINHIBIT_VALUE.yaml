@@ -1,0 +1,28 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: MCOUNTINHIBIT_VALUE
+long_name: MCOUNTINHIBIT_VALUE
+description: if value of MCOUNTINHIBIT_MASK [i] is 0, bit i of MCOUNTINHIBIT_VALUE
+  is the value of MCOUNTINHIBIT[i]. if value of MCOUNTINHIBIT_MASK [i] is 1, bit i
+  of MCOUNTINHIBIT_VALUE is the value of MCOUNTINHIBIT[i]  else MCOUNTINHIBIT[i] is
+  a copy of some other architecturally spec defined bit
+schema:
+  type: array
+  items:
+    type: boolean
+  minItems: 32
+  maxItems: 32
+definedBy:
+  extension:
+    name: Sm
+requirements:
+  idl(): |
+    -> !MCOUNTINHIBIT_VALUE[1];
+    for (U32 i = 0; i < 32; i++) {
+      MCOUNTINHIBIT_MASK[i] -> !MCOUNTINHIBIT_VALUE[i];
+    }
+  reason: |
+    From the sheet's Legal Values:
+    bit 1 is always false (sheet: 'bit 1 is false')
+    bit i cannot be true where MCOUNTINHIBIT_MASK bit i is true (sheet: 'bit i cannot be true where MCOUNTINHIBIT_MASK bit i is true')

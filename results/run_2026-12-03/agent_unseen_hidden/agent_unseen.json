@@ -1,0 +1,503 @@
+{
+ "label": "name hidden",
+ "every": 2,
+ "prompt": "agent_v2",
+ "llm": "cli",
+ "udb": "5d1ded1 2026-11-19",
+ "n": 42,
+ "missing": [
+  "MSTATEEN1_SE0_TYPE",
+  "MSTATEEN3_SE0_TYPE"
+ ],
+ "definedBy": 17,
+ "schema": 34,
+ "both": 12,
+ "counts": {
+  "empty": 7,
+  "not_run": 0,
+  "repairs": 0,
+  "check_errors": {}
+ },
+ "usage": {
+  "new_calls": 51,
+  "failed_calls": 0,
+  "seconds_in_calls": 1262.6,
+  "tokens": {
+   "input": 106,
+   "output": 128583,
+   "cache_read": 90865,
+   "cache_creation": 65525
+  },
+  "cost_usd": 1.5572,
+  "cost_source": [
+   "claude -p total_cost_usd"
+  ],
+  "models": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ "rows": [
+  {
+   "name": "HEDELEG_IAM_WRITABLE",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER11_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER13_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER15_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER17_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER19_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER21_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER23_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER25_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER27_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER29_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER31_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER4_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER6_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HPM_COUNTER8_WIDTH",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "HSTATEEN0_C_TYPE",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "MEDELEG_DELEGATABLE",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "MIDELEG_DELEGATABLE",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "MSTATEEN0_P1P13_TYPE",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "NUM_USABLE_PMP_ENTRIES",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SCTRDEPTH_DEPTH_LEGAL_VALUES",
+   "definedBy_match": true,
+   "schema_match": false,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_ETRIGGER_SUPPORTED_EXCEPTIONS",
+   "definedBy_match": false,
+   "schema_match": false,
+   "status": {
+    "schema": "null",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_ICOUNT_COUNT_HARDWIRED_1",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_ICOUNT_SUPPORTED_TRIGGERS",
+   "definedBy_match": true,
+   "schema_match": false,
+   "status": {
+    "schema": "null",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_ITRIGGER_SUPPORTED_TRIGGERS",
+   "definedBy_match": true,
+   "schema_match": false,
+   "status": {
+    "schema": "null",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_MCONTROL6_EXECUTE_WRITABLE",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_MCONTROL6_MASKMAX6",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_MCONTROL6_SELECT_WRITABLE",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_MCONTROL6_STORE_WRITABLE",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_M_WRITABLE",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_S_WRITABLE",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_TEXTRA_MHSELECT_VMID_MATCH",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_TEXTRA_SSELECT_ASID_MATCH",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_TEXTRA_SVALUE_LEN",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SDTRIG_VS_WRITABLE",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SEI_INTR_IMPL",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "SSTATEEN0_C_TYPE",
+   "definedBy_match": false,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "STI_INTR_IMPL",
+   "definedBy_match": true,
+   "schema_match": true,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "STVEC_MODES",
+   "definedBy_match": false,
+   "schema_match": false,
+   "status": {
+    "schema": "rejected",
+    "definedBy": "rejected"
+   },
+   "tries": 0,
+   "note": "--max-cost reached before call 3: not called"
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMNPM",
+   "definedBy_match": true,
+   "schema_match": false,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "TDATA2_IMPLEMENTED",
+   "definedBy_match": false,
+   "schema_match": false,
+   "status": {
+    "schema": "null",
+    "definedBy": "null"
+   },
+   "tries": 1,
+   "note": null
+  },
+  {
+   "name": "VSTVEC_MODES",
+   "definedBy_match": true,
+   "schema_match": false,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "tries": 1,
+   "note": null
+  }
+ ]
+}

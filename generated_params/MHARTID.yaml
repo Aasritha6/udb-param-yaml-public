@@ -1,0 +1,10 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: MHARTID
+long_name: MHARTID
+description: The valus in the read-only mhartid CSR
+schema: {}
+definedBy:
+  extension:
+    name: I

@@ -1,0 +1,15 @@
+{
+ "n": 2,
+ "agent": "structurer",
+ "role": "drops duplicate names; optional Claude step (off by default) under the chosen policy and prompt version",
+ "status": "ok",
+ "seconds": 0.0,
+ "summary": {
+  "llm": "cached",
+  "policy": "fill-gaps",
+  "prompt": "v1",
+  "entries_in": 32,
+  "entries_out": 32,
+  "claude_answer_applied": 0
+ }
+}

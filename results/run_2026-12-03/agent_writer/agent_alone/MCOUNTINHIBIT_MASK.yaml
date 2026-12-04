@@ -1,0 +1,21 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: MCOUNTINHIBIT_MASK
+long_name: MCOUNTINHIBIT_MASK
+description: Bit i Rdonly behavior if 0; ReadWrite or copy behavior if 1
+schema:
+  type: array
+  items:
+    type: boolean
+  minItems: 32
+  maxItems: 32
+definedBy:
+  extension:
+    name: Sm
+requirements:
+  idl(): |
+    -> !MCOUNTINHIBIT_MASK[1];
+  reason: |
+    From the sheet's Legal Values:
+    bit 1 is always false (sheet: 'bit 1 is false')

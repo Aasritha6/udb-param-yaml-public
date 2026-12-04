@@ -1,0 +1,179 @@
+32 YAML files generated (7 with the extension resolved from a real tagged normative rule, not guessed from free text). 0 rows skipped.
+
+============================================================
+
+MARCHID_VALUE:
+  - conditions [missing, no tag -- free text only]: Conditions column is empty -- falling back to extension: I, which is the weakest possible answer and very likely wrong. A Normative Rule Tag, if one exists, should be filled in instead of leaving this to guesswork.
+  - legal_values [medium]: 'MXLEN bit integer' written as UDB's shared uint64 type (the convention in real files). Real files sometimes add limits (for example 'not 0'); confirm.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SSTATEEN0_JVT:
+  - conditions [tag found but not usable]: tag 'norm:stateen0_jvt_op' exists in the real normative rules but isn't marked impl-def-behavior, so it can't be trusted as an extension source. Falling back to free text.
+  - conditions [medium, free-text fallback]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - legal_values [guess]: Parsed 3 bullet options as a raw enum; real UDB enum values are often short codes, not this wording. Mapped to UDB's standard codes: 'Read only 1' -> read-only-1, 'Writable' -> rw; confirm. Not a standard code, kept as written: 'Copy (of mstateen.JVT)'.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+ASIDLEN:
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+CACHE_BLOCK_SIZE:
+  - legal_values [guess]: List has no stated stopping point; only wrote the 3 values given. Needs a human to confirm the real upper bound.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+MCONFIGPTR_VALUE:
+  - legal_values [medium]: 'MXLEN bit int' written as UDB's shared uint64 type (the convention in real files). Real files sometimes add limits (for example 'not 0'); confirm.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+MCOUNTINHIBIT_MASK:
+  - legal_values [medium]: 'array of 32 booleans' written as UDB's boolean array (the form of MCOUNTENABLE_EN). requirements written from the text: -> !MCOUNTINHIBIT_MASK[1];; confirm.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+MCOUNTINHIBIT_VALUE:
+  - legal_values [medium]: 'array of 32 booleans' written as UDB's boolean array (the form of MCOUNTENABLE_EN). requirements written from the text: -> !MCOUNTINHIBIT_VALUE[1]; | for (U32 i = 0; i < 32; i++) { MCOUNTINHIBIT_MASK[i] -> !MCOUNTINHIBIT_VALUE[i]; }; confirm. 'MCOUNTINHIBIT_MASK' is not a UDB parameter (yet): the requirement refers to it by the sheet's name; confirm it exists
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+ELEN:
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+MENVCFG_CBIE_LEGAL:
+  - conditions [medium, no tag -- free text only]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - legal_values [medium]: Parsed as a plain enum of the literal tokens given. Mapped to UDB's standard codes: 'RO0' -> read-only-0, 'RO1' -> read-only-1, 'RW' -> rw; confirm.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SENVCFG_CBIE_LEGAL:
+  - conditions [medium, no tag -- free text only]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - legal_values [guess]: Could not confidently parse 'subset of MENVCFG_CBIE_LEGAL and S supported'.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+HENVCFG_CBIE_LEGAL:
+  - conditions [medium, no tag -- free text only]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - legal_values [guess]: Could not confidently parse 'subset of SENVCFG_CBIE_LEGAL and H supported'.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+HGATP_MODE_SV32X4:
+  - conditions [tag found but not usable]: tag 'norm:hgatp_mode_sv' exists in the real normative rules but isn't marked impl-def-behavior, so it can't be trusted as an extension source. Falling back to free text.
+  - conditions [param condition added]: [{'name': 'SXLEN', 'includes': 32}] (HSXLEN -> SXLEN: UDB has no HSXLEN; real files use SXLEN) -- 'includes' (an array of supported values) or 'equal' (MXLEN, one value) is a guess for '=', confirm
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+HGATP_MODE_SV39X4:
+  - name [normalized]: sheet says 'HGATP_MODE_SV39x4', UDB requires upper case -> 'HGATP_MODE_SV39X4'
+  - conditions [tag found but not usable]: tag 'norm:hgatp_mode_sv' exists in the real normative rules but isn't marked impl-def-behavior, so it can't be trusted as an extension source. Falling back to free text.
+  - conditions [param condition added]: [{'name': 'SXLEN', 'includes': 64}] (HSXLEN -> SXLEN: UDB has no HSXLEN; real files use SXLEN) -- 'includes' (an array of supported values) or 'equal' (MXLEN, one value) is a guess for '=', confirm
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+HGATP_MODE_SV48X4:
+  - name [normalized]: sheet says 'HGATP_MODE_SV48x4', UDB requires upper case -> 'HGATP_MODE_SV48X4'
+  - conditions [tag found but not usable]: tag 'norm:hgatp_mode_sv' exists in the real normative rules but isn't marked impl-def-behavior, so it can't be trusted as an extension source. Falling back to free text.
+  - conditions [param condition added]: [{'name': 'SXLEN', 'includes': 64}] (HSXLEN -> SXLEN: UDB has no HSXLEN; real files use SXLEN) -- 'includes' (an array of supported values) or 'equal' (MXLEN, one value) is a guess for '=', confirm
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+HGATP_MODE_SV57X5:
+  - name [normalized]: sheet says 'HGATP_MODE_SV57x5', UDB requires upper case -> 'HGATP_MODE_SV57X5'
+  - conditions [tag found but not usable]: tag 'norm:hgatp_mode_sv' exists in the real normative rules but isn't marked impl-def-behavior, so it can't be trusted as an extension source. Falling back to free text.
+  - conditions [param condition added]: [{'name': 'SXLEN', 'includes': 64}] (HSXLEN -> SXLEN: UDB has no HSXLEN; real files use SXLEN) -- 'includes' (an array of supported values) or 'equal' (MXLEN, one value) is a guess for '=', confirm
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+RST_ADDR: [extension resolved from real tagged normative rule, not a guess]
+  - legal_values [guess]: 'XLEN bits wide, contained in a defined memory-map region.' ties the width to a runtime value -- needs a human.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+NUM_PMP_ENTRIES: [extension resolved from real tagged normative rule, not a guess]
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+MHARTID:
+  - conditions [tag found but not usable]: tag 'norm:mhartid_always_rd' exists in the real normative rules but isn't marked impl-def-behavior, so it can't be trusted as an extension source. Falling back to free text.
+  - conditions [missing, free-text fallback]: Conditions column is empty -- falling back to extension: I, which is the weakest possible answer and very likely wrong. A Normative Rule Tag, if one exists, should be filled in instead of leaving this to guesswork.
+  - legal_values [missing]: Legal Values column is empty
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+VFREDUSUM_NODE_ROUNDING_PRECISION:
+  - conditions [missing, no tag -- free text only]: Conditions column is empty -- falling back to extension: I, which is the weakest possible answer and very likely wrong. A Normative Rule Tag, if one exists, should be filled in instead of leaving this to guesswork.
+  - legal_values [missing]: Legal Values column is empty
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+HINT_XLEN_REDUCTION_BEHAVIOR: [extension resolved from real tagged normative rule, not a guess]
+  - conditions [NOT ENCODED, value rule]: ['XLEN < MXLEN'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+MXLEN: [extension resolved from real tagged normative rule, not a guess]
+  - legal_values [medium]: WARL codes '{ro1,ro2}' kept as written, as Allen asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+XSTATUS_SXLEN:
+  - cells [markup removed]: '**' editor marks were removed from Normative Rule Tag
+  - name [normalized]: sheet says 'xstatus_sxlen', UDB requires upper case -> 'XSTATUS_SXLEN'
+  - conditions [tag found but not usable]: tag 'norm:mxlen_sxlen' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [prose mapped to an extension]: S-mode -> S (UDB extensions U, S and Sm are the user, supervisor and machine privilege levels). Confirm.
+  - conditions [NOT ENCODED, value rule]: ['SXLEN ≤ MXLEN'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - legal_values [medium]: WARL codes '{ro1, ro2, rw}' kept as written, as Allen asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+XSTATUS_UXLEN:
+  - cells [markup removed]: '**' editor marks were removed from Normative Rule Tag
+  - name [normalized]: sheet says 'xstatus_uxlen', UDB requires upper case -> 'XSTATUS_UXLEN'
+  - conditions [tag found but not usable]: tag 'norm:mxlen_sxlen' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [medium, free-text fallback]: Text is 'If U-mode unimplemented then ... else ...': written as U-mode only; the other extensions (['S-mode']) sit in the later value rules. Confirm.
+  - conditions [prose mapped to an extension]: U-mode -> U (UDB extensions U, S and Sm are the user, supervisor and machine privilege levels). Confirm.
+  - conditions [NOT ENCODED, value rule]: ['UXLEN ≤ SXLEN', 'UXLEN ≤ MXLEN'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - legal_values [medium]: WARL codes '{ro1, ro2, rw}' kept as written, as Allen asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SUPPORTED_PMLEN_SMMPM7:
+  - cells [markup removed]: '**' editor marks were removed from Description, Normative Rule Tag
+  - conditions [tag found but not usable]: tag 'norm:mseccfg_pmm' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [medium, free-text fallback]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - conditions [ignored words]: ['MXLEN>32'] are not UDB extension names, so they were not used.
+  - conditions [NOT ENCODED, value rule]: ['MXLEN > 32'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SUPPORTED_PMLEN_SMMPM16:
+  - cells [markup removed]: '**' editor marks were removed from Description, Normative Rule Tag
+  - conditions [tag found but not usable]: tag 'norm:mseccfg_pmm' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [medium, free-text fallback]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - conditions [ignored words]: ['MXLEN>32'] are not UDB extension names, so they were not used.
+  - conditions [NOT ENCODED, value rule]: ['MXLEN > 32'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SUPPORTED_PMLEN_SMNPM7:
+  - cells [markup removed]: '**' editor marks were removed from Description, Normative Rule Tag
+  - conditions [tag found but not usable]: tag 'norm:menvcfg_pmm' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [medium, free-text fallback]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - conditions [ignored words]: ['MXLEN>32'] are not UDB extension names, so they were not used.
+  - conditions [NOT ENCODED, value rule]: ['MXLEN > 32'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SUPPORTED_PMLEN_SMNPM16:
+  - cells [markup removed]: '**' editor marks were removed from Description, Normative Rule Tag
+  - conditions [tag found but not usable]: tag 'norm:menvcfg_pmm' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [medium, free-text fallback]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - conditions [ignored words]: ['MXLEN>32'] are not UDB extension names, so they were not used.
+  - conditions [NOT ENCODED, value rule]: ['MXLEN > 32'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SUPPORTED_PMLEN_SSNPM7:
+  - cells [markup removed]: '**' editor marks were removed from Description, Normative Rule Tag
+  - conditions [tag found but not usable]: tag 'norm:senvcfg_pmm' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [medium, free-text fallback]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - conditions [ignored words]: ['MXLEN>32'] are not UDB extension names, so they were not used.
+  - conditions [NOT ENCODED, value rule]: ['MXLEN > 32'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+SUPPORTED_PMLEN_SSNPM16:
+  - cells [markup removed]: '**' editor marks were removed from Description, Normative Rule Tag
+  - conditions [tag found but not usable]: tag 'norm:senvcfg_pmm' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
+  - conditions [medium, free-text fallback]: Text says 'and', so written as ALL of these extensions (allOf). Confirm it does not mean 'either'.
+  - conditions [ignored words]: ['MXLEN>32'] are not UDB extension names, so they were not used.
+  - conditions [NOT ENCODED, value rule]: ['MXLEN > 32'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+VLEN: [extension resolved from real tagged normative rule, not a guess]
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+VSXLEN: [extension resolved from real tagged normative rule, not a guess]
+  - tag [several in one cell]: the cell holds 2 tags ['norm:vsxlen', 'norm:hstatus_vsxl_op']; used 'norm:vsxlen', the first that resolves to an extension
+  - legal_values [medium]: The sheet says 'implementation support', read as: the hart may support several of [32, 64]. Written as UDB's array of supported values (at least one). Confirm it does not mean a single value.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
+
+VUXLEN: [extension resolved from real tagged normative rule, not a guess]
+  - legal_values [medium]: The sheet says 'implementation support', read as: the hart may support several of [32, 64]. Written as UDB's array of supported values (at least one). Confirm it does not mean a single value.
+  - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written

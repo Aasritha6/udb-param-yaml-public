@@ -1,0 +1,378 @@
+{
+ "udb_commit": "5d1ded1f 2026-11-19",
+ "files": 32,
+ "resolve_failed": false,
+ "resolve_error": "",
+ "schema_ok": 32,
+ "idl_ok": 24,
+ "idl_fail_shared_with_udb_file": 2,
+ "condition_ok": 22,
+ "seconds": {
+  "ours": 23.9,
+  "control": 29.3
+ },
+ "rows": [
+  {
+   "name": "ASIDLEN",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<5>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "CACHE_BLOCK_SIZE",
+   "replaces_real_file": true,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<4>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": {
+    "schema_check": "OK",
+    "idl_type": "OK: Bits<64>",
+    "condition": "OK: satisfiable",
+    "requirements": null
+   }
+  },
+  {
+   "name": "ELEN",
+   "replaces_real_file": true,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<17>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": {
+    "schema_check": "OK",
+    "idl_type": "OK: Bits<22>",
+    "condition": "OK: satisfiable",
+    "requirements": null
+   }
+  },
+  {
+   "name": "HENVCFG_CBIE_LEGAL",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "(empty schema itself)",
+   "udb_own_file": null
+  },
+  {
+   "name": "HGATP_MODE_SV32X4",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "HGATP_MODE_SV39X4",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "HGATP_MODE_SV48X4",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "HGATP_MODE_SV57X5",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "HINT_XLEN_REDUCTION_BEHAVIOR",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "MARCHID_VALUE",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<64>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "MCONFIGPTR_VALUE",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<64>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "MCOUNTINHIBIT_MASK",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: TODO",
+   "condition": "OK: satisfiable",
+   "requirements": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "MCOUNTINHIBIT_VALUE",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: TODO",
+   "condition": "OK: satisfiable",
+   "requirements": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "MENVCFG_CBIE_LEGAL",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: String",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "MHARTID",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "(empty schema itself)",
+   "udb_own_file": null
+  },
+  {
+   "name": "MXLEN",
+   "replaces_real_file": true,
+   "schema_check": "OK",
+   "idl_type": "OK: String",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": {
+    "schema_check": "OK",
+    "idl_type": "OK: Bits<7>",
+    "condition": "OK: satisfiable",
+    "requirements": "OK: satisfiable"
+   }
+  },
+  {
+   "name": "NUM_PMP_ENTRIES",
+   "replaces_real_file": true,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<7>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": {
+    "schema_check": "OK",
+    "idl_type": "OK: Bits<7>",
+    "condition": "OK: satisfiable",
+    "requirements": null
+   }
+  },
+  {
+   "name": "RST_ADDR",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<128>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "SENVCFG_CBIE_LEGAL",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "(empty schema itself)",
+   "udb_own_file": null
+  },
+  {
+   "name": "SSTATEEN0_JVT",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: String",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMMPM16",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: definedBy can never be true",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: definedBy can never be true",
+   "udb_own_file": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMMPM7",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: definedBy can never be true",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: definedBy can never be true",
+   "udb_own_file": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMNPM16",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMNPM7",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SSNPM16",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SSNPM7",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: Boolean",
+   "condition": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "requirements": "-",
+   "condition_without_empty": "FAILED: RuntimeError: Cannot determine max width for register file 'X'",
+   "udb_own_file": null
+  },
+  {
+   "name": "VFREDUSUM_NODE_ROUNDING_PRECISION",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: unhandled scalar schema:\n{}",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "(empty schema itself)",
+   "udb_own_file": null
+  },
+  {
+   "name": "VLEN",
+   "replaces_real_file": true,
+   "schema_check": "OK",
+   "idl_type": "OK: Bits<17>",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": {
+    "schema_check": "OK",
+    "idl_type": "OK: Bits<17>",
+    "condition": "OK: satisfiable",
+    "requirements": null
+   }
+  },
+  {
+   "name": "VSXLEN",
+   "replaces_real_file": true,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: TODO",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": {
+    "schema_check": "OK",
+    "idl_type": "FAILED: RuntimeError: TODO",
+    "condition": "OK: satisfiable",
+    "requirements": "OK: satisfiable"
+   }
+  },
+  {
+   "name": "VUXLEN",
+   "replaces_real_file": true,
+   "schema_check": "OK",
+   "idl_type": "FAILED: RuntimeError: TODO",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": {
+    "schema_check": "OK",
+    "idl_type": "FAILED: RuntimeError: TODO",
+    "condition": "OK: satisfiable",
+    "requirements": "OK: satisfiable"
+   }
+  },
+  {
+   "name": "XSTATUS_SXLEN",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: String",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  },
+  {
+   "name": "XSTATUS_UXLEN",
+   "replaces_real_file": false,
+   "schema_check": "OK",
+   "idl_type": "OK: String",
+   "condition": "OK: satisfiable",
+   "requirements": "-",
+   "condition_without_empty": "OK: satisfiable",
+   "udb_own_file": null
+  }
+ ],
+ "empty_schema": [
+  "HENVCFG_CBIE_LEGAL",
+  "MHARTID",
+  "SENVCFG_CBIE_LEGAL",
+  "VFREDUSUM_NODE_ROUNDING_PRECISION"
+ ],
+ "condition_ok_without_empty": 18
+}

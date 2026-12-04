@@ -1,0 +1,17 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: MENVCFG_CBIE_LEGAL
+long_name: MENVCFG_CBIE_LEGAL
+description: ''
+schema:
+  type: string
+  enum:
+  - RO0
+  - RO1
+  - RW
+definedBy:
+  extension:
+    allOf:
+    - name: Zicbom
+    - name: Sm

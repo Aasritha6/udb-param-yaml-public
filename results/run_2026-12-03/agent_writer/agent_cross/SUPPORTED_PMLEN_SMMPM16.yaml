@@ -1,0 +1,11 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: SUPPORTED_PMLEN_SMMPM16
+long_name: SUPPORTED_PMLEN_SMMPM16
+description: WARL behavior of mseccfg.PMM field
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: Smmpm

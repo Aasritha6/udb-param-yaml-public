@@ -1,0 +1,1125 @@
+{
+ "prompt": "agent_v2",
+ "llm": "cli",
+ "udb": "5d1ded1 2026-11-19",
+ "valid": {
+  "rules": "32/32",
+  "agent_alone": "32/32",
+  "agent_cross": "32/32"
+ },
+ "score": {
+  "rules": {
+   "compared": 20,
+   "definedBy": 13,
+   "schema": 9,
+   "both": 8
+  },
+  "agent_alone": {
+   "compared": 20,
+   "definedBy": 13,
+   "schema": 8,
+   "both": 7
+  },
+  "agent_cross": {
+   "compared": 20,
+   "definedBy": 13,
+   "schema": 9,
+   "both": 8
+  }
+ },
+ "counts": {
+  "rows": 32,
+  "agent_run": 32,
+  "tries": 33,
+  "repairs": 1,
+  "turns": 140,
+  "tool_calls": {
+   "read_cell": 33,
+   "submit": 33,
+   "?": 25,
+   "is_extension": 27,
+   "check": 17,
+   "find_params": 5
+  },
+  "agree": 53,
+  "disagree": 2,
+  "agent_kept": 0,
+  "empty_null": 9,
+  "empty_rejected": 0,
+  "not_run": 0,
+  "fields_ok": 55,
+  "check_errors": {
+   "format": 1
+  }
+ },
+ "usage": {
+  "new_calls": 140,
+  "failed_calls": 0,
+  "seconds_in_calls": 1775.5,
+  "tokens": {
+   "input": 286,
+   "output": 193028,
+   "cache_read": 251061,
+   "cache_creation": 320906
+  },
+  "cost_usd": 3.2396,
+  "cost_source": [
+   "claude -p total_cost_usd"
+  ],
+  "models": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ "rows": [
+  {
+   "name": "MARCHID_VALUE",
+   "token": "PARAM_1",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "null"
+   },
+   "values": {
+    "schema": {
+     "$ref": "schema_defs.json#/$defs/uint64"
+    },
+    "definedBy": null
+   },
+   "evidence": {
+    "schema": "MXLEN bit integer"
+   },
+   "unsure": [
+    "definedBy: no cell names an extension or a parameter condition; the Conditions and Normative Rule Tag cells are empty."
+   ],
+   "notes": "Legal Values says 'MXLEN bit integer', so the schema is uint64; definedBy is null.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SSTATEEN0_JVT",
+   "token": "PARAM_2",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "string",
+     "enum": [
+      "read-only-1",
+      "rw",
+      "Copy (of mstateen.JVT)"
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "allOf": [
+       {
+        "name": "Zcmt"
+       },
+       {
+        "name": "Ssstateen"
+       }
+      ]
+     }
+    }
+   },
+   "evidence": {
+    "schema": "- Read only 1 - Writable - Copy (of mstateen.JVT)",
+    "definedBy": "Only exists when Zcmt and Ssstateen implemented"
+   },
+   "unsure": [],
+   "notes": "Enum from Legal Values; definedBy from Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "ASIDLEN",
+   "token": "PARAM_3",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 16
+    },
+    "definedBy": {
+     "extension": {
+      "name": "S"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "range(0,16)",
+    "definedBy": "Only when S supported"
+   },
+   "unsure": [],
+   "notes": "Range from Legal Values; S from Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "CACHE_BLOCK_SIZE",
+   "token": "PARAM_4",
+   "tries": 1,
+   "status": {
+    "schema": "null",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": null,
+    "definedBy": {
+     "extension": {
+      "anyOf": [
+       {
+        "name": "Zicbom"
+       },
+       {
+        "name": "Zicboz"
+       },
+       {
+        "name": "Zicbop"
+       }
+      ]
+     }
+    }
+   },
+   "evidence": {
+    "definedBy": "Any of Zicbom, Zicboz, Zicbop are supported"
+   },
+   "unsure": [
+    "schema: Legal Values list ends in '...' with no last value"
+   ],
+   "notes": "definedBy is any of the three cache-block extensions; schema left null.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "MCONFIGPTR_VALUE",
+   "token": "PARAM_5",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "$ref": "schema_defs.json#/$defs/uint64"
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Sm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "MXLEN bit int",
+    "definedBy": "Sm supported"
+   },
+   "unsure": [],
+   "notes": "MXLEN-bit integer, defined by Sm.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "MCOUNTINHIBIT_MASK",
+   "token": "PARAM_6",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "array",
+     "items": {
+      "type": "boolean"
+     },
+     "minItems": 32,
+     "maxItems": 32
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Sm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "array of 32 booleans; bit 1 is false",
+    "definedBy": "Sm supported"
+   },
+   "unsure": [
+    "schema: the constraint that bit 1 is false is not expressed in the schema shape"
+   ],
+   "notes": "Array of 32 booleans, defined by Sm.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "MCOUNTINHIBIT_VALUE",
+   "token": "PARAM_7",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "array",
+     "items": {
+      "type": "boolean"
+     },
+     "minItems": 32,
+     "maxItems": 32
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Sm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "array of 32 booleans; bit 1 is false; bit i cannot be true where MCOUNTINHIBIT_MASK bit i is true",
+    "definedBy": "Sm supported"
+   },
+   "unsure": [
+    "schema: constraints 'bit 1 is false' and 'bit i cannot be true where MCOUNTINHIBIT_MASK bit i is true' are not expressed in the schema"
+   ],
+   "notes": "Array of 32 booleans, defined by Sm.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "ELEN",
+   "token": "PARAM_8",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "integer",
+     "enum": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Zvl32b"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536",
+    "definedBy": "Zvl32b supported"
+   },
+   "unsure": [],
+   "notes": "Enum from Legal Values; definedBy from Conditions naming Zvl32b.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "MENVCFG_CBIE_LEGAL",
+   "token": "PARAM_9",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "string",
+     "enum": [
+      "RO0",
+      "RO1",
+      "RW"
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "allOf": [
+       {
+        "name": "Zicbom"
+       },
+       {
+        "name": "Sm"
+       }
+      ]
+     }
+    }
+   },
+   "evidence": {
+    "schema": "Enum of [RO0, RO1, RW]",
+    "definedBy": "Zicbom and Sm supported"
+   },
+   "unsure": [],
+   "notes": "Enum codes kept as written; both extensions named in Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SENVCFG_CBIE_LEGAL",
+   "token": "PARAM_10",
+   "tries": 1,
+   "status": {
+    "schema": "null",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": null,
+    "definedBy": {
+     "extension": {
+      "allOf": [
+       {
+        "name": "Zicbom"
+       },
+       {
+        "name": "S"
+       }
+      ]
+     }
+    }
+   },
+   "evidence": {
+    "definedBy": "Zicbom and S supported"
+   },
+   "unsure": [
+    "schema: 'subset of MENVCFG_CBIE_LEGAL' gives no values, so schema is null"
+   ],
+   "notes": "definedBy from Conditions cell; schema null as the subset has no listed values.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "HENVCFG_CBIE_LEGAL",
+   "token": "PARAM_11",
+   "tries": 1,
+   "status": {
+    "schema": "null",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": null,
+    "definedBy": {
+     "extension": {
+      "allOf": [
+       {
+        "name": "Zicbom"
+       },
+       {
+        "name": "H"
+       }
+      ]
+     }
+    }
+   },
+   "evidence": {
+    "definedBy": "Zicbom and H supported"
+   },
+   "unsure": [
+    "schema: 'subset of SENVCFG_CBIE_LEGAL' gives no values"
+   ],
+   "notes": "definedBy from Conditions; schema left null.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "HGATP_MODE_SV32X4",
+   "token": "PARAM_12",
+   "tries": 2,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "allOf": [
+      {
+       "extension": {
+        "name": "H"
+       }
+      },
+      {
+       "param": {
+        "name": "SXLEN",
+        "includes": 32
+       }
+      }
+     ]
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "H extension implemented AND HSXLEN = 32"
+   },
+   "unsure": [],
+   "notes": "Schema is boolean from Legal Values; definedBy is H plus SXLEN including 32 (HSXLEN means SXLEN).",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "HGATP_MODE_SV39X4",
+   "token": "PARAM_13",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "allOf": [
+      {
+       "extension": {
+        "name": "H"
+       }
+      },
+      {
+       "param": {
+        "name": "SXLEN",
+        "includes": 64
+       }
+      }
+     ]
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "H extension implemented AND HSXLEN = 64"
+   },
+   "unsure": [],
+   "notes": "HSXLEN treated as SXLEN.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "HGATP_MODE_SV48X4",
+   "token": "PARAM_14",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "allOf": [
+      {
+       "extension": {
+        "name": "H"
+       }
+      },
+      {
+       "param": {
+        "name": "SXLEN",
+        "includes": 64
+       }
+      }
+     ]
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "H extension implemented AND HSXLEN = 64"
+   },
+   "unsure": [],
+   "notes": "Boolean from Legal Values; H and SXLEN includes 64 from Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "HGATP_MODE_SV57X5",
+   "token": "PARAM_15",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "allOf": [
+      {
+       "extension": {
+        "name": "H"
+       }
+      },
+      {
+       "param": {
+        "name": "SXLEN",
+        "includes": 64
+       }
+      }
+     ]
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "H extension implemented AND HSXLEN = 64"
+   },
+   "unsure": [],
+   "notes": "Schema from Legal Values; definedBy from Conditions with HSXLEN read as SXLEN.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "RST_ADDR",
+   "token": "PARAM_16",
+   "tries": 1,
+   "status": {
+    "schema": "null",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": null,
+    "definedBy": {
+     "extension": {
+      "name": "Sm"
+     }
+    }
+   },
+   "evidence": {
+    "definedBy": "Sm"
+   },
+   "unsure": [
+    "schema: Legal Values says 'XLEN bits wide' without stating MXLEN or a bit width, and the memory-map region constraint is not expressible, so no schema was guessed"
+   ],
+   "notes": "definedBy from the Normative Rule Tag resolution to Sm; schema left null.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "NUM_PMP_ENTRIES",
+   "token": "PARAM_17",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "integer",
+     "enum": [
+      0,
+      16,
+      64
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Sm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "{0,16,64}",
+    "definedBy": "Sm"
+   },
+   "unsure": [],
+   "notes": "Enum from Legal Values; extension from the Normative Rule Tag resolution.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "MHARTID",
+   "token": "PARAM_18",
+   "tries": 1,
+   "status": {
+    "schema": "null",
+    "definedBy": "null"
+   },
+   "values": {
+    "schema": null,
+    "definedBy": null
+   },
+   "evidence": {},
+   "unsure": [
+    "schema: Legal Values cell is empty and the Description gives no type or values",
+    "definedBy: Conditions cell is empty and the Normative Rule Tag does not say it resolves to an extension"
+   ],
+   "notes": "The cells give no schema or extension, so both fields are null.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "VFREDUSUM_NODE_ROUNDING_PRECISION",
+   "token": "PARAM_19",
+   "tries": 1,
+   "status": {
+    "schema": "null",
+    "definedBy": "null"
+   },
+   "values": {
+    "schema": null,
+    "definedBy": null
+   },
+   "evidence": {},
+   "unsure": [
+    "schema: the Description cell only says 'change name to PARAM_19'; Legal Values is empty, so no type or values are given",
+    "definedBy: Conditions and Normative Rule Tag are empty and the Description names no extension"
+   ],
+   "notes": "The row has no usable schema or extension information, so both fields are null.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "HINT_XLEN_REDUCTION_BEHAVIOR",
+   "token": "PARAM_20",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Sm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "Sm"
+   },
+   "unsure": [
+    "definedBy: Conditions cell mentions XLEN < MXLEN, a comparison on values, not used as a parameter condition"
+   ],
+   "notes": "Boolean from Legal Values; extension Sm from the rule tag resolution.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "MXLEN",
+   "token": "PARAM_21",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "string",
+     "enum": [
+      "ro1",
+      "ro2"
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Sm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "{ro1,ro2}",
+    "definedBy": "Sm"
+   },
+   "unsure": [],
+   "notes": "WARL codes kept as written; definedBy from the rule tag resolution.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "XSTATUS_SXLEN",
+   "token": "PARAM_22",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "string",
+     "enum": [
+      "ro1",
+      "ro2",
+      "rw"
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "name": "S"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "{ro1, ro2, rw}",
+    "definedBy": "If S-mode unimplemented then ro0 else PARAM_22 \u2264 MXLEN"
+   },
+   "unsure": [
+    "definedBy: condition is S-mode unimplemented, mapped to S per the rule for 'If X unimplemented then ... else'"
+   ],
+   "notes": "WARL codes as written; S from the Conditions cell.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "XSTATUS_UXLEN",
+   "token": "PARAM_23",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "string",
+     "enum": [
+      "ro1",
+      "ro2",
+      "rw"
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "name": "U"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "{ro1, ro2, rw}",
+    "definedBy": "If U-mode unimplemented then ro0 else if S-mode is implemented then PARAM_23 \u2264 SXLEN else PARAM_23 \u2264 MXLEN"
+   },
+   "unsure": [
+    "definedBy: S-mode/SXLEN and MXLEN comparisons only select the value, so they are left out"
+   ],
+   "notes": "WARL codes kept as written; U is the condition from the first if-clause.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMMPM7",
+   "token": "PARAM_24",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Smmpm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "if Smmpm is implemented and MXLEN>32 then {0,1} else {0}"
+   },
+   "unsure": [
+    "definedBy: MXLEN>32 is inside an if-then clause so it limits values and is not used as a condition"
+   ],
+   "notes": "Schema from Legal Values; definedBy Smmpm from Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMMPM16",
+   "token": "PARAM_25",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Smmpm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "if Smmpm is implemented and MXLEN>32 then {0,1} else {0}"
+   },
+   "unsure": [
+    "definedBy: MXLEN>32 is a comparison inside the if/then clause that limits values, so it is left out of the condition"
+   ],
+   "notes": "Schema from Legal Values boolean; definedBy is Smmpm named in Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMNPM7",
+   "token": "PARAM_26",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Smnpm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "if Smnpm is implemented and MXLEN>32 then {0,1} else {0}"
+   },
+   "unsure": [
+    "definedBy: MXLEN>32 is a comparison inside the if-then clause, so it limits values and is left out"
+   ],
+   "notes": "Schema from Legal Values; definedBy is Smnpm named in Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SMNPM16",
+   "token": "PARAM_27",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "extension": {
+      "name": "Smnpm"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "if Smnpm is implemented and MXLEN>32 then {0,1} else {0}"
+   },
+   "unsure": [
+    "definedBy: MXLEN>32 is a comparison inside the if-then clause, so it limits values and is not a condition"
+   ],
+   "notes": "Schema from Legal Values; definedBy from Smnpm in Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SSNPM7",
+   "token": "PARAM_28",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "extension": {
+      "allOf": [
+       {
+        "name": "Ssnpm"
+       },
+       {
+        "name": "H"
+       }
+      ]
+     }
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "if Ssnpm and H extensions are implemented and MXLEN>32 then {0,1} else {0}"
+   },
+   "unsure": [
+    "definedBy: MXLEN>32 is a comparison in an if-then clause, so it limits values and is not a condition"
+   ],
+   "notes": "Schema from Legal Values; definedBy from the Ssnpm and H extensions in Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "SUPPORTED_PMLEN_SSNPM16",
+   "token": "PARAM_29",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "boolean"
+    },
+    "definedBy": {
+     "extension": {
+      "allOf": [
+       {
+        "name": "Ssnpm"
+       },
+       {
+        "name": "H"
+       }
+      ]
+     }
+    }
+   },
+   "evidence": {
+    "schema": "boolean",
+    "definedBy": "if Ssnpm and H extensions are implemented and MXLEN>32 then {0,1} else {0}"
+   },
+   "unsure": [
+    "definedBy: MXLEN>32 left out because it is a comparison and not a stated extension condition",
+    "schema: the Conditions cell gives {0,1} else {0}, but Legal Values says boolean, so I used boolean"
+   ],
+   "notes": "Schema from Legal Values; extensions Ssnpm and H from Conditions.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "VLEN",
+   "token": "PARAM_30",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "integer",
+     "enum": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "name": "V"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536",
+    "definedBy": "Vector extension implemented"
+   },
+   "unsure": [],
+   "notes": "Enum from Legal Values; V from Normative Rule Tag resolution.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "VSXLEN",
+   "token": "PARAM_31",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "array",
+     "items": {
+      "enum": [
+       32,
+       64
+      ]
+     },
+     "minItems": 1,
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "definedBy": {
+     "extension": {
+      "name": "H"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "{32, 64}",
+    "definedBy": "H extension implemented, subject to HSXLEN and implementation support"
+   },
+   "unsure": [
+    "definedBy: 'subject to HSXLEN' is a limit on values, not stated as a condition, so left out"
+   ],
+   "notes": "Set of {32, 64} with implementation support; defined by H per the rule tag.",
+   "errors": {},
+   "note": null
+  },
+  {
+   "name": "VUXLEN",
+   "token": "PARAM_32",
+   "tries": 1,
+   "status": {
+    "schema": "ok",
+    "definedBy": "ok"
+   },
+   "values": {
+    "schema": {
+     "type": "integer",
+     "enum": [
+      32,
+      64
+     ]
+    },
+    "definedBy": {
+     "extension": {
+      "name": "H"
+     }
+    }
+   },
+   "evidence": {
+    "schema": "{32, 64}",
+    "definedBy": "H extension implemented, subject to VSXLEN and implementation support"
+   },
+   "unsure": [
+    "definedBy: 'subject to VSXLEN' limits the value and is not a condition, so it was left out"
+   ],
+   "notes": "Schema from the Legal Values set; definedBy from the H extension named in Conditions and the rule tag.",
+   "errors": {},
+   "note": null
+  }
+ ]
+}

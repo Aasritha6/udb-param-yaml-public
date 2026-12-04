@@ -1,0 +1,28 @@
+{
+ "agent": {
+  "backend": "cli",
+  "chosen_because": "--llm cli; model Claude Code default, effort medium, 4 workers",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "max_workers": 4,
+  "prompt": "agent_v2",
+  "usage": {
+   "new_calls": 51,
+   "failed_calls": 0,
+   "seconds_in_calls": 1262.6,
+   "tokens": {
+    "input": 106,
+    "output": 128583,
+    "cache_read": 90865,
+    "cache_creation": 65525
+   },
+   "cost_usd": 1.5572,
+   "cost_source": [
+    "claude -p total_cost_usd"
+   ],
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+out/
+out_*/
+score_*/
+llm_cache/
+__pycache__/
+*.xlsx
+.env
+
+# per-run YAML copies are regenerable (results/README.md, "Regenerating yaml/ folders"); the kept run's pipeline/yaml/ is added with git add -f
+results/run_*/**/yaml/
+results/run_*/**/yaml_with_long_name/

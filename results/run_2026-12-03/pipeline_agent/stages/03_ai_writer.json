@@ -1,0 +1,30 @@
+{
+ "n": 3,
+ "agent": "ai_writer",
+ "role": "AI agent (tool-using Claude loop) writes schema + definedBy under the guards; the rules are the cross-check",
+ "status": "ok",
+ "seconds": 1.59,
+ "summary": {
+  "llm": "cached",
+  "prompt": "agent_v2",
+  "rows": 32,
+  "agent_fields_ok": 55,
+  "agent_fields_empty": 9,
+  "agree": 53,
+  "disagree": 2,
+  "agent_written": 0,
+  "repairs": 1,
+  "turns": 140,
+  "tool_calls": {
+   "read_cell": 33,
+   "submit": 33,
+   "?": 25,
+   "is_extension": 27,
+   "check": 17,
+   "find_params": 5
+  },
+  "check_errors": {
+   "format": 1
+  }
+ }
+}

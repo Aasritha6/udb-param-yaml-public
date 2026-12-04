@@ -1,0 +1,14 @@
+{
+ "n": 4,
+ "agent": "reviewer",
+ "role": "checks every draft against the real UDB file (if any), UDB's learned naming conventions and how rare its patterns are",
+ "status": "ok",
+ "seconds": 0.68,
+ "summary": {
+  "accept": 8,
+  "review": 20,
+  "reject": 4,
+  "with_a_real_udb_file": 20,
+  "conventions_learned": 15
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-29",
+ "sheet": "SHEET_reviewed_DO_NOT_SEND.xlsx",
+ "sheet_sha256_12": "3ed6528aad4a",
+ "udb_commit": "5d1ded1f 2026-11-19",
+ "code_version": "9fed16a62b92",
+ "llm": "off",
+ "llm_policy": null,
+ "prompt_version": null,
+ "prompt_sha256_12": null,
+ "python": "3.13.18",
+ "metrics": {
+  "compared": 20,
+  "definedBy": 13,
+  "schema": 9,
+  "both": 8
+ },
+ "verdicts": {
+  "accept": 8,
+  "review": 20,
+  "reject": 4
+ },
+ "readiness": "YAML READINESS: 8 of 32 files need nothing more from the sheet; 7 needs: Conditions; 9 needs: Conditions + Legal Values; 8 needs: Legal Values",
+ "roles": [
+  "reader",
+  "structurer",
+  "writer",
+  "reviewer",
+  "evaluator",
+  "reporter"
+ ],
+ "note": ""
+}

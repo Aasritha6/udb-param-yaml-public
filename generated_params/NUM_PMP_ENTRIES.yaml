@@ -1,0 +1,15 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: NUM_PMP_ENTRIES
+long_name: NUM_PMP_ENTRIES
+description: Number of implemented PMP entries
+schema:
+  type: integer
+  enum:
+  - 0
+  - 16
+  - 64
+definedBy:
+  extension:
+    name: Sm

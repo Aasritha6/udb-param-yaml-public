@@ -1,0 +1,17 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: SSTATEEN0_JVT
+long_name: SSTATEEN0_JVT
+description: Behavior of the sstateen0.JVT bit
+schema:
+  type: string
+  enum:
+  - read-only-1
+  - rw
+  - Copy (of mstateen.JVT)
+definedBy:
+  extension:
+    allOf:
+    - name: Zcmt
+    - name: Ssstateen

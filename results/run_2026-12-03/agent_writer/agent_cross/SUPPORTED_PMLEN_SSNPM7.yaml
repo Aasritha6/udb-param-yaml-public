@@ -1,0 +1,13 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: SUPPORTED_PMLEN_SSNPM7
+long_name: SUPPORTED_PMLEN_SSNPM7
+description: WARL behavior of senvcfg.PMM field
+schema:
+  type: boolean
+definedBy:
+  extension:
+    allOf:
+    - name: Ssnpm
+    - name: H

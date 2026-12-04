@@ -1,0 +1,15 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: XSTATUS_UXLEN
+long_name: XSTATUS_UXLEN
+description: WARL behaviour of xstatus.uxl field
+schema:
+  type: string
+  enum:
+  - ro1
+  - ro2
+  - rw
+definedBy:
+  extension:
+    name: U

@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-03",
+ "sheet": "SHEET_reviewed_DO_NOT_SEND.xlsx",
+ "sheet_sha256_12": "2b602e8222e8",
+ "udb_commit": "5d1ded1 2026-11-19",
+ "code_version": "966e6967091e",
+ "llm": "cached",
+ "llm_policy": "fill-gaps",
+ "prompt_version": "agent_v2",
+ "writer": "agent",
+ "prompt_sha256_12": "e7b7071a7b27",
+ "python": "3.12.3",
+ "metrics": {
+  "compared": 20,
+  "definedBy": 13,
+  "schema": 9,
+  "both": 8
+ },
+ "verdicts": {
+  "accept": 8,
+  "review": 20,
+  "reject": 4
+ },
+ "readiness": "YAML READINESS: 8 of 32 files need nothing more from the sheet; 7 needs: Conditions; 9 needs: Conditions + Legal Values; 8 needs: Legal Values",
+ "roles": [
+  "reader",
+  "structurer",
+  "ai_writer",
+  "writer",
+  "reviewer",
+  "evaluator",
+  "reporter"
+ ],
+ "note": "Step 31: AI agent writer (tool-using loop, agent_v2, Sonnet 5.5, saved real answers) with the rules as cross-check; agent alone 13/8/7, cross-check 13/9/8 = rules; 140 calls, $3.24",
+ "llm_backend": {
+  "backend": "cached",
+  "chosen_because": "--llm cached",
+  "model": null,
+  "effort": null,
+  "max_workers": 4,
+  "prompt": "agent_v2",
+  "usage": {
+   "new_calls": 0,
+   "failed_calls": 0,
+   "seconds_in_calls": 0.0,
+   "tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_creation": 0
+   },
+   "cost_usd": 0.0,
+   "cost_source": [],
+   "models": []
+  }
+ }
+}

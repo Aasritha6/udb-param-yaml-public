@@ -1,0 +1,13 @@
+{
+ "n": 7,
+ "agent": "reporter",
+ "role": "readiness list, one-page report, run manifest, optional results-log line",
+ "status": "ok",
+ "seconds": 1.74,
+ "summary": {
+  "report": "PIPELINE_REPORT.md",
+  "manifest": "run_manifest.json",
+  "readiness": "8 of 32 files need nothing more from the sheet; 7 needs: Conditions; 9 needs: Conditions + Legal Values; 8 needs: Legal Values",
+  "logged_to": "results/RESULTS_LOG.md"
+ }
+}

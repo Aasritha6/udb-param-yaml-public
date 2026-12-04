@@ -1,0 +1,12 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: RST_ADDR
+long_name: RST_ADDR
+description: Address at which execution begins after reset. This is a platform property
+  required for architectural certification testing. Downstream tools may choose to
+  use it as a configuration parameter, or handle it through platform-specific configuration.
+schema: {}
+definedBy:
+  extension:
+    name: Sm

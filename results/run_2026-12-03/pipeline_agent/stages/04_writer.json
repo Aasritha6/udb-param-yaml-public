@@ -1,0 +1,12 @@
+{
+ "n": 4,
+ "agent": "writer",
+ "role": "writes the YAML files and REVIEW_NEEDED.txt; validates every file against param_schema.json",
+ "status": "ok",
+ "seconds": 0.2,
+ "summary": {
+  "files_written": 32,
+  "pass_param_schema": "32/32",
+  "rows_skipped": 0
+ }
+}

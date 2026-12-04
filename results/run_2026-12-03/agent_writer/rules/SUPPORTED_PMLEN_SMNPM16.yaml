@@ -1,0 +1,11 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: SUPPORTED_PMLEN_SMNPM16
+long_name: SUPPORTED_PMLEN_SMNPM16
+description: WARL behavior of menvcfg.PMM field
+schema:
+  type: boolean
+definedBy:
+  extension:
+    name: Smnpm

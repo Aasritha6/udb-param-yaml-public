@@ -7,8 +7,6 @@ description: Maximum size of a vector register, in bits
 schema:
   type: integer
   enum:
-  - 8
-  - 16
   - 32
   - 64
   - 128

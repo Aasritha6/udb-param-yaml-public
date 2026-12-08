@@ -1,0 +1,12 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: HENVCFG_CBIE_LEGAL
+long_name: HENVCFG_CBIE_LEGAL
+description: ''
+schema: {}
+definedBy:
+  extension:
+    allOf:
+    - name: Zicbom
+    - name: H

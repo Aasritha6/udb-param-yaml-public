@@ -9,3 +9,4 @@ schema:
 definedBy:
   extension:
     name: Sm
+    version: '>= 1.12.0'

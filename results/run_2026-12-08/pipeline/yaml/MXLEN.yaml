@@ -1,0 +1,14 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: MXLEN
+long_name: MXLEN
+description: Effective XLEN in M-mode
+schema:
+  type: string
+  enum:
+  - ro1
+  - ro2
+definedBy:
+  extension:
+    name: Sm

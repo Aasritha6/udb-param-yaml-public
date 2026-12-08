@@ -28,16 +28,16 @@ needs them, so that limit is not exercised here).
 | what | result |
 |---|---|
 | Yes rows -> files | 32 -> 32 (33 Yes rows in the sheet; Allen deleted MCOUNTINHIBIT_IMPLEMENTED); 32/32 pass param_schema.json |
-| UDB's own checks (test:schema / IDL type / definedBy condition) | 32/32 / 24/32 / 22/32 (18/28 without the 4 empty-schema files; MXLEN as WARL codes breaks the XLEN-dependent checks, see below) |
-| Against the 20 real UDB files the sheet names: definedBy / schema / both | **13/20 / 9/20 / 8/20** |
+| UDB's own checks (test:schema / IDL type / definedBy condition) | 32/32 / 24/32 / 22/32 (rerun 2026-12-08, unchanged; 18/28 without the 4 empty-schema files; MXLEN as WARL codes breaks the XLEN-dependent checks, see below) |
+| Against the 20 real UDB files the sheet names: definedBy / schema / both | **14/20 / 10/20 / 9/20** (2026-12-08; 13/9/8 before Allen's 12-08 answers) |
 | Same 20: requirements block matched / full file identical | 0/13 (UDB has a requirements block in 13; the sheet has no cell for them) / 0/20 |
-| Reviewer: accept / review / reject | 8 / 20 / 4 (accept means "matches the real UDB file", so the 8 accepts are the 8 full matches, not a second measure) |
+| Reviewer: accept / review / reject | 9 / 19 / 4 (accept means "matches the real UDB file", so the 9 accepts are the 9 full matches, not a second measure) |
 | Readiness: files that need nothing more from the sheet | 8 of 32 |
 | Reader benchmark, both match (rows rendered from the real files, not the sheet) | 193/225; dev 129/150, held-out 64/75 |
-| James route: original / patched, identical to the direct writer | 22/32 / 32/32; his own 93 inputs unchanged by the patch |
+| James route: original / patched, identical to the direct writer | 21/32 / 31/32 (even patched, his exporter drops MCONFIGPTR's version "Sm >= 1.12.0"); his own 93 inputs unchanged by the patch (2026-11-29) |
 | Claude, extracted parameters (Ishaan's 199 rows, 71 with a UDB name), both match | rules 24/71; Claude 43/71; Claude given only the name 41/71; without memory 6/30 |
 | Claude, 85 parameters added to UDB after 2026-07-01 | 18/85 |
-| AI agent writer (agent results, docs/AGENT.md): agent alone / agent + rules cross-check, on the same 20 | 13/20 / 8/20 / 7/20; 13/20 / 9/20 / 8/20 |
+| AI agent writer (agent results, docs/AGENT.md; run 2026-12-03, before Allen's 12-08 answers): agent alone / agent + rules cross-check, on the same 20 | 13/20 / 8/20 / 7/20; 13/20 / 9/20 / 8/20 (the 3 rows Allen changed have no saved agent answer yet) |
 | AI agent memory test, 34 unseen rows: name hidden / name shown, both match | 9/34 / 9/34 (the name no longer helps) |
 
 How to read these numbers:
@@ -65,9 +65,9 @@ The files are written so every row can be reviewed, but these hold guesses or no
 - MXLEN, XSTATUS_SXLEN, XSTATUS_UXLEN: WARL codes ro1 / ro2 / rw kept as Allen asked; UDB needs MXLEN as a number (32 / 64), and with the codes
   UDB's condition check fails for the 4 HGATP and 6 PMLEN files.
 
-## Why each row still differs (2026-11-29: definedBy 13/20, schema 9/20, both 8/20)
+## Why each row still differs (2026-12-08: definedBy 14/20, schema 10/20, both 9/20)
 
-8 rows match fully. The other 12 differ for a reason in the sheet or a decision by its owners, not a reading error. Raising the score
+9 rows match fully. The other 11 differ for a reason in the sheet or a decision by its owners, not a reading error. Raising the score
 by copying UDB's values into the YAML would make the score meaningless (UDB is the answer key), so that was not done.
 
 | row | what differs | why | who can fix it |
@@ -75,9 +75,8 @@ by copying UDB's values into the YAML would make the score meaningless (UDB is t
 | MARCHID_VALUE | definedBy, schema | Conditions cell is empty (UDB: Sm and MARCHID_IMPLEMENTED); UDB also says "not 0" | sheet |
 | SSTATEEN0_JVT | definedBy, schema | sheet lists "Copy (of mstateen.JVT)", a value UDB does not have; Conditions name Ssstateen, UDB uses S and Smstateen/Ssstateen | sheet / Allen |
 | CACHE_BLOCK_SIZE | schema | sheet says "2, 4, 8, ..." with no end; UDB lists 1 to 2^63 | sheet |
-| MCONFIGPTR_VALUE | definedBy | sheet says "Sm supported"; UDB has Sm >= 1.12.0 (mconfigptr is new in 1.12) | sheet |
 | ELEN | schema | sheet stops at 65536; UDB goes to 2^21 | sheet |
-| VLEN | definedBy, schema | sheet allows 8 and 16 and says V; UDB starts at 32 under Zvl32b | sheet / Allen (asked) |
+| VLEN | definedBy | sheet says V; UDB defines VLEN under Zvl32b (the 8 and 16 were dropped after Allen's 12-08 answer, so the schema now matches) | sheet / Allen |
 | MENVCFG / SENVCFG / HENVCFG_CBIE_LEGAL | definedBy, schema | the sheet maps them to UDB's FORCE_UPGRADE_CBO_INVAL_TO_FLUSH, a single boolean; the rows describe the whole CBIE value list. Expected, the mapping is the owners' choice; S and H also say "subset of", which cannot be read | sheet owners |
 | MXLEN, XSTATUS_SXLEN, XSTATUS_UXLEN | schema | Allen keeps the WARL codes ro1 / ro2 / rw; UDB uses 32 / 64 | Allen's decision |
 
@@ -92,14 +91,14 @@ independent test; the 225-row benchmark is unchanged (193/225), so it breaks not
 - 2026-11-10: PMLEN as six booleans SUPPORTED_PMLEN_SMMPM7/16, SMNPM7/16, SSNPM7/16 (as Sail has; UDB has three arrays); MHARTID and
   VFREDUSUM_NODE_ROUNDING_PRECISION need more work (several harts; the reduction tree): for the next UDB/parameter meeting.
 - Meeting (relayed 2026-11-29): keep the WARL codes ro1 / ro2 / rw as written.
+- 2026-12-08: VLEN minimum is 32 (RVA23, ISA explorer), so 8 and 16 dropped; MCONFIGPTR_VALUE Conditions "Sm >= 1.12.0";
+  HGATP_MODE_SV57x5 is a typo for SV57x4. Score 13/9/8 -> 14/10/9 (MCONFIGPTR now matches fully, VLEN's schema matches).
 
 ## Still open (never answered)
 
 | row | question | UDB at 5d1ded1f |
 |---|---|---|
-| 48, VLEN | Legal Values allow 8 and 16; UDB starts at 32 under Zvl32b, not V. Which is right? | [VLEN.yaml](https://github.com/riscv/riscv-unified-db/blob/5d1ded1f93ab36d3bb6720880a3d12d1d5a8c67e/spec/std/isa/param/VLEN.yaml) |
-| 7, MCONFIGPTR_VALUE | Should Conditions say Sm >= 1.12.0, as in UDB? | [CONFIG_PTR_ADDRESS.yaml](https://github.com/riscv/riscv-unified-db/blob/5d1ded1f93ab36d3bb6720880a3d12d1d5a8c67e/spec/std/isa/param/CONFIG_PTR_ADDRESS.yaml) |
-| 21, HGATP_MODE_SV57x5 | Typo for SV57x4? | [SV57X4_TRANSLATION.yaml](https://github.com/riscv/riscv-unified-db/blob/5d1ded1f93ab36d3bb6720880a3d12d1d5a8c67e/spec/std/isa/param/SV57X4_TRANSLATION.yaml) |
+| 48, VLEN | Conditions say V; UDB defines VLEN under Zvl32b. Should the cell say Zvl32b? (min 32 answered 12-08) | [VLEN.yaml](https://github.com/riscv/riscv-unified-db/blob/5d1ded1f93ab36d3bb6720880a3d12d1d5a8c67e/spec/std/isa/param/VLEN.yaml) |
 | 13, ELEN | UDB goes up to 2097152; should the sheet follow? | [ELEN.yaml](https://github.com/riscv/riscv-unified-db/blob/5d1ded1f93ab36d3bb6720880a3d12d1d5a8c67e/spec/std/isa/param/ELEN.yaml) |
 | 2, MARCHID_VALUE | Conditions empty; UDB has Sm and MARCHID_IMPLEMENTED == true, and "not 0" | [ARCH_ID_VALUE.yaml](https://github.com/riscv/riscv-unified-db/blob/5d1ded1f93ab36d3bb6720880a3d12d1d5a8c67e/spec/std/isa/param/ARCH_ID_VALUE.yaml) |
 | 6, CACHE_BLOCK_SIZE | "2, 4, 8, ...": first and last value? | [CACHE_BLOCK_SIZE.yaml](https://github.com/riscv/riscv-unified-db/blob/5d1ded1f93ab36d3bb6720880a3d12d1d5a8c67e/spec/std/isa/param/CACHE_BLOCK_SIZE.yaml) |

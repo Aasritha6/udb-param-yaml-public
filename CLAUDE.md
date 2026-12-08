@@ -77,6 +77,8 @@ Expected inputs next to the repo: ../SHEET.xlsx, ../riscv-unified-db (git clone 
 - Claude step on the Oct 16 sheet (real run, saved in saved_claude_answers/), 20 scored rows: rules only 11/20 definedBy, 7/20 schema; Claude on every row 7/20, 8/20; `--llm-policy when-unsure` (the default then; fill-gaps since 2026-12-01) 11/20, 8/20. Small sample; the policy was written after seeing the rows.
 - The sheet now spells HPM_COUNTER03..09_WIDTH (mentor's request); UDB's files are still HPM_COUNTER3..9_WIDTH.
 
+- Step 32 (2026-12-08): Allen's answers (VLEN min 32, MCONFIGPTR Sm >= 1.12.0, SV57x5 -> x4) in allen.yaml: 14/20, 10/20, 9/20; reviewer 9/19/4;
+  readiness 8 of 32; James patched 31/32 (drops the version); fill-gaps = rules; agent's 3 changed rows not rerun. Kept run results/run_2026-12-08/.
 - Hybrid (2026-12-01): --llm-policy fill-gaps is the default policy: Claude writes only a field the rules left empty (empty schema or the
   extension-I fallback), never replaces a rule answer. Saved answers: 13/20, 9/20, 8/20 = rules; when-unsure 13/7/6 (it replaced VSXLEN/VUXLEN schemas).
   Outside review fixes (30b): 'no extension found' is a gap; labels name only changed fields; defaults pinned by tests; scored files' families

@@ -15,6 +15,8 @@ REVIEW_NEEDED.txt. Why the change: on the Nov sheet `when-unsure` let Claude rep
 
 Nov sheet + Allen's answers, UDB 5d1ded1f, saved answers (18 replayed, 6 stale), 20 scored rows:
 
+2026-12-08 (after Allen's 12-08 answers, same saved answers): rules 14/10/9; fill-gaps 14/10/9 = rules, Claude fills the 2 empty schemas it can (rejects 4 -> 2); 15 answers replayed, 8 stale. The table below is from 2026-12-01.
+
 | route | definedBy | schema | both |
 |---|---|---|---|
 | rules only | 13/20 | 9/20 | 8/20 |
@@ -53,7 +55,7 @@ so the confident, cross-checked result is never replaced by an unchecked one, an
 
 Be honest about what this shows: 20 rows, one Claude run, and the policy was written after seeing these rows, so the 11/20 and 7/20 are not an independent test. The only real gain from Claude on these rows is one schema.
 The argument for the default is the design (do not overwrite checked results), not the number. Everything Claude chose is marked "llm [...]" in REVIEW_NEEDED.txt and must be checked against the spec.
-To test properly: run the Claude step on rows it has not seen (new Yes rows) before changing the policy again.
+To test properly: run the Claude step on rows it has not seen (new Yes rows, or the 228-parameter test in AGENT_HANDOFF.md "Next") before changing the policy again.
 
 Update 2026-11-25: on the sheet, `--llm cached` replays a saved answer only for the exact prompt it answered (an independent review found the
 Oct 16 answers being scored against the Nov sheet's changed cells, e.g. MXLEN). The numbers above are for the Oct 16 sheet; on the Nov sheet no

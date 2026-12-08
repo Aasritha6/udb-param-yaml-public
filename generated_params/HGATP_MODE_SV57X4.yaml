@@ -1,8 +1,8 @@
 ---
 $schema: param_schema.json#
 kind: parameter
-name: HGATP_MODE_SV57X5
-long_name: HGATP_MODE_SV57X5
+name: HGATP_MODE_SV57X4
+long_name: HGATP_MODE_SV57X4
 description: Whether G-stage address translation supports the Sv57x4 translation mode
 schema:
   type: boolean

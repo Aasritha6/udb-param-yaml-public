@@ -1,0 +1,1008 @@
+{
+ "compared": 20,
+ "definedBy": 14,
+ "schema": 10,
+ "both": 9,
+ "real_has_requirements": 13,
+ "requirements_match": 7,
+ "requirements_match_where_real_has_one": 0,
+ "description_match": 1,
+ "identical": 0,
+ "rows": [
+  {
+   "name": "MARCHID_VALUE",
+   "udb": "ARCH_ID_VALUE",
+   "definedBy_match": false,
+   "schema_match": false,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "I"
+    }
+   },
+   "real_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "Sm"
+      }
+     },
+     {
+      "param": {
+       "name": "MARCHID_IMPLEMENTED",
+       "equal": true,
+       "reason": "When `marchid` is not implemented, its value is not relevant."
+      }
+     }
+    ]
+   },
+   "ours_schema": {
+    "$ref": "schema_defs.json#/$defs/uint64"
+   },
+   "real_schema": {
+    "allOf": [
+     {
+      "$ref": "schema_defs.json#/$defs/uint64"
+     },
+     {
+      "not": {
+       "const": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "SSTATEEN0_JVT",
+   "udb": "SSTATEEN_JVT_TYPE",
+   "definedBy_match": false,
+   "schema_match": false,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "allOf": [
+      {
+       "name": "Zcmt"
+      },
+      {
+       "name": "Ssstateen"
+      }
+     ]
+    }
+   },
+   "real_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "Zcmt"
+      }
+     },
+     {
+      "extension": {
+       "name": "S"
+      }
+     },
+     {
+      "extension": {
+       "anyOf": [
+        {
+         "name": "Smstateen"
+        },
+        {
+         "name": "Ssstateen"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ours_schema": {
+    "type": "string",
+    "enum": [
+     "read-only-1",
+     "rw",
+     "Copy (of mstateen.JVT)"
+    ]
+   },
+   "real_schema": {
+    "type": "string",
+    "enum": [
+     "rw",
+     "read-only-0",
+     "read-only-1"
+    ]
+   }
+  },
+  {
+   "name": "ASIDLEN",
+   "udb": "ASID_WIDTH",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "S"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "S"
+    }
+   },
+   "ours_schema": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 16
+   },
+   "real_schema": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 16
+   }
+  },
+  {
+   "name": "CACHE_BLOCK_SIZE",
+   "udb": "CACHE_BLOCK_SIZE",
+   "definedBy_match": true,
+   "schema_match": false,
+   "requirements": "both absent",
+   "real_has_requirements": false,
+   "requirements_match": true,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "anyOf": [
+      {
+       "name": "Zicbom"
+      },
+      {
+       "name": "Zicboz"
+      },
+      {
+       "name": "Zicbop"
+      }
+     ]
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "anyOf": [
+      {
+       "name": "Zicbom"
+      },
+      {
+       "name": "Zicbop"
+      },
+      {
+       "name": "Zicboz"
+      }
+     ]
+    }
+   },
+   "ours_schema": {
+    "type": "integer",
+    "enum": [
+     2,
+     4,
+     8
+    ]
+   },
+   "real_schema": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     1024,
+     2048,
+     4096,
+     8192,
+     16384,
+     32768,
+     65536,
+     131072,
+     262144,
+     524288,
+     1048576,
+     2097152,
+     4194304,
+     8388608,
+     16777216,
+     33554432,
+     67108864,
+     134217728,
+     268435456,
+     536870912,
+     1073741824,
+     2147483648,
+     4294967296,
+     8589934592,
+     17179869184,
+     34359738368,
+     68719476736,
+     137438953472,
+     274877906944,
+     549755813888,
+     1099511627776,
+     2199023255552,
+     4398046511104,
+     8796093022208,
+     17592186044416,
+     35184372088832,
+     70368744177664,
+     140737488355328,
+     281474976710656,
+     562949953421312,
+     1125899906842624,
+     2251799813685248,
+     4503599627370496,
+     9007199254740992,
+     18014398509481984,
+     36028797018963968,
+     72057594037927936,
+     144115188075855872,
+     288230376151711744,
+     576460752303423488,
+     1152921504606846976,
+     2305843009213693952,
+     4611686018427387904,
+     9223372036854775808
+    ]
+   }
+  },
+  {
+   "name": "MCONFIGPTR_VALUE",
+   "udb": "CONFIG_PTR_ADDRESS",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "Sm",
+     "version": ">= 1.12.0"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Sm",
+     "version": ">= 1.12.0"
+    }
+   },
+   "ours_schema": {
+    "$ref": "schema_defs.json#/$defs/uint64"
+   },
+   "real_schema": {
+    "$ref": "schema_defs.json#/$defs/uint64"
+   }
+  },
+  {
+   "name": "ELEN",
+   "udb": "ELEN",
+   "definedBy_match": true,
+   "schema_match": false,
+   "requirements": "both absent",
+   "real_has_requirements": false,
+   "requirements_match": true,
+   "description_match": true,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "Zvl32b"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Zvl32b"
+    }
+   },
+   "ours_schema": {
+    "type": "integer",
+    "enum": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     1024,
+     2048,
+     4096,
+     8192,
+     16384,
+     32768,
+     65536
+    ]
+   },
+   "real_schema": {
+    "description": "An unsigned power of 2 that is at least 8. The ISA states no maximum; the\nabsolute upper bound is (max VLEN) * (#VRs) = 64Ki * 32 = 2Mi, since an\nelement cannot exceed the total vector register state.\n",
+    "type": "integer",
+    "enum": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     1024,
+     2048,
+     4096,
+     8192,
+     16384,
+     32768,
+     65536,
+     131072,
+     262144,
+     524288,
+     1048576,
+     2097152
+    ]
+   }
+  },
+  {
+   "name": "MENVCFG_CBIE_LEGAL",
+   "udb": "FORCE_UPGRADE_CBO_INVAL_TO_FLUSH",
+   "definedBy_match": false,
+   "schema_match": false,
+   "requirements": "both absent",
+   "real_has_requirements": false,
+   "requirements_match": true,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "allOf": [
+      {
+       "name": "Zicbom"
+      },
+      {
+       "name": "Sm"
+      }
+     ]
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Zicbom"
+    }
+   },
+   "ours_schema": {
+    "type": "string",
+    "enum": [
+     "read-only-0",
+     "read-only-1",
+     "rw"
+    ]
+   },
+   "real_schema": {
+    "type": "boolean"
+   }
+  },
+  {
+   "name": "SENVCFG_CBIE_LEGAL",
+   "udb": "FORCE_UPGRADE_CBO_INVAL_TO_FLUSH",
+   "definedBy_match": false,
+   "schema_match": false,
+   "requirements": "both absent",
+   "real_has_requirements": false,
+   "requirements_match": true,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "allOf": [
+      {
+       "name": "Zicbom"
+      },
+      {
+       "name": "S"
+      }
+     ]
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Zicbom"
+    }
+   },
+   "ours_schema": {},
+   "real_schema": {
+    "type": "boolean"
+   }
+  },
+  {
+   "name": "HENVCFG_CBIE_LEGAL",
+   "udb": "FORCE_UPGRADE_CBO_INVAL_TO_FLUSH",
+   "definedBy_match": false,
+   "schema_match": false,
+   "requirements": "both absent",
+   "real_has_requirements": false,
+   "requirements_match": true,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "allOf": [
+      {
+       "name": "Zicbom"
+      },
+      {
+       "name": "H"
+      }
+     ]
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Zicbom"
+    }
+   },
+   "ours_schema": {},
+   "real_schema": {
+    "type": "boolean"
+   }
+  },
+  {
+   "name": "HGATP_MODE_SV32X4",
+   "udb": "SV32X4_TRANSLATION",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 32
+      }
+     }
+    ]
+   },
+   "real_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 32
+      }
+     }
+    ]
+   },
+   "ours_schema": {
+    "type": "boolean"
+   },
+   "real_schema": {
+    "type": "boolean"
+   }
+  },
+  {
+   "name": "HGATP_MODE_SV39X4",
+   "udb": "SV39X4_TRANSLATION",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 64
+      }
+     }
+    ]
+   },
+   "real_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 64
+      }
+     }
+    ]
+   },
+   "ours_schema": {
+    "type": "boolean"
+   },
+   "real_schema": {
+    "type": "boolean"
+   }
+  },
+  {
+   "name": "HGATP_MODE_SV48X4",
+   "udb": "SV48X4_TRANSLATION",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 64
+      }
+     }
+    ]
+   },
+   "real_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 64
+      }
+     }
+    ]
+   },
+   "ours_schema": {
+    "type": "boolean"
+   },
+   "real_schema": {
+    "type": "boolean"
+   }
+  },
+  {
+   "name": "HGATP_MODE_SV57X4",
+   "udb": "SV57X4_TRANSLATION",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 64
+      }
+     }
+    ]
+   },
+   "real_definedBy": {
+    "allOf": [
+     {
+      "extension": {
+       "name": "H"
+      }
+     },
+     {
+      "param": {
+       "name": "SXLEN",
+       "includes": 64
+      }
+     }
+    ]
+   },
+   "ours_schema": {
+    "type": "boolean"
+   },
+   "real_schema": {
+    "type": "boolean"
+   }
+  },
+  {
+   "name": "NUM_PMP_ENTRIES",
+   "udb": "NUM_PMP_ENTRIES",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "both absent",
+   "real_has_requirements": false,
+   "requirements_match": true,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   "ours_schema": {
+    "type": "integer",
+    "enum": [
+     0,
+     16,
+     64
+    ]
+   },
+   "real_schema": {
+    "type": "integer",
+    "enum": [
+     0,
+     16,
+     64
+    ]
+   }
+  },
+  {
+   "name": "MXLEN",
+   "udb": "MXLEN",
+   "definedBy_match": true,
+   "schema_match": false,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Sm"
+    }
+   },
+   "ours_schema": {
+    "type": "string",
+    "enum": [
+     "ro1",
+     "ro2"
+    ]
+   },
+   "real_schema": {
+    "type": "integer",
+    "enum": [
+     32,
+     64
+    ]
+   }
+  },
+  {
+   "name": "XSTATUS_SXLEN",
+   "udb": "SXLEN",
+   "definedBy_match": true,
+   "schema_match": false,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "S"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "S"
+    }
+   },
+   "ours_schema": {
+    "type": "string",
+    "enum": [
+     "ro1",
+     "ro2",
+     "rw"
+    ]
+   },
+   "real_schema": {
+    "type": "array",
+    "items": {
+     "enum": [
+      32,
+      64
+     ]
+    },
+    "minItems": 1,
+    "maxItems": 2,
+    "uniqueItems": true
+   }
+  },
+  {
+   "name": "XSTATUS_UXLEN",
+   "udb": "UXLEN",
+   "definedBy_match": true,
+   "schema_match": false,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "U"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "U"
+    }
+   },
+   "ours_schema": {
+    "type": "string",
+    "enum": [
+     "ro1",
+     "ro2",
+     "rw"
+    ]
+   },
+   "real_schema": {
+    "type": "array",
+    "items": {
+     "enum": [
+      32,
+      64
+     ]
+    },
+    "minItems": 1,
+    "maxItems": 2,
+    "uniqueItems": true
+   }
+  },
+  {
+   "name": "VLEN",
+   "udb": "VLEN",
+   "definedBy_match": false,
+   "schema_match": true,
+   "requirements": "both absent",
+   "real_has_requirements": false,
+   "requirements_match": true,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "V"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "Zvl32b"
+    }
+   },
+   "ours_schema": {
+    "type": "integer",
+    "enum": [
+     32,
+     64,
+     128,
+     256,
+     512,
+     1024,
+     2048,
+     4096,
+     8192,
+     16384,
+     32768,
+     65536
+    ]
+   },
+   "real_schema": {
+    "type": "integer",
+    "enum": [
+     32,
+     64,
+     128,
+     256,
+     512,
+     1024,
+     2048,
+     4096,
+     8192,
+     16384,
+     32768,
+     65536
+    ]
+   }
+  },
+  {
+   "name": "VSXLEN",
+   "udb": "VSXLEN",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "H"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "H"
+    }
+   },
+   "ours_schema": {
+    "type": "array",
+    "items": {
+     "enum": [
+      32,
+      64
+     ]
+    },
+    "minItems": 1,
+    "maxItems": 2,
+    "uniqueItems": true
+   },
+   "real_schema": {
+    "type": "array",
+    "items": {
+     "enum": [
+      32,
+      64
+     ]
+    },
+    "minItems": 1,
+    "maxItems": 2,
+    "uniqueItems": true
+   }
+  },
+  {
+   "name": "VUXLEN",
+   "udb": "VUXLEN",
+   "definedBy_match": true,
+   "schema_match": true,
+   "requirements": "real only",
+   "real_has_requirements": true,
+   "requirements_match": false,
+   "description_match": false,
+   "identical": false,
+   "ours_definedBy": {
+    "extension": {
+     "name": "H"
+    }
+   },
+   "real_definedBy": {
+    "extension": {
+     "name": "H"
+    }
+   },
+   "ours_schema": {
+    "type": "array",
+    "items": {
+     "enum": [
+      32,
+      64
+     ]
+    },
+    "minItems": 1,
+    "maxItems": 2,
+    "uniqueItems": true
+   },
+   "real_schema": {
+    "type": "array",
+    "items": {
+     "enum": [
+      32,
+      64
+     ]
+    },
+    "minItems": 1,
+    "maxItems": 2,
+    "uniqueItems": true
+   }
+  }
+ ],
+ "not_scored": [
+  [
+   "MCOUNTINHIBIT_MASK",
+   "no 'Current UDB name' in sheet (new parameter, nothing to score against)"
+  ],
+  [
+   "MCOUNTINHIBIT_VALUE",
+   "no 'Current UDB name' in sheet (new parameter, nothing to score against)"
+  ],
+  [
+   "RST_ADDR",
+   "no 'Current UDB name' in sheet (new parameter, nothing to score against)"
+  ],
+  [
+   "MHARTID",
+   "no 'Current UDB name' in sheet (new parameter, nothing to score against)"
+  ],
+  [
+   "VFREDUSUM_NODE_ROUNDING_PRECISION",
+   "no 'Current UDB name' in sheet (new parameter, nothing to score against)"
+  ],
+  [
+   "HINT_XLEN_REDUCTION_BEHAVIOR",
+   "UDB has no file Unverified.yaml"
+  ],
+  [
+   "SUPPORTED_PMLEN_SMMPM7",
+   "UDB has no file PMLEN.yaml"
+  ],
+  [
+   "SUPPORTED_PMLEN_SMMPM16",
+   "UDB has no file PMLEN.yaml"
+  ],
+  [
+   "SUPPORTED_PMLEN_SMNPM7",
+   "UDB has no file PMLEN.yaml"
+  ],
+  [
+   "SUPPORTED_PMLEN_SMNPM16",
+   "UDB has no file PMLEN.yaml"
+  ],
+  [
+   "SUPPORTED_PMLEN_SSNPM7",
+   "UDB has no file PMLEN.yaml"
+  ],
+  [
+   "SUPPORTED_PMLEN_SSNPM16",
+   "UDB has no file PMLEN.yaml"
+  ]
+ ]
+}

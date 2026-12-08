@@ -1,0 +1,15 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: HGATP_MODE_SV57X4
+long_name: HGATP_MODE_SV57X4
+description: Whether G-stage address translation supports the Sv57x4 translation mode
+schema:
+  type: boolean
+definedBy:
+  allOf:
+  - extension:
+      name: H
+  - param:
+      name: SXLEN
+      includes: 64

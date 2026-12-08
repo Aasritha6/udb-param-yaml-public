@@ -88,8 +88,24 @@ edits:
     mode: replace
     value: "boolean"
     source: "Allen, email 2026-11-10 (U099): 2 binary parameters per privilege level, one enables PMLEN 7, the other PMLEN 16."
+  - row: U214
+    column: Legal Values
+    mode: replace
+    value: "32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536"
+    source: "Allen, email 2026-12-08 (VLEN, row 48): looking at the ISA explorer, the RVA23 spec only allows min VLEN >= 32, so 8 and 16 are dropped. Conditions left as the sheet has it (he did not say Zvl32b)."
+  - row: U004
+    column: Conditions
+    mode: replace
+    value: "Sm >= 1.12.0"
+    source: "Allen, email 2026-12-08 (MCONFIGPTR_VALUE, row 7): should say Sm >= 1.12.0."
+  - row: U165
+    column: Name
+    mode: replace
+    value: "HGATP_MODE_SV57x4"
+    source: "Allen, email 2026-12-08 (row 21): HGATP_MODE_SV57x5 is a typo, should be x4."
 questions:
   - "MHARTID (P045), Allen 2026-11-10: only meaningful with several harts; 'value_undefined' implies 0. How UDB handles several harts needs investigation: to raise at the next UDB/parameter meeting. Not encoded."
   - "VFREDUSUM_NODE_ROUNDING_PRECISION (U212-precision), Allen 2026-11-10: the precision can differ per addition; testing needs the reduction tree topology, the precision per node, how masked-off elements are treated and whether a final NaN canonicalization happens. Not encoded."
   - "MXLEN / xstatus_sxlen / xstatus_uxlen WARL codes: Allen said in a meeting to keep them as written (relayed by Aasrita 2026-11-29, not in writing). Written as a string enum of the codes."
   - "Boolean arrays: Allen asked that mask:value pairs be written like other CSRs such as medeleg. UDB's MEDELEG_DELEGATABLE is a boolean array, the same form already used for U005, so nothing changed."
+  - "VLEN (U214), after Allen 2026-12-08: the sheet says Vector extension implemented (V); UDB defines VLEN under Zvl32b. Not changed; ask if the Conditions cell should say Zvl32b."

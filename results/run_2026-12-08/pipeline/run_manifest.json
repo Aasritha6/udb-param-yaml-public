@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-08",
+ "sheet": "SHEET_reviewed_DO_NOT_SEND.xlsx",
+ "sheet_sha256_12": "aae444c9ddd5",
+ "udb_commit": "5d1ded1f 2026-11-19",
+ "code_version": "7a53a276008b",
+ "llm": "off",
+ "llm_policy": null,
+ "prompt_version": null,
+ "prompt_sha256_12": null,
+ "python": "3.13.18",
+ "metrics": {
+  "compared": 20,
+  "definedBy": 14,
+  "schema": 10,
+  "both": 9
+ },
+ "verdicts": {
+  "accept": 9,
+  "review": 19,
+  "reject": 4
+ },
+ "readiness": "YAML READINESS: 8 of 32 files need nothing more from the sheet; 7 needs: Conditions; 10 needs: Conditions + Legal Values; 7 needs: Legal Values",
+ "roles": [
+  "reader",
+  "structurer",
+  "writer",
+  "reviewer",
+  "evaluator",
+  "reporter"
+ ],
+ "note": "Step 32: Allen's 2026-12-08 answers: VLEN min 32 (RVA23), MCONFIGPTR Sm >= 1.12.0, HGATP_MODE_SV57x5 typo -> x4; VLEN definedBy V vs UDB Zvl32b still open"
+}

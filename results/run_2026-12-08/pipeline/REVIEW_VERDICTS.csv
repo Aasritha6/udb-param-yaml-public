@@ -1,0 +1,33 @@
+file,verdict,real_udb_file,reasons
+MARCHID_VALUE,review,ARCH_ID_VALUE,"differs from the real UDB file in: definedBy, schema | the rules had to guess: definedBy, schema"
+SSTATEEN0_JVT,review,SSTATEEN_JVT_TYPE,"differs from the real UDB file in: definedBy, schema | the rules had to guess: definedBy, schema"
+ASIDLEN,accept,ASID_WIDTH,matches the real UDB file (definedBy and schema)
+CACHE_BLOCK_SIZE,review,CACHE_BLOCK_SIZE,differs from the real UDB file in: schema | anyOf over extensions: only 9 of 319 real UDB parameters use it (44 use allOf); check the text really means 'any one of' | the rules had to guess: schema
+MCONFIGPTR_VALUE,accept,CONFIG_PTR_ADDRESS,matches the real UDB file (definedBy and schema)
+MCOUNTINHIBIT_MASK,review,,the rules had to guess: schema
+MCOUNTINHIBIT_VALUE,review,,the rules had to guess: schema
+ELEN,review,ELEN,differs from the real UDB file in: schema
+MENVCFG_CBIE_LEGAL,review,FORCE_UPGRADE_CBO_INVAL_TO_FLUSH,"differs from the real UDB file in: definedBy, schema | the rules had to guess: definedBy, schema"
+SENVCFG_CBIE_LEGAL,reject,FORCE_UPGRADE_CBO_INVAL_TO_FLUSH,empty schema: no real UDB parameter has one; the Legal Values cell could not be read
+HENVCFG_CBIE_LEGAL,reject,FORCE_UPGRADE_CBO_INVAL_TO_FLUSH,empty schema: no real UDB parameter has one; the Legal Values cell could not be read
+HGATP_MODE_SV32X4,accept,SV32X4_TRANSLATION,matches the real UDB file (definedBy and schema)
+HGATP_MODE_SV39X4,accept,SV39X4_TRANSLATION,matches the real UDB file (definedBy and schema)
+HGATP_MODE_SV48X4,accept,SV48X4_TRANSLATION,matches the real UDB file (definedBy and schema)
+HGATP_MODE_SV57X4,accept,SV57X4_TRANSLATION,matches the real UDB file (definedBy and schema)
+RST_ADDR,review,,the rules had to guess: schema
+NUM_PMP_ENTRIES,accept,NUM_PMP_ENTRIES,matches the real UDB file (definedBy and schema)
+MHARTID,reject,,empty schema: no real UDB parameter has one; the Legal Values cell could not be read
+VFREDUSUM_NODE_ROUNDING_PRECISION,reject,,empty schema: no real UDB parameter has one; the Legal Values cell could not be read
+HINT_XLEN_REDUCTION_BEHAVIOR,review,,"the sheet points to Unverified, which UDB does not have | convention: 5 of the 5 UDB parameters ending _BEHAVIOR use a enum schema; this draft is boolean | the rules had to guess: definedBy"
+MXLEN,review,MXLEN,differs from the real UDB file in: schema | the rules had to guess: schema
+XSTATUS_SXLEN,review,SXLEN,"differs from the real UDB file in: schema | the rules had to guess: definedBy, schema"
+XSTATUS_UXLEN,review,UXLEN,"differs from the real UDB file in: schema | the rules had to guess: definedBy, schema"
+SUPPORTED_PMLEN_SMMPM7,review,,"the sheet points to PMLEN, which UDB does not have | the rules had to guess: definedBy"
+SUPPORTED_PMLEN_SMMPM16,review,,"the sheet points to PMLEN, which UDB does not have | the rules had to guess: definedBy"
+SUPPORTED_PMLEN_SMNPM7,review,,"the sheet points to PMLEN, which UDB does not have | the rules had to guess: definedBy"
+SUPPORTED_PMLEN_SMNPM16,review,,"the sheet points to PMLEN, which UDB does not have | the rules had to guess: definedBy"
+SUPPORTED_PMLEN_SSNPM7,review,,"the sheet points to PMLEN, which UDB does not have | the rules had to guess: definedBy"
+SUPPORTED_PMLEN_SSNPM16,review,,"the sheet points to PMLEN, which UDB does not have | the rules had to guess: definedBy"
+VLEN,review,VLEN,differs from the real UDB file in: definedBy
+VSXLEN,accept,VSXLEN,matches the real UDB file (definedBy and schema)
+VUXLEN,accept,VUXLEN,matches the real UDB file (definedBy and schema)

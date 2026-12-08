@@ -1,6 +1,4 @@
 <!--
-
-> Public copy: older run folders and saved Claude answers named below are not included; the latest runs are results/run_2026-11-29 and results/run_2026-12-03.
 SPDX-FileCopyrightText: 2026 Contributors to the RISCV UnifiedDB <https://github.com/riscv/riscv-unified-db>
 SPDX-License-Identifier: BSD-3-Clause-Clear
 -->
@@ -145,3 +143,14 @@ have no usable Legal Values at all; the reviewer rejects them.
 ## Next measurement
 A bigger test that needs no sheet edits: write YAML from UDB's own descriptions for the ~225 parameters in `ground_truth.json` and score
 against the real files. Then a prompt v2 for the Claude step, run on rows it has not seen, logged next to v1.
+
+## Step 32 (2026-12-08): Allen's answers on VLEN, MCONFIGPTR, HGATP_MODE_SV57
+
+Allen, email 2026-12-08: VLEN minimum is 32 (RVA23, ISA explorer); MCONFIGPTR_VALUE should say Sm >= 1.12.0; HGATP_MODE_SV57x5 is a typo
+for SV57x4. Added to data/reviews/allen.yaml as cell edits (U214 Legal Values, U004 Conditions, U165 Name); no code changed.
+VLEN's Conditions (V; UDB uses Zvl32b) left as the sheet has it and listed as a question.
+
+Nov sheet 53f1d336e8b4, UDB 5d1ded1f: definedBy 13 -> 14/20, schema 9 -> 10/20, both 8 -> 9/20; reviewer 8/20/4 -> 9/19/4; readiness 8 of 32
+(unchanged). Hybrid fill-gaps 14/10/9 = rules. James route patched 32/32 -> 31/32 identical: his exporter drops the new version constraint.
+Agent: 3 changed rows have no saved answer (not rerun). UDB's own validation unchanged (test:schema 32/32; idl_type 24/32; condition 22/32, 18/28 without the 4 empty schemas). run_everything 37 of 37 OK.
+Kept run: results/run_2026-12-08/.

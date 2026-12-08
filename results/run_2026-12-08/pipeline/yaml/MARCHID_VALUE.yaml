@@ -1,0 +1,11 @@
+---
+$schema: param_schema.json#
+kind: parameter
+name: MARCHID_VALUE
+long_name: MARCHID_VALUE
+description: Vendor-specific architecture ID in marchid
+schema:
+  $ref: schema_defs.json#/$defs/uint64
+definedBy:
+  extension:
+    name: I

@@ -1,0 +1,13 @@
+{
+ "n": 5,
+ "agent": "evaluator",
+ "role": "scores the files against the real UDB files (definedBy, schema, both)",
+ "status": "ok",
+ "seconds": 0.82,
+ "summary": {
+  "compared": 20,
+  "definedBy": 14,
+  "schema": 10,
+  "both": 9
+ }
+}

@@ -21,6 +21,7 @@ CACHE_BLOCK_SIZE:
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
 
 MCONFIGPTR_VALUE:
+  - conditions [version added]: {'Sm': '>= 1.12.0'} from the Conditions text; confirm
   - legal_values [medium]: 'MXLEN bit int' written as UDB's shared uint64 type (the convention in real files). Real files sometimes add limits (for example 'not 0'); confirm.
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
 
@@ -67,8 +68,8 @@ HGATP_MODE_SV48X4:
   - conditions [param condition added]: [{'name': 'SXLEN', 'includes': 64}] (HSXLEN -> SXLEN: UDB has no HSXLEN; real files use SXLEN) -- 'includes' (an array of supported values) or 'equal' (MXLEN, one value) is a guess for '=', confirm
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
 
-HGATP_MODE_SV57X5:
-  - name [normalized]: sheet says 'HGATP_MODE_SV57x5', UDB requires upper case -> 'HGATP_MODE_SV57X5'
+HGATP_MODE_SV57X4:
+  - name [normalized]: sheet says 'HGATP_MODE_SV57x4', UDB requires upper case -> 'HGATP_MODE_SV57X4'
   - conditions [tag found but not usable]: tag 'norm:hgatp_mode_sv' exists in the real normative rules but isn't marked impl-def-behavior, so it can't be trusted as an extension source. Falling back to free text.
   - conditions [param condition added]: [{'name': 'SXLEN', 'includes': 64}] (HSXLEN -> SXLEN: UDB has no HSXLEN; real files use SXLEN) -- 'includes' (an array of supported values) or 'equal' (MXLEN, one value) is a guess for '=', confirm
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written

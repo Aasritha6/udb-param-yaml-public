@@ -83,7 +83,7 @@ def main():
         reviewed = str(out / "SHEET_reviewed_DO_NOT_SEND.xlsx")
         step("Reviewer's written answers (data/reviews/allen.yaml) applied to a LOCAL COPY of the sheet; every sheet step below reads that copy",
              [py, "apply_review.py", "--xlsx", a.sheet, "--review", a.review, "-o", reviewed],
-             r"REVIEW APPLIED: \d+ cells changed", "REVIEW APPLIED: 17 cells changed")
+             r"REVIEW APPLIED: \d+ cells changed", "REVIEW APPLIED: 20 cells changed")
         a.sheet = reviewed
     step("Sheet (Yes rows) to UDB YAML + schema check",
          [py, "generate_udb_yaml_from_sheet.py", "--xlsx", a.sheet, "--sheet", "Parms", "--rule-defs", str(RULE_DEFS),
@@ -93,10 +93,10 @@ def main():
          [py, "score_vs_udb.py", "--xlsx", a.sheet, "--generated", str(gen_dir), "--udb-params", params,
           "--assessment", "Yes", "-o", str(out / "score")],
          r"compared \d+ \| definedBy \d+/\d+ \| schema \d+/\d+ \| both \d+/\d+",
-         "compared 20 | definedBy 13/20 | schema 9/20 | both 8/20")
+         "compared 20 | definedBy 14/20 | schema 10/20 | both 9/20")
     step("Role-based pipeline: reader -> structurer -> writer -> reviewer -> evaluator -> reporter (files identical to step 1)",
          [py, "pipeline.py", "--xlsx", a.sheet, "--udb", a.udb, "-o", str(out / "pipeline"), "--compare-with", str(gen_dir)],
-         r"PIPELINE: .*", "PIPELINE: 32 files, 32/32 pass the schema, 32/32 identical to the plain generator | vs real UDB: definedBy 13/20, schema 9/20, both 8/20 | reviewer: 8 accept, 20 review, 4 reject")
+         r"PIPELINE: .*", "PIPELINE: 32 files, 32/32 pass the schema, 32/32 identical to the plain generator | vs real UDB: definedBy 14/20, schema 10/20, both 9/20 | reviewer: 9 accept, 19 review, 4 reject")
     gt_ok = Path(a.gt).exists()
     step("ground_truth.json vs real UDB",
          [py, "compare_groundtruth_vs_udb.py", "--gt", a.gt, "--udb", params],
@@ -132,21 +132,21 @@ def main():
 
     step("YAML readiness: which Yes rows need cells filled in, and what to write",
          [py, "yaml_readiness.py", "--xlsx", a.sheet, "--schema-dir", schemas, "-o", str(out / "yaml_readiness")],
-         r"YAML READINESS: .*", "YAML READINESS: 8 of 32 files need nothing more from the sheet; 7 needs: Conditions; 9 needs: Conditions + Legal Values; 8 needs: Legal Values")
+         r"YAML READINESS: .*", "YAML READINESS: 8 of 32 files need nothing more from the sheet; 7 needs: Conditions; 10 needs: Conditions + Legal Values; 7 needs: Legal Values")
     saved = SAVED_ANSWERS
     agent_saved = Path(__file__).resolve().parent.parent / "data" / "saved_agent_answers"
     step("AI agent writer (tool-using loop, prompt agent_v2, saved real answers, no call): rules | agent alone | agent + rules cross-check vs the real UDB files",
          [py, "agent_writer.py", "--xlsx", a.sheet, "--udb", a.udb, "-o", str(out / "agent_writer"), "--llm", "cached"],
-         r"AGENT WRITER: .*", "AGENT WRITER: rules 13/20 / 9/20 / 8/20 / agent alone 13/20 / 8/20 / 7/20 / agent + rules 13/20 / 9/20 / 8/20 / fields empty 9 (null 9, rejected 0), not run 0 / disagree 2 (agent kept 0) / evidence rejections 0 / repairs 1, turns 140 / new calls 0, cost $0.0",
+         r"AGENT WRITER: .*", "AGENT WRITER: rules 14/20 / 10/20 / 9/20 / agent alone 12/20 / 6/20 / 6/20 / agent + rules 14/20 / 10/20 / 9/20 / fields empty 9 (null 9, rejected 0), not run 6 / disagree 2 (agent kept 0) / evidence rejections 0 / repairs 1, turns 124 / new calls 0, cost $0.0",
          skip_reason=None if agent_saved.is_dir() else "no data/saved_agent_answers folder")
     step("Claude: rules vs real saved answers vs Claude-only-where-unsure (no API call)",
          [py, "compare_llm_policies.py", "--xlsx", a.sheet, "--udb", a.udb, "-o", str(out / "llm_policy")],
-         r"LLM POLICY: .*", "LLM POLICY: rules only 13/20 definedBy 9/20 schema | Claude on every row 9/20 definedBy 7/20 schema | Claude only where the rules guessed 13/20 definedBy 7/20 schema | Claude only where the rules gave nothing 13/20 definedBy 9/20 schema | Claude answers replayed 18, stale 6",
+         r"LLM POLICY: .*", "LLM POLICY: rules only 14/20 definedBy 10/20 schema | Claude on every row 11/20 definedBy 8/20 schema | Claude only where the rules guessed 14/20 definedBy 8/20 schema | Claude only where the rules gave nothing 14/20 definedBy 10/20 schema | Claude answers replayed 15, stale 8",
          skip_reason=None if saved.is_dir() else "no data/saved_claude_answers folder")
     step("James route: his exporter, original vs patched, vs the direct writer",
          [py, "james_route/run_james_route.py", "--xlsx", a.sheet, "--udb", a.udb, "-o", str(out / "james_route")]
          + (["--james-json", a.james] if Path(a.james).exists() else []),
-         r"ROUTE CHECK: .*", "ROUTE CHECK: James original 22/32 identical to the direct writer, definedBy 9/20; with the patch 32/32 identical, definedBy 13/20; on James's own input 93/93 files byte-identical original vs patched")
+         r"ROUTE CHECK: .*", "ROUTE CHECK: James original 21/32 identical to the direct writer, definedBy 9/20; with the patch 31/32 identical, definedBy 13/20; on James's own input 93/93 files byte-identical original vs patched")
     step("Candidates expert-confirmed rows -> AI DRAFTS (v3, siblings excluded; saved real answers, no call; for human review)",
          [py, "candidates_ai_drafts.py", "--xlsx", a.sheet, "--udb", a.udb, "-o", str(out / "candidates_ai_drafts"), "--llm", "cached"],
          r"CANDIDATES AI DRAFTS: .*", "CANDIDATES AI DRAFTS: 37 drafted of 37 expert-confirmed rows; param_schema.json 37/37; UDB own validation 37/37; reviewer accept 0 / review 37 / reject 0",
@@ -203,7 +203,7 @@ def main():
     ok = sum(1 for r in results if r[1] == "OK"); bad = [r for r in results if r[1] == "FAILED"]
     lines = [f"# Status {datetime.date.today()}", "",
              f"{ok} of {len(results)} steps OK, {sum(1 for r in results if r[1] == 'SKIPPED')} skipped, {len(bad)} failed.", "",
-             "| step | result | what it printed | seen in my test run (2026-11-25: Nov sheet, UDB 5d1ded1f) |", "|---|---|---|---|"]
+             "| step | result | what it printed | seen in my test run (2026-12-08: Nov sheet + Allen's 12-08 answers, UDB 5d1ded1f) |", "|---|---|---|---|"]
     lines += [f"| {n} | {s} | {h.replace('|', '/')} | {e.replace('|', '/')} |" for n, s, h, e in results]
     lines += ["", "A number that differs from the last column is not an error by itself: your sheet or UDB checkout may be from a different day.",
               "If a step FAILED, open its .log file in this folder.", "",

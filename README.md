@@ -7,7 +7,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
 
 Turns the rows of the Parm SIG sheet's Parms tab that have Assessment = Yes into RISC-V Unified Database (UDB) parameter YAML files,
 checks them against UDB's schema and against the real UDB files, and says row by row which sheet cell still has to be filled in.
-Part of the RVI LFX Fall 2026 mentorship. The other half (new UDB parameters into the sheet) is the repo `udb-param-sheet-sync`.
+Part of the RVI LFX Fall 2026 mentorship. The other half (new UDB parameters into the sheet) is the repo `udb-param-sheet-sync` (private for now; ask for access).
 
 Summary for the mentor: [FINAL_REPORT.md](FINAL_REPORT.md). The whole story in plain words: [EXPLAINED.md](EXPLAINED.md).
 
@@ -39,7 +39,7 @@ Details: [SCORE.md](results/run_2026-12-08/pipeline/score/SCORE.md), [RESULTS.xl
 ## Not used upstream yet
 
 No generated file is in UDB yet, and only 8 of 32 rows are complete. Allen answered MCOUNTINHIBIT, PMLEN, VLEN, MCONFIGPTR and HGATP_MODE_SV57 (applied, `data/reviews/allen.yaml`). Still open:
-MXLEN as WARL codes breaks UDB's own checks, MHARTID and VFREDUSUM (for the UDB/parameter meeting), VLEN's extension (V vs UDB's Zvl32b); then a first UDB pull request if Ajit agrees.
+MXLEN as WARL codes breaks UDB's own checks, MHARTID and VFREDUSUM (for the UDB/parameter meeting), VLEN's extension (V vs UDB's Zvl32b); then a first UDB pull request if Allen agrees.
 The biggest accuracy gain now is not more parsing code: it is structured sheet columns for Legal Values (type, min, max, enum) and
 Conditions (extension, version, parameter condition), so the writer copies cells instead of reading free text.
 

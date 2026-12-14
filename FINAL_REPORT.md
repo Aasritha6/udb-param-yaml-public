@@ -1,6 +1,6 @@
 # Final report: udb-param-yaml
 
-RVI LFX mentorship, Fall 2026 (RISC-V UDB parameters). Mentee: Aasrita. Mentor: Ajit Dingankar. Sheet reviewer: Allen Baum.
+RVI LFX mentorship, Fall 2026 (RISC-V UDB parameters). Mentee: Aasrita. Mentors: Ajit Dingankar (until Nov 2026) and Allen Baum (sheet reviewer, mentor contact from Dec 2026).
 Updated 2026-11-30. Every number below comes from `python scripts/run_everything.py` (35 of 35 steps OK) on the Nov sheet (raw fingerprint
 53f1d336e8b4) with Allen's written answers (`data/reviews/allen.yaml`) applied to a local copy, and UDB commit 5d1ded1f (2026-11-19).
 Kept run: `results/run_2026-11-29/` (RESULTS.xlsx there has one row per file). Every change and its effect: `ACCURACY_IMPROVEMENT.md`.
@@ -125,6 +125,6 @@ independent test; the 225-row benchmark is unchanged (193/225), so it breaks not
 
 | question | owner |
 |---|---|
-| The long-name rule (name = long_name) is relayed, not seen in writing: confirm | Ajit |
-| After Allen confirms question 1: open a UDB pull request? (MCOUNTINHIBIT would be the first) | Ajit |
-| Rerun Ishaan's pipeline (needs API credits) | Ajit |
+| The long-name rule (name = long_name) is relayed, not seen in writing: confirm | Allen |
+| Open a UDB pull request? Which repository, which files, who reviews (MCOUNTINHIBIT would be the first) | Allen |
+| Rerun Ishaan's pipeline (needs API credits) | Allen / Parameter SIG |

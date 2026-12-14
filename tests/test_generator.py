@@ -305,7 +305,7 @@ def test_unusable_tag_gives_no_authoritative_hint():
 
 
 def test_boolean_arrays_and_requirements():
-    """Allen's U005 form (2026-11-07): 'array of N booleans' -> UDB's boolean array (as MCOUNTENABLE_EN); stated bit rules -> requirements
+    """The reviewer's U005 form (2026-11-07): 'array of N booleans' -> UDB's boolean array (as MCOUNTENABLE_EN); stated bit rules -> requirements
     idl() + reason; anything else flagged, never guessed."""
     s, c, note, req = g.parse_bool_array("MCOUNTINHIBIT_MASK", "array of 32 booleans; bit 1 is false")
     assert s == {"type": "array", "items": {"type": "boolean"}, "minItems": 32, "maxItems": 32} and c == "medium"
@@ -378,7 +378,7 @@ def test_review_fixes_2026_11_10():
     assert y["schema"] == {"type": "integer"} and "requirements" not in y and any("requirements dropped" in f for f in p[0][1])
 
 def test_nov_sheet_cells_markup_brackets_tags_and_row_ids():
-    """Patterns in the 2026-11 sheet (Allen's edits): '**' marks, '{0,1]', several tags in one cell, rows that share a Name
+    """Patterns in the 2026-11 sheet (the reviewer's edits): '**' marks, '{0,1]', several tags in one cell, rows that share a Name
     and differ only by the number in their row id, WARL codes, '>' on XLEN, and a per-bit rule in Conditions."""
     assert g.strip_markup(" **mseccfg_pmm") == ("mseccfg_pmm", True)
     assert g.strip_markup("a ** b") == ("a ** b", False) and g.strip_markup(None) == (None, False)

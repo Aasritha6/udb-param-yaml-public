@@ -5,7 +5,7 @@ set: both 21/88 when no other new parameter is an example), from the row's NAME 
 
     python scripts/candidates_ai_drafts.py --xlsx ../SHEET.xlsx --udb ../riscv-unified-db -o results/candidates_ai_drafts --llm cli [--dry-run 3]
 
-Rows: review_status "expert-confirmed (Allen Baum + Umer)"; name = ishaan_name or james_name (whitespace removed, upper case); a name used by
+Rows: review_status starting "expert-confirmed"; name = ishaan_name or james_name (whitespace removed, upper case); a name used by
 more than one selected row, or not a valid UDB name, is not drafted (listed in REVIEW_NEEDED.txt). Retrieval: examples from real UDB files,
 never a held-out file, never a sibling of the name (benchmark_description_only.examples_for, mode sibling), never the name itself.
 Checks: param_schema.json (generate_udb_yaml_from_sheet.validate_all), UDB's own validation (udb_native_validate, SKIPPED without UDB's
@@ -30,7 +30,7 @@ from paths import HELDOUT_NAMES
 
 REPO = Path(__file__).resolve().parent.parent
 SAVED = REPO / "data" / "saved_claude_answers_candidates" / "v3_siblingex"
-STATUS = "expert-confirmed (Allen Baum + Umer)"
+STATUS = "expert-confirmed"   # the sheet's review_status for expert-confirmed rows starts with this
 HEADER = ("# AI DRAFT FOR HUMAN REVIEW -- not a finished UDB file and not reviewed by anyone.\n"
           "# Written by Claude (prompt v3, sibling-excluded retrieval) from the Candidates row's name and concept only\n"
           "# (Candidates id {id}). schema and definedBy are guesses: check them against the spec before using this file.\n"
@@ -45,7 +45,7 @@ def select_rows(xlsx, sheet="Candidates"):
     for need in ("id", "concept", "review_status", "ishaan_name", "james_name"):
         if need not in col:
             sys.exit(f"Candidates tab has no '{need}' column")
-    picked = [r for r in rows[1:] if r[col["review_status"]] == STATUS]
+    picked = [r for r in rows[1:] if str(r[col["review_status"]] or "").startswith(STATUS)]
     by_name, skipped = collections.defaultdict(list), []
     for r in picked:
         raw = r[col["ishaan_name"]] or r[col["james_name"]]

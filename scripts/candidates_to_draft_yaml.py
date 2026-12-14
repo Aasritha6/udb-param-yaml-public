@@ -15,7 +15,7 @@ not a bug -- it's an accurate reflection of what Candidates actually
 contains.
 
 By design this only processes rows where review_status is
-"expert-confirmed (Allen Baum + Umer)" (37 rows as of the Sep 30 sheet).
+review_status starting "expert-confirmed" (37 rows as of the Sep 30 sheet).
 The other ~310 rows are either already real UDB files (converting them
 would just reinvent what already exists) or unreviewed/flagged drafts
 (drafting YAML from content nobody has vetted yet is a worse idea than
@@ -47,7 +47,7 @@ from pathlib import Path
 
 import openpyxl
 
-DEFAULT_STATUS = "expert-confirmed (Allen Baum + Umer)"
+DEFAULT_STATUS = "expert-confirmed"   # matched as a prefix of the sheet's review_status
 
 
 def main():
@@ -84,7 +84,7 @@ def main():
     if args.status == "all":
         picked = data
     else:
-        picked = [r for r in data if r[col["review_status"]] == args.status]
+        picked = [r for r in data if str(r[col["review_status"]] or "").startswith(args.status)]
     print(f"Candidates rows selected (status={args.status!r}): {len(picked)}")
     if not picked:
         sys.exit("Nothing to draft for that status -- check --list-statuses.")

@@ -10,8 +10,8 @@ The measure of progress is a number that goes up: how many generated files match
 
 ## People and context
 
-- Owner: Aasrita, a student in the RVI LFX Fall 2026 mentorship. Mentor: Ajit Dingankar. Co-mentee: Debanjan (owns the Candidates cleanup, MISA rows 72-83). Earlier work by Ishaan (AI extraction pipeline) and James Ball (hand-written parameter YAML and the Python tools create_params.py / export_params_to_udb.py).
-- Mentor deliverables: (1) decide whether to modify James's script or build a direct writer from the Parms tab; (2) a repeatable way to import new UDB parameters into the sheet. Updates go to Ajit by email in plain paragraphs, no bullets, no bold, simple wording.
+- Owner: Aasrita, a student in the RVI LFX Fall 2026 mentorship. Mentor: see the LFX project page. Co-mentee: Debanjan (owns the Candidates cleanup, MISA rows 72-83). Earlier work by Ishaan (AI extraction pipeline) and James Ball (hand-written parameter YAML and the Python tools create_params.py / export_params_to_udb.py).
+- Mentor deliverables: (1) decide whether to modify James's script or build a direct writer from the Parms tab; (2) a repeatable way to import new UDB parameters into the sheet. Updates go to the mentor by email in plain paragraphs, no bullets, no bold, simple wording.
 - Using AI is allowed. Never paste an API key into chat or commit it. Use the ANTHROPIC_API_KEY environment variable only.
 
 ## Repo layout (udb-param-yaml/, laid out like Ishaan's param_extraction/)
@@ -20,14 +20,14 @@ The measure of progress is a number that goes up: how many generated files match
 - scripts/: every script. pipeline.py + agents/ = THE YAML pipeline, six roles (reader, structurer, writer, reviewer, evaluator, reporter);
   generate_udb_yaml_from_sheet.py = the reading/writing code the roles use (byte-identical output, checked every run); score_vs_udb.py; yaml_readiness.py;
   llm_structurer.py (optional Claude step); llm_backend.py (THE way every script reaches Claude: --llm off|cached|api|cli|auto, --dry-run N); compare_llm_policies.py; names.py (zero padding, same file as in udb-param-sheet-sync);
-  compare_groundtruth_vs_udb.py; groundtruth_to_yaml.py; candidates_to_draft_yaml.py (skeletons only, never present as finished); run_everything.py (35 steps, STATUS.md; step 1 applies data/reviews/allen.yaml to a local copy of the sheet, --no-review skips it); apply_review.py (a reviewer's written answers -> local *_DO_NOT_SEND.xlsx copy); extraction_to_yaml.py (extracted parameters -> YAML -> scored against UDB); make_answer_batches.py + import_batch_answers.py (Claude via Claude Code agents when there is no API key; leak-free batches); score_extraction_runs.py; paths.py (every folder path).
+  compare_groundtruth_vs_udb.py; groundtruth_to_yaml.py; candidates_to_draft_yaml.py (skeletons only, never present as finished); run_everything.py (35 steps, STATUS.md; step 1 applies data/reviews/review.yaml to a local copy of the sheet, --no-review skips it); apply_review.py (a reviewer's written answers -> local *_DO_NOT_SEND.xlsx copy); extraction_to_yaml.py (extracted parameters -> YAML -> scored against UDB); make_answer_batches.py + import_batch_answers.py (Claude via Claude Code agents when there is no API key; leak-free batches); score_extraction_runs.py; paths.py (every folder path).
 - scripts/james_route/: the route proposed to the mentor. original/ = James's exporter and shared_utils.py verbatim from docs-resources 3184f3f
   (never edit; SHA256SUMS + test guard them); export_params_to_udb_patched.py = 2 changes in one hunk (PATCH.diff), do NOT widen it;
   sheet_to_james_json.py; run_james_route.py (ROUTE_COMPARISON.md).
 - prompts/<version>/system.md: versioned Claude prompts (v1 produced data/saved_claude_answers/; v3_sheet, retrieved examples for the sheet, data/saved_claude_answers_v3_sheet/: 11/11/9 of 20 vs rules 11/12/9, optional).
 - data/: normative_rule_defs/ (frozen snapshot, upstream deleted it; the tag lookup needs it), saved_claude_answers/ (real answers, `--llm cached`).
-- generated_params/: the 32 YAML files of the latest kept run (Nov sheet + Allen's review) + REVIEW_NEEDED.txt. data/reviews/allen.yaml: Allen's written answers (cell edits with source) and open questions. results/: RESULTS_LOG.md and run_<date>/ (every output of that run).
-- tests/: unit tests (fixtures only; `bash tests/run_all.sh` runs them all). docs/: background (architecture, James route, Claude policy, reviews, history; EXPERIMENTS.md lists the side experiments; README_UNTIL_2026-11-25.md has every phase in detail; EMAIL_TO_AJIT_DRAFT.txt). FINAL_REPORT.md: the mentor summary, the recommendation (direct writer) and the questions for Allen. LICENSE: BSD-3-Clause-Clear.
+- generated_params/: the 32 YAML files of the latest kept run (Nov sheet + the reviewer's answers) + REVIEW_NEEDED.txt. data/reviews/review.yaml: the reviewer's written answers (cell edits with source) and open questions. results/: RESULTS_LOG.md and run_<date>/ (every output of that run).
+- tests/: unit tests (fixtures only; `bash tests/run_all.sh` runs them all). docs/: background (architecture, James route, Claude policy, reviews, history; EXPERIMENTS.md lists the side experiments; README_UNTIL_2026-11-25.md has every phase in detail). FINAL_REPORT.md: the mentor summary, the recommendation (direct writer) and the questions for the reviewer. LICENSE: BSD-3-Clause-Clear.
 - .claude/skills/udb-yaml/SKILL.md: the improvement loop as a Claude Code skill (`/udb-yaml`).
 
 ## Commands (Ubuntu / WSL, from udb-param-yaml/)
@@ -51,7 +51,7 @@ Expected inputs next to the repo: ../SHEET.xlsx, ../riscv-unified-db (git clone 
 2. Never edit the shared Parm SIG sheet. Write a new copy (synced_DO_NOT_SEND.xlsx) and let the owner decide.
 3. Never invent extension names, versions, parameter names or legal values. When the source does not say, flag it in REVIEW_NEEDED.txt.
 4. Every file the generator writes must validate against spec/schemas/param_schema.json. Validity is a weak test: score against the real UDB file as well.
-5. long_name is the parameter name (Ajit said the Parms tab can keep the name as the long name; relayed by Aasrita on 2026-10-11, not seen in writing). Do not make up other long names. If the Parms tab has a "Long name" column and the cell is filled, that cell is used (flagged). Never take long_name from UDB for sheet output.
+5. long_name is the parameter name (the mentor said the Parms tab can keep the name as the long name; relayed by Aasrita on 2026-10-11, not seen in writing). Do not make up other long names. If the Parms tab has a "Long name" column and the cell is filled, that cell is used (flagged). Never take long_name from UDB for sheet output.
 6. Keep prompts versioned (prompts/vN/), log each prompt change with its score in results/, and keep the best one.
 7. Keep changes small and rerun the score after each. Do not rewrite working scripts without a reason.
 8. Keep files and docs short and plain. No marketing wording.
@@ -77,7 +77,7 @@ Expected inputs next to the repo: ../SHEET.xlsx, ../riscv-unified-db (git clone 
 - Claude step on the Oct 16 sheet (real run, saved in saved_claude_answers/), 20 scored rows: rules only 11/20 definedBy, 7/20 schema; Claude on every row 7/20, 8/20; `--llm-policy when-unsure` (the default then; fill-gaps since 2026-12-01) 11/20, 8/20. Small sample; the policy was written after seeing the rows.
 - The sheet now spells HPM_COUNTER03..09_WIDTH (mentor's request); UDB's files are still HPM_COUNTER3..9_WIDTH.
 
-- Step 32 (2026-12-08): Allen's answers (VLEN min 32, MCONFIGPTR Sm >= 1.12.0, SV57x5 -> x4) in allen.yaml: 14/20, 10/20, 9/20; reviewer 9/19/4;
+- Step 32 (2026-12-08): the reviewer's answers (VLEN min 32, MCONFIGPTR Sm >= 1.12.0, SV57x5 -> x4) in review.yaml: 14/20, 10/20, 9/20; reviewer 9/19/4;
   readiness 8 of 32; James patched 31/32 (drops the version); fill-gaps = rules; agent's 3 changed rows not rerun. Kept run results/run_2026-12-08/.
 - Hybrid (2026-12-01): --llm-policy fill-gaps is the default policy: Claude writes only a field the rules left empty (empty schema or the
   extension-I fallback), never replaces a rule answer. Saved answers: 13/20, 9/20, 8/20 = rules; when-unsure 13/7/6 (it replaced VSXLEN/VUXLEN schemas).
@@ -88,10 +88,10 @@ Expected inputs next to the repo: ../SHEET.xlsx, ../riscv-unified-db (git clone 
   the split, 0/20 identical, 0/13 requirements, 13 of 20 renamed in UDB, reviewer accept = matches UDB), run_everything's expected column refreshed.
 - Step 29 (2026-11-29): 'If X unimplemented then ... else if Y ...' -> X only; definedBy 13/20 (both 8/20); benchmark 193/225 unchanged.
   FINAL_REPORT.md says why each other row differs (sheet cells or owners' decisions).
-- Step 28 (2026-11-29): Allen's later answers in allen.yaml (IMPLEMENTED deleted, no copy, 6 PMLEN booleans SUPPORTED_PMLEN_SMMPM7/16 ...);
-  WARL code sets written as a string enum as written (Allen, meeting, relayed). 32 files; 12/20, 9/20, 8/20; reviewer 8/20/4; readiness 8/32;
+- Step 28 (2026-11-29): the reviewer's later answers in review.yaml (IMPLEMENTED deleted, no copy, 6 PMLEN booleans SUPPORTED_PMLEN_SMMPM7/16 ...);
+  WARL code sets written as a string enum as written (the reviewer, meeting, relayed). 32 files; 12/20, 9/20, 8/20; reviewer 8/20/4; readiness 8/32;
   UDB test:schema 32/32, but MXLEN as a string makes UDB's condition check fail for HGATP and PMLEN files (18/28 without the 4 empty schemas).
-- Final check (step 27, 2026-11-25): every number below rerun on the Nov sheet (raw fingerprint 53f1d336e8b4) + allen.yaml at UDB 5d1ded1f, same
+- Final check (step 27, 2026-11-25): every number below rerun on the Nov sheet (raw fingerprint 53f1d336e8b4) + review.yaml at UDB 5d1ded1f, same
   (35 of 35 OK). Fixed with tests: reviewer flags a draft with no real file whose name is one letter from a real UDB name (MCOUNTINIBIT_IMPLEMENTED
   -> review; reviewer now 8/18/7); apply_review.py stops on a repeated row id. The reviewed copy's fingerprint changes on every save (openpyxl
   writes a timestamp): compare runs by the raw sheet's fingerprint. FINAL_REPORT.md has the open questions with their owners.
@@ -109,7 +109,7 @@ Expected inputs next to the repo: ../SHEET.xlsx, ../riscv-unified-db (git clone 
   rejected every saved answer (it keyed on the UDB examples): it now compares a fingerprint of the row's cells (cells_sha, stored in _meta; the
   Oct 16 answers were fingerprinted from the Oct 16 sheet) -> Oct 16 sheet reproduces Claude-every-row 7/20, 8/20 again; Nov sheet: 19 answers
   replayed, 6 stale; 'or' / 'not' now block only the clause holding the condition (U005 is again allOf [Sm, MCOUNTINHIBIT_IMPLEMENTED == true],
-  as its cell states; the circularity stays a question for Allen); negation is case-insensitive, handles 'S-mode' and 'X not implemented',
+  as its cell states; the circularity stays a question for the reviewer); negation is case-insensitive, handles 'S-mode' and 'X not implemented',
   works inside 'any of' groups, and ignores 'if ...' value rules; '≤' / '≥' flagged (U167, U196); '... 31 (inclusive)' read; 'Boolean
   (true/false)' not flagged; a split Name does not share one UDB file in scoring; write_yaml_files refuses to clear a folder it did not write.
   Scores unchanged (8/20; 9/17/7; benchmark 193/225; Oct 16 11/12/9); UDB-native unchanged. Readiness 9 of 33.
@@ -117,8 +117,8 @@ Expected inputs next to the repo: ../SHEET.xlsx, ../riscv-unified-db (git clone 
   definedBy condition 23/33, but 26/26 without the 7 empty-schema files (an empty schema breaks UDB's solver for every file that shares its
   extension; the report now gives both); idl_type 22/33 (the 7 empty schemas, and 4 arrays UDB's own array files fail the same way).
   run_everything 35 of 35 OK, none skipped. Candidates AI drafts: UDB's own validation 37/37.
-- Step 24 (2026-11-24): Nov sheet + Allen's written review (data/reviews/allen.yaml: only what he wrote; where his 11-07 email and his Nov sheet edits disagree, nothing applied and a question listed). Changes U005 only: MCOUNTINHIBIT_MASK / _VALUE as arrays of 32 booleans, bit 1 false, allOf [Sm, MCOUNTINHIBIT_IMPLEMENTED]. Score unchanged 8/20 (no real UDB file for those two). 
-- Before that (Nov sheet with Allen's edits, 33 Yes rows, UDB 5d1ded1f of 2026-11-19, step 23): 33/33 valid; definedBy 12/20, schema 9/20, both 8/20; reviewer 9/17/7. WARL-code cells ({ro1, ro2, rw}) are NOT ENCODED on purpose (question for Allen); same-Name rows split by row id (PMLEN .7/.16). Results as one spreadsheet: scripts/results_to_xlsx.py.
+- Step 24 (2026-11-24): Nov sheet + the reviewer's written review (data/reviews/review.yaml: only what he wrote; where his 11-07 email and his Nov sheet edits disagree, nothing applied and a question listed). Changes U005 only: MCOUNTINHIBIT_MASK / _VALUE as arrays of 32 booleans, bit 1 false, allOf [Sm, MCOUNTINHIBIT_IMPLEMENTED]. Score unchanged 8/20 (no real UDB file for those two). 
+- Before that (Nov sheet with the reviewer's edits, 33 Yes rows, UDB 5d1ded1f of 2026-11-19, step 23): 33/33 valid; definedBy 12/20, schema 9/20, both 8/20; reviewer 9/17/7. WARL-code cells ({ro1, ro2, rw}) are NOT ENCODED on purpose (question for the reviewer); same-Name rows split by row id (PMLEN .7/.16). Results as one spreadsheet: scripts/results_to_xlsx.py.
 - Extracted parameters (Ishaan's parameters.csv, 199 rows, data/extraction_ishaan_v3/) -> YAML, rules only (2026-11-24, UDB 5d1ded1f): 199/199 valid; of the 71 names UDB has, definedBy 32/71, schema 31/71, both 24/71 (dev 16/45, held-out 8/26). Tried and dropped: schema from UDB naming conventions (no gain, 2 wrong). Claude v3 (agents, batches where no parameter sees its own or a sibling's real file, saved): both 43/71 (definedBy 53, schema 56; dev 26/45, held-out 17/26). Earlier runs with a sibling leak gave 45-46 (vote and v3_extraction no gain there). Claude given ONLY the name gets 41/71: mostly memory. Without memory (30 rows the name-only probe misses): v3 6/30, rules 0/30. Never put two parameters in one agent batch when one's examples show the other's real file or a sibling's (make_answer_batches.py checks).
 - Before that (Oct 16 sheet, UDB cadd46e2 of 2026-10-31): 28/28 valid; definedBy 11/20, schema 12/20, both 9/20; reviewer 10 accept, 13 review, 5 reject (5 empty schemas); readiness 10 of 28 ready. "{32, 64}" plus "implementation support" in the row is written as UDB's array of supported values (step 14). Set notation "{32, 64}" is read as an integer enum (text after it flagged).
 - An empty schema passes param_schema.json: never report "valid" without the reviewer's verdicts.

@@ -96,7 +96,7 @@ HINT_XLEN_REDUCTION_BEHAVIOR: [extension resolved from real tagged normative rul
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
 
 MXLEN: [extension resolved from real tagged normative rule, not a guess]
-  - legal_values [medium]: WARL codes '{ro1,ro2}' kept as written, as Allen asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
+  - legal_values [medium]: WARL codes '{ro1,ro2}' kept as written, as the reviewer asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
 
 XSTATUS_SXLEN:
@@ -105,7 +105,7 @@ XSTATUS_SXLEN:
   - conditions [tag found but not usable]: tag 'norm:mxlen_sxlen' was not found in normative_rule_defs (typo, or the folder is missing). Falling back to free text.
   - conditions [prose mapped to an extension]: S-mode -> S (UDB extensions U, S and Sm are the user, supervisor and machine privilege levels). Confirm.
   - conditions [NOT ENCODED, value rule]: ['SXLEN ≤ MXLEN'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
-  - legal_values [medium]: WARL codes '{ro1, ro2, rw}' kept as written, as Allen asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
+  - legal_values [medium]: WARL codes '{ro1, ro2, rw}' kept as written, as the reviewer asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
 
 XSTATUS_UXLEN:
@@ -115,7 +115,7 @@ XSTATUS_UXLEN:
   - conditions [medium, free-text fallback]: Text is 'If U-mode unimplemented then ... else ...': written as U-mode only; the other extensions (['S-mode']) sit in the later value rules. Confirm.
   - conditions [prose mapped to an extension]: U-mode -> U (UDB extensions U, S and Sm are the user, supervisor and machine privilege levels). Confirm.
   - conditions [NOT ENCODED, value rule]: ['UXLEN ≤ SXLEN', 'UXLEN ≤ MXLEN'] -- a comparison on an XLEN that limits the values ('... then {..} else {..}'), not when the parameter exists. Not written; check by hand.
-  - legal_values [medium]: WARL codes '{ro1, ro2, rw}' kept as written, as Allen asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
+  - legal_values [medium]: WARL codes '{ro1, ro2, rw}' kept as written, as the reviewer asked in a meeting (relayed, not in writing). They are not UDB's standard codes and not the values UDB uses for this parameter; review before a UDB pull request.
   - long_name [set to the parameter name]: mentor decision for the Parms tab; replace later if real long names are written
 
 SUPPORTED_PMLEN_SMMPM7:

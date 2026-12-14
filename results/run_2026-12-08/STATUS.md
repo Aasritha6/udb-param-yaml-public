@@ -2,9 +2,9 @@
 
 37 of 37 steps OK, 0 skipped, 0 failed.
 
-| step | result | what it printed | seen in my test run (2026-12-08: Nov sheet + Allen's 12-08 answers, UDB 5d1ded1f) |
+| step | result | what it printed | seen in my test run (2026-12-08: Nov sheet + the reviewer's 12-08 answers, UDB 5d1ded1f) |
 |---|---|---|---|
-| 1. Reviewer's written answers (data/reviews/allen.yaml) applied to a LOCAL COPY of the sheet; every sheet step below reads that copy | OK | REVIEW APPLIED: 20 cells changed | REVIEW APPLIED: 20 cells changed |
+| 1. Reviewer's written answers (data/reviews/review.yaml) applied to a LOCAL COPY of the sheet; every sheet step below reads that copy | OK | REVIEW APPLIED: 20 cells changed | REVIEW APPLIED: 20 cells changed |
 | 2. Sheet (Yes rows) to UDB YAML + schema check | OK | Validated: 32/32 valid | Validated: 32/32 valid |
 | 3. Score vs real UDB files | OK | compared 20 / definedBy 14/20 / schema 10/20 / both 9/20 | compared 20 / definedBy 14/20 / schema 10/20 / both 9/20 |
 | 4. Role-based pipeline: reader -> structurer -> writer -> reviewer -> evaluator -> reporter (files identical to step 1) | OK | PIPELINE: 32 files, 32/32 pass the schema, 32/32 identical to the plain generator / vs real UDB: definedBy 14/20, schema 10/20, both 9/20 / reviewer: 9 accept, 19 review, 4 reject | PIPELINE: 32 files, 32/32 pass the schema, 32/32 identical to the plain generator / vs real UDB: definedBy 14/20, schema 10/20, both 9/20 / reviewer: 9 accept, 19 review, 4 reject |

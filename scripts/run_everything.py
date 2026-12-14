@@ -12,7 +12,7 @@ It expects (change with the options below):
     ../SHEET.xlsx                    the Parm SIG sheet snapshot
     ../riscv-unified-db              git clone --depth 1 https://github.com/riscv/riscv-unified-db
 Optional (a step is SKIPPED, not failed, if missing):
-    ../ground_truth.json             Ajit's answer key
+    ../ground_truth.json             the mentor's answer key
     ../attachments/james_params_regenerated.json
 
 Everything is written to ../attachments/udb-param-yaml/run_YYYY-MM-DD/ (next to this repo, not inside it), with STATUS.md as the one-page summary.
@@ -48,7 +48,7 @@ def main():
     ap.add_argument("--udb", default=str(WORKSPACE / "riscv-unified-db"))
     ap.add_argument("--gt", default=str(WORKSPACE / "ground_truth.json"))
     ap.add_argument("--james", default=str(WORKSPACE / "attachments" / "james_params_regenerated.json"))
-    ap.add_argument("--review", default=str(HERE.parent / "data" / "reviews" / "allen.yaml"),
+    ap.add_argument("--review", default=str(HERE.parent / "data" / "reviews" / "review.yaml"),
                     help="reviewer's written answers applied to a local copy of the sheet first (apply_review.py)")
     ap.add_argument("--no-review", action="store_true", help="use the sheet exactly as it is")
     a = resolve_paths(ap.parse_args())
@@ -81,7 +81,7 @@ def main():
     gen_dir = out / "yaml_yes_rows"
     if not a.no_review and Path(a.review).exists():
         reviewed = str(out / "SHEET_reviewed_DO_NOT_SEND.xlsx")
-        step("Reviewer's written answers (data/reviews/allen.yaml) applied to a LOCAL COPY of the sheet; every sheet step below reads that copy",
+        step("Reviewer's written answers (data/reviews/review.yaml) applied to a LOCAL COPY of the sheet; every sheet step below reads that copy",
              [py, "apply_review.py", "--xlsx", a.sheet, "--review", a.review, "-o", reviewed],
              r"REVIEW APPLIED: \d+ cells changed", "REVIEW APPLIED: 20 cells changed")
         a.sheet = reviewed
@@ -203,7 +203,7 @@ def main():
     ok = sum(1 for r in results if r[1] == "OK"); bad = [r for r in results if r[1] == "FAILED"]
     lines = [f"# Status {datetime.date.today()}", "",
              f"{ok} of {len(results)} steps OK, {sum(1 for r in results if r[1] == 'SKIPPED')} skipped, {len(bad)} failed.", "",
-             "| step | result | what it printed | seen in my test run (2026-12-08: Nov sheet + Allen's 12-08 answers, UDB 5d1ded1f) |", "|---|---|---|---|"]
+             "| step | result | what it printed | seen in my test run (2026-12-08: Nov sheet + the reviewer's 12-08 answers, UDB 5d1ded1f) |", "|---|---|---|---|"]
     lines += [f"| {n} | {s} | {h.replace('|', '/')} | {e.replace('|', '/')} |" for n, s, h, e in results]
     lines += ["", "A number that differs from the last column is not an error by itself: your sheet or UDB checkout may be from a different day.",
               "If a step FAILED, open its .log file in this folder.", "",

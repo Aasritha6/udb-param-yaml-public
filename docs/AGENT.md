@@ -25,11 +25,11 @@ the errors back (at most 3 submits, 10 turns per row). A field that never passes
 - Saved answers (`data/saved_agent_answers/`) are keyed by the cells fingerprint and prompt version; `--llm cached` replays only an exact
   match. `--max-cost`, `--dry-run N`, `--resume`.
 
-## Real results (2026-12-03, Nov sheet + allen.yaml, UDB 5d1ded1f, claude-sonnet-5-5 via `claude -p`, effort medium)
+## Real results (2026-12-03, Nov sheet + review.yaml, UDB 5d1ded1f, claude-sonnet-5-5 via `claude -p`, effort medium)
 
 Sheet, 20 rows with a real UDB file (`results/run_2026-12-03/agent_writer/AGENT_REPORT.md`):
 
-2026-12-08: these are the 2026-12-03 numbers, before Allen's 12-08 answers changed 3 rows (VLEN, MCONFIGPTR_VALUE, HGATP_MODE_SV57x4). Replaying them now gives agent alone 12/6/6 with 6 fields not run (no saved answer for the changed cells), so it is not a fair comparison until those 3 rows are rerun (`--resume`, a few cents). The rules are now 14/10/9.
+2026-12-08: these are the 2026-12-03 numbers, before the reviewer's 12-08 answers changed 3 rows (VLEN, MCONFIGPTR_VALUE, HGATP_MODE_SV57x4). Replaying them now gives agent alone 12/6/6 with 6 fields not run (no saved answer for the changed cells), so it is not a fair comparison until those 3 rows are rerun (`--resume`, a few cents). The rules are now 14/10/9.
 
 | writer | definedBy | schema | both |
 |---|---|---|---|

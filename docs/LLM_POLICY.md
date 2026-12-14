@@ -13,9 +13,9 @@ Rules first. Claude writes a field only where the rules gave nothing: an empty s
 doubtful one. Every field that ends up different from the rules' file is marked "llm: AI DRAFT for <fields>" in
 REVIEW_NEEDED.txt. Why the change: on the Nov sheet `when-unsure` let Claude replace the VSXLEN and VUXLEN schemas that the rules had right.
 
-Nov sheet + Allen's answers, UDB 5d1ded1f, saved answers (18 replayed, 6 stale), 20 scored rows:
+Nov sheet + the reviewer's answers, UDB 5d1ded1f, saved answers (18 replayed, 6 stale), 20 scored rows:
 
-2026-12-08 (after Allen's 12-08 answers, same saved answers): rules 14/10/9; fill-gaps 14/10/9 = rules, Claude fills the 2 empty schemas it can (rejects 4 -> 2); 15 answers replayed, 8 stale. The table below is from 2026-12-01.
+2026-12-08 (after the reviewer's 12-08 answers, same saved answers): rules 14/10/9; fill-gaps 14/10/9 = rules, Claude fills the 2 empty schemas it can (rejects 4 -> 2); 15 answers replayed, 8 stale. The table below is from 2026-12-01.
 
 | route | definedBy | schema | both |
 |---|---|---|---|

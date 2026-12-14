@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Ajit's ask: generate one YAML file for each parameter in ground_truth.json and verify
+The mentor's ask: generate one YAML file for each parameter in ground_truth.json and verify
 that they conform to UDB's param_schema.json.
 
     python scripts/groundtruth_to_yaml.py --gt ground_truth.json --udb <riscv-unified-db clone> -o out_groundtruth

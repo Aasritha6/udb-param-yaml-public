@@ -8,14 +8,14 @@ Rows of the Parm SIG sheet with Assessment = Yes become RISC-V UDB parameter YAM
 and a number that says how close they are to the real UDB files.
 
 ## People
-Aasrita (owner; RVI LFX Fall 2026 mentee). Mentor: Ajit Dingankar. Allen Baum edits the sheet and reviews (U099 split into U099/U099m/U099s; MISA parameters;
+Aasrita (owner; RVI LFX Fall 2026 mentee). Mentor: see the LFX project page. The sheet reviewer edits the sheet and reviews (U099 split into U099/U099m/U099s; MISA parameters;
 asked for a "class" column). Debanjan owns the Candidates cleanup and the MISA rows. Earlier work: Ishaan (AI extraction pipeline, ground_truth.json),
 James Ball (hand-written parameter YAML and the original exporter).
 
-## State now (Nov sheet 53f1d336e8b4 + Allen's written review, UDB 5d1ded1f; step 28, 2026-11-29)
-- Step 28: Allen's later answers applied (allen.yaml): MCOUNTINHIBIT_IMPLEMENTED deleted, VALUE "no copy" requirement, 6 PMLEN booleans with his
+## State now (Nov sheet 53f1d336e8b4 + the reviewer's written review, UDB 5d1ded1f; step 28, 2026-11-29)
+- Step 28: the reviewer's later answers applied (review.yaml): MCOUNTINHIBIT_IMPLEMENTED deleted, VALUE "no copy" requirement, 6 PMLEN booleans with his
   names; WARL codes kept as written (meeting). 32 files, 32/32 valid, UDB test:schema 32/32; 12/20, 9/20, 8/20; reviewer 8/20/4; readiness 8/32.
-  Kept run: `results/run_2026-11-29/`. Trap found: MXLEN as a string breaks UDB's XLEN-dependent condition checks (HGATP, PMLEN): Allen chose the codes; note it before any UDB PR.
+  Kept run: `results/run_2026-11-29/`. Trap found: MXLEN as a string breaks UDB's XLEN-dependent condition checks (HGATP, PMLEN): the reviewer chose the codes; note it before any UDB PR.
   Step 29: one reading rule, definedBy 13/20 (both 8/20, benchmark unchanged). The lines below are step 27.
 - Final check (step 27): every number rerun and the same; reviewer now 8 accept / 18 review / 7 reject (MCOUNTINIBIT_IMPLEMENTED, a one-letter
   typo of a real UDB name, is 'review', not 'accept'); apply_review.py stops on a repeated row id. No reading rule changed; nothing honest
@@ -26,20 +26,20 @@ James Ball (hand-written parameter YAML and the original exporter).
 - A second independent review (step 26) found no regression; its fixes are in CLAUDE.md. The sheet Claude step replays a saved answer only when the
   row's cells are the same as when it was saved (cells_sha): on the Nov sheet 19 replay, 6 are stale. Claude on every row: 8/20 definedBy, 7/20
   schema vs rules 12/20, 9/20. A fresh run (`--llm cli`) would answer the 6 changed rows.
-- Allen's written answers live in `data/reviews/allen.yaml` (cell edits with their source, plus open questions). `run_everything.py` step 1
+- The reviewer's written answers live in `data/reviews/review.yaml` (cell edits with their source, plus open questions). `run_everything.py` step 1
   applies them to a local copy (`SHEET_reviewed_DO_NOT_SEND.xlsx` in the run folder); every sheet step reads the copy. Add his next answers there.
   Applied: U005m/U005v as arrays of 32 booleans, bit 1 false, extension Sm (his 11-07 email, the YAML he said looks OK). Asked, not applied:
   whether 'copy' is allowed for U005, the circular MCOUNTINHIBIT_IMPLEMENTED condition, the WARL codes, the PMLEN names.
 
-## Before the review (Nov sheet with Allen's edits, UDB 5d1ded1f of 2026-11-19; step 23, 2026-11-24)
+## Before the review (Nov sheet with the reviewer's edits, UDB 5d1ded1f of 2026-11-19; step 23, 2026-11-24)
 - 33 Yes rows -> 33 files, 33/33 pass param_schema.json (`generated_params/`). vs the 20 real files the sheet points to: definedBy 12/20, schema 9/20, both 8/20.
   Reviewer 9 accept, 17 review, 7 reject. One spreadsheet per run for reviewers: `results/run_2026-11-24/pipeline/RESULTS.xlsx` (scripts/results_to_xlsx.py).
 - The sheet now writes some CSR fields in WARL codes (MXLEN '{ro1,ro2}', xstatus_sxlen / xstatus_uxlen '{ro1, ro2, rw}', 'ro0' in Conditions). Not encoded on purpose:
-  what each code means as a parameter value is a question for Allen. That is why MXLEN's schema no longer matches (8/20, not 9/20).
+  what each code means as a parameter value is a question for the reviewer. That is why MXLEN's schema no longer matches (8/20, not 9/20).
 - PMLEN is 6 rows, two per Name (U099.7 / U099.16 ...): written as MSECCFG_PMM_7 / _16, MENCFG_PMM_7 / _16, SSENCFG_PMM_7 / _16 (row-id number appended, flagged).
-  Allen's intended names are SUPPORTED_PMLEN_SMMPM7/16, SMNPM7/16, SSNPM7/16; the sheet does not give them. UDB has 3 arrays instead.
-- U005 is two rows now (U005m, U005v) with Legal Values '{0,1}' and 'bit 1 must be 0' in Conditions: written as given and flagged; Allen's array form
-  (results/allen_u005/) needs 'array of 32 booleans; bit 1 is false' in Legal Values.
+  The reviewer's intended names are SUPPORTED_PMLEN_SMMPM7/16, SMNPM7/16, SSNPM7/16; the sheet does not give them. UDB has 3 arrays instead.
+- U005 is two rows now (U005m, U005v) with Legal Values '{0,1}' and 'bit 1 must be 0' in Conditions: written as given and flagged; the reviewer's array form
+  (a local test run, not in this copy) needs 'array of 32 booleans; bit 1 is false' in Legal Values.
 - Unseen test: 3 of the 88 (MSTATEEN1..3_SE0_TYPE) were renamed in UDB after cadd46e2; `--allow-missing` drops them: v3 siblings excluded 18/85.
 - Extracted parameters -> YAML (James's ask via Debanjan, 2026-11-24): `scripts/extraction_to_yaml.py` on Ishaan's parameters.csv (199 rows). Rules only:
   199/199 valid; the 71 names UDB has: both 24/71 (definedBy 32, schema 31; dev 16/45, held-out 8/26). Claude v3 (answers from Claude Code agents,
@@ -66,18 +66,18 @@ byte-identical on every run. Every folder path is in `scripts/paths.py`.
    (`tests/test_docs.py` checks that `generated_params/` equals the newest `results/run_*/pipeline/yaml/`; without the second copy run_everything fails); `git add -f` it: yaml/ folders under results/run_* are git-ignored).
 
 ## Next (in order of what moves the result)
-1. Allen's answers to the open questions in `data/reviews/allen.yaml` (WARL codes ro1/ro2/rw for MXLEN, SXLEN, UXLEN; whether 'copy' is
+1. The reviewer's answers to the open questions in `data/reviews/review.yaml` (WARL codes ro1/ro2/rw for MXLEN, SXLEN, UXLEN; whether 'copy' is
    allowed for U005; the circular MCOUNTINHIBIT_IMPLEMENTED condition; the PMLEN names; the MCOUNTINIBIT typo). Add each answer there as an
    edit with its source and rerun. Then the sheet: the readiness report (Nov sheet + review) lists 23 rows that need cells (6 Conditions,
    10 Conditions + Legal Values, 7 Legal Values); the 7 rejected files (empty schema: MHARTID, VFREDUSUM_NODE_ROUNDING_PRECISION,
-   SENVCFG/HENVCFG_CBIE_LEGAL, and the 3 WARL-code rows) need Legal Values from the sheet owners (Ajit, Allen). Ask rather than guess.
+   SENVCFG/HENVCFG_CBIE_LEGAL, and the 3 WARL-code rows) need Legal Values from the sheet owners (the mentor, the reviewer). Ask rather than guess.
 2. Sets of supported values: DONE for SXLEN, UXLEN, VSXLEN, VUXLEN (step 14, keyed on "implementation support" in the sheet text, own rows).
    Still open: SUPPORTED_PMLEN_* (arrays in UDB) once the PMLEN row is split; ask the sheet owners whether "implementation support" is the wording they mean.
-3. `requirements:` blocks (for example `MUTABLE_MISA_A -> MISA_CSR_IMPLEMENTED`, from Allen's MISA note): not written yet. (Version constraints are now read from Conditions, step 16.)
+3. `requirements:` blocks (for example `MUTABLE_MISA_A -> MISA_CSR_IMPLEMENTED`, from the reviewer's MISA note): not written yet. (Version constraints are now read from Conditions, step 16.)
 4. DONE: `scripts/benchmark_groundtruth.py` (225 rows derived from the real files; tests the reader, not the sheet): definedBy 213/225, schema 198/225,
    both 193/225 (dev 129/150, held-out 64/75). Parameter conditions done (step 15: 9/19; 6 of the rest differ only by `reason`). Versions done (step 16: 5/5). Nested "any of"/"none of" inside "and" done (step 17, dev definedBy 145/150).
    Dev failures left (2026-11-03), none fixable without fitting: `default` keys (9) and `reason` text (5) are in no sheet cell; typed array items
-   tried and reverted (B7: UDB's own files disagree, sheet 9 -> 7); boolean arrays: the plain form (3: H/M/SCOUNTENABLE_EN) is read since step 22 (Allen's U005 form); the 2 with per-item `const` (COUNTINHIBIT_EN,
+   tried and reverted (B7: UDB's own files disagree, sheet 9 -> 7); boolean arrays: the plain form (3: H/M/SCOUNTENABLE_EN) is read since step 22 (the reviewer's U005 form); the 2 with per-item `const` (COUNTINHIBIT_EN,
    HPM_COUNTER_EN) and "uint64, not 0" (1) have no sheet wording and the renderer writes them empty; "64-bit unsigned integer" (2) is the renderer's phrase only. '>' param conditions: 0 dev failures. requirements blocks:
    no score measures them and no sheet cell holds them. Rerun the benchmark after every reader change; a gain on the 20 sheet rows that loses here is overfitting.
 5. Description-only benchmark done (`scripts/benchmark_description_only.py`, prompts v2 and v3, ACCURACY_IMPROVEMENT.md D1-D4): at UDB cadd46e2, when the answers were made: v3 dev both 118/150, held-out 62/75.

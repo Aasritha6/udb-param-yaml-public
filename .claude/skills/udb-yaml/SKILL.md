@@ -14,7 +14,7 @@ Inputs sit next to this repo: `../SHEET.xlsx` (the newest sheet), `../riscv-unif
 git -C ../riscv-unified-db log -1 --format='%h %ad' --date=short
 python scripts/run_everything.py
 ```
-Step 1 applies the reviewer's written answers (`data/reviews/allen.yaml`) to a local copy of the sheet
+Step 1 applies the reviewer's written answers (`data/reviews/review.yaml`) to a local copy of the sheet
 (`SHEET_reviewed_DO_NOT_SEND.xlsx` in the run folder); every sheet step reads that copy (`--no-review` uses the raw sheet).
 Report the step lines that are not OK, and every number that differs from the "seen in my test run" column. A different number is not
 an error by itself (newer sheet or UDB); say which input changed. The UDB-native step is SKIPPED without UDB's Ruby tools; that is fine.
@@ -28,7 +28,7 @@ An empty schema passes `param_schema.json`: never call a file good without the r
 
 ## 3. Change ONE thing
 Pick from `AGENT_HANDOFF.md` "Next", or what the user asked. First decide where the fix belongs (`ACCURACY_IMPROVEMENT.md`, diagnosis table):
-- **A reviewer answered in writing** (Allen, Ajit): add the answer to `data/reviews/allen.yaml` as an edit (row id, column, replace or
+- **A reviewer answered in writing** (a mentor or the sheet reviewer): add the answer to `data/reviews/review.yaml` as an edit (row id, column, replace or
   prepend, value, source with date and quote). Apply only what they wrote. If it contradicts their newer sheet edits, do not apply it:
   add it under `questions`. Never edit any `.xlsx`.
 - **The sheet itself is missing something**: write the exact cell text for the user to send to the sheet owners; do not edit any `.xlsx`.

@@ -29,5 +29,5 @@
   "evaluator",
   "reporter"
  ],
- "note": "Step 32: Allen's 2026-12-08 answers: VLEN min 32 (RVA23), MCONFIGPTR Sm >= 1.12.0, HGATP_MODE_SV57x5 typo -> x4; VLEN definedBy V vs UDB Zvl32b still open"
+ "note": "Step 32: the reviewer's 2026-12-08 answers: VLEN min 32 (RVA23), MCONFIGPTR Sm >= 1.12.0, HGATP_MODE_SV57x5 typo -> x4; VLEN definedBy V vs UDB Zvl32b still open"
 }

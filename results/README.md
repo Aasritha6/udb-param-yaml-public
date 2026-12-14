@@ -22,9 +22,8 @@
 - `run_2026-11-07/v4/` — D7 batch runs of prompts v3 and v4 (`--llm cli`): dev, held-out, unseen, each normal and siblings excluded, with logs.
 - `run_2026-11-09/v4/` — D7 replays from the saved answers (0 calls): the numbers in BENCHMARK.md, "Prompt v4"; `STATUS.md`.
 - `run_2026-11-09/csr_hint/` — D8 CSR definedBy hint: call runs (dev/, held-out/, unseen/ with logs) and replays (bench/, unseen_all/).
-- `allen_u005/` — Allen's U005 review (step 22): the two YAML files from a local test copy of the sheet, UDB's own validation, README.md.
 - `run_2026-11-25/` — step 25 (review fixes): `pipeline/` (the kept run: yaml/ is `generated_params/`, `RESULTS.xlsx`), `udb_native/` (UDB's own validation, V2), `STATUS.md` (35 of 35 OK).
-- `run_2026-11-24/` — the Nov sheet (Allen's edits, 33 Yes rows) on UDB 5d1ded1f: `pipeline/` (the kept run with Allen's review applied,
+- `run_2026-11-24/` — the Nov sheet (the reviewer's edits, 33 Yes rows) on UDB 5d1ded1f: `pipeline/` (the kept run with the reviewer's answers applied,
   step 24: yaml/ is `generated_params/`, `RESULTS.xlsx` one row per file), `STATUS.md` (34 of 35 OK, 1 skipped), `benchmark_groundtruth/`,
   `desc_only_unseen/`, and the optional extracted-parameters routes `extraction/` (rules, E1) and `extraction_ai/` (Claude v3, E3).
 - `run_2026-11-10/` — R1 review fixes: `STATUS.md` (29 of 29 OK) and `udb_native/UDB_NATIVE_CHECK.md` (28/28 accepted); LN1 `long_names/` (LONG_NAMES.md, long_names.json: dev rows only in detail); T1 `candidates_triage/triage.json` (held-out totals, Candidates per row).

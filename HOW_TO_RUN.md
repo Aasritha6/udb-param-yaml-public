@@ -37,7 +37,7 @@ UDB checkout may be newer. A FAILED step has a `.log` file in the same folder.
 ## 3. The YAML pipeline alone
 ```bash
 python scripts/pipeline.py --xlsx ../SHEET.xlsx --udb ../riscv-unified-db -o out/pipeline
-python scripts/apply_review.py --xlsx ../SHEET.xlsx --review data/reviews/allen.yaml -o ../SHEET_reviewed_DO_NOT_SEND.xlsx   # Allen's answers on a local copy
+python scripts/apply_review.py --xlsx ../SHEET.xlsx --review data/reviews/review.yaml -o ../SHEET_reviewed_DO_NOT_SEND.xlsx   # The reviewer's answers on a local copy
 python scripts/results_to_xlsx.py --run out/pipeline --udb ../riscv-unified-db -o out/pipeline/RESULTS.xlsx   # the run as one spreadsheet, for reviewers
 python scripts/extraction_to_yaml.py --udb ../riscv-unified-db -o out/extraction [--llm cli]                  # extracted parameters -> YAML -> scored against UDB
 # Claude without an API key or `claude -p` login (Claude Code agents, one per batch file; then replay with --llm cached):

@@ -948,7 +948,7 @@ def main_unseen(a, mode, meter):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--xlsx", help="the sheet (normally the local copy with data/reviews/allen.yaml applied)")
+    ap.add_argument("--xlsx", help="the sheet (normally the local copy with data/reviews/review.yaml applied)")
     ap.add_argument("--udb", required=True)
     ap.add_argument("-o", "--out", required=True)
     ap.add_argument("--sheet", default="Parms")

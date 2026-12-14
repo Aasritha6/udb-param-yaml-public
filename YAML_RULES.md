@@ -44,7 +44,7 @@ Cleaning before anything is read (step 23, Nov sheet):
 | `Enum of [A, B]` | string enum of the tokens | medium |
 | `2, 4, 8, ...` or `etc` | integer enum of the values given; flagged (no stated end) | guess |
 | lines starting with `-` | string enum of the lines; flagged (UDB uses short codes) | guess |
-| `array of N booleans` (Allen, U005, 2026-11-07) | `{type: array, items: {type: boolean}, minItems: N, maxItems: N}` (UDB's MCOUNTENABLE_EN form) | high |
+| `array of N booleans` (the reviewer, U005, 2026-11-07) | `{type: array, items: {type: boolean}, minItems: N, maxItems: N}` (UDB's MCOUNTENABLE_EN form) | high |
 | ... followed by `; bit K is false` / `true` / `must be 0` / `1` | `requirements: {idl(): "-> !NAME[K];" (or `-> NAME[K];`), reason}`; flagged to confirm | medium |
 | ... followed by `; bit i cannot be true where OTHER bit i is true` | requirements `for (U32 i = 0; i < N; i++) { OTHER[i] -> !NAME[i]; }` + reason; flagged (and flagged again if OTHER is not a UDB parameter) | medium |
 | any other clause after `array of N booleans` (bit ranges, a bit >= N, ...) | NOT ENCODED, flagged; never guessed | - |

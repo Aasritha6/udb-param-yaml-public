@@ -4,7 +4,7 @@
 
 | step | result | what it printed | seen in my test run (2026-11-25: Nov sheet, UDB 5d1ded1f) |
 |---|---|---|---|
-| 1. Reviewer's written answers (data/reviews/allen.yaml) applied to a LOCAL COPY of the sheet; every sheet step below reads that copy | OK | REVIEW APPLIED: 17 cells changed | REVIEW APPLIED: 4 cells changed |
+| 1. Reviewer's written answers (data/reviews/review.yaml) applied to a LOCAL COPY of the sheet; every sheet step below reads that copy | OK | REVIEW APPLIED: 17 cells changed | REVIEW APPLIED: 4 cells changed |
 | 2. Sheet (Yes rows) to UDB YAML + schema check | OK | Validated: 32/32 valid | Validated: 33/33 valid |
 | 3. Score vs real UDB files | OK | compared 20 / definedBy 13/20 / schema 9/20 / both 8/20 | compared 20 / definedBy 12/20 / schema 9/20 / both 8/20 |
 | 4. Role-based pipeline: reader -> structurer -> writer -> reviewer -> evaluator -> reporter (files identical to step 1) | OK | PIPELINE: 32 files, 32/32 pass the schema, 32/32 identical to the plain generator / vs real UDB: definedBy 13/20, schema 9/20, both 8/20 / reviewer: 8 accept, 20 review, 4 reject | PIPELINE: 33 files, 33/33 pass the schema, 33/33 identical to the plain generator / vs real UDB: definedBy 12/20, schema 9/20, both 8/20 / reviewer: 8 accept, 18 review, 7 reject |

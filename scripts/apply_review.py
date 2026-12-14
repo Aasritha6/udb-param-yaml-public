@@ -3,7 +3,7 @@
 Apply a reviewer's written answers (data/reviews/<who>.yaml) to a LOCAL COPY of the Parm SIG sheet, so the pipeline can build the
 YAML "as the sheet would be with the review written in". The shared sheet is never changed; the copy is named *_DO_NOT_SEND.xlsx.
 
-    python scripts/apply_review.py --xlsx ../SHEET.xlsx --review data/reviews/allen.yaml -o ../SHEET_reviewed_DO_NOT_SEND.xlsx
+    python scripts/apply_review.py --xlsx ../SHEET.xlsx --review data/reviews/review.yaml -o ../SHEET_reviewed_DO_NOT_SEND.xlsx
 
 Each edit names the row (Master list pointer), the column, replace or prepend, the value and its source. Prints every change; stops
 if a row or column is not found. The review's open questions are printed too (and are not applied).

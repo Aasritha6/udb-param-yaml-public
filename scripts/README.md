@@ -12,7 +12,7 @@ Every script runs from `udb-param-yaml/` (`python scripts/<name>.py ...`); each 
 | 3 sheet -> YAML | generate_udb_yaml_from_sheet.py | the reading and writing rules (YAML_RULES.md); also runs on its own and writes the same files |
 | 3 sheet -> YAML | score_vs_udb.py | generated vs real UDB file, row by row (SCORE.md) |
 | 3 sheet -> YAML | results_to_xlsx.py | a pipeline run as one spreadsheet (verdict, ours vs real, notes per file), for reviewers who prefer a sheet to YAML |
-| 3 sheet -> YAML | apply_review.py | a reviewer's written answers (data/reviews/allen.yaml) applied to a local *_DO_NOT_SEND.xlsx copy; run_everything step 1 |
+| 3 sheet -> YAML | apply_review.py | a reviewer's written answers (data/reviews/review.yaml) applied to a local *_DO_NOT_SEND.xlsx copy; run_everything step 1 |
 | 4 Claude (optional) | llm_structurer.py | the Claude step: validates every answer against UDB's schema, saves answers |
 | 4 Claude (optional) | compare_llm_policies.py | rules vs Claude on every row vs Claude only where the rules guessed |
 | 5 readiness | yaml_readiness.py | per Yes row: ready, or what to write in which cell |

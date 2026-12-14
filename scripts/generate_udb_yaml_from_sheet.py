@@ -136,7 +136,7 @@ def map_enum_codes(opts):
     return out, note
 
 
-# Boolean arrays (Allen Baum, U005, 2026-11-07): UDB writes mask-style CSR parameters as a fixed-size array of booleans, e.g.
+# Boolean arrays (the sheet reviewer, U005, 2026-11-07): UDB writes mask-style CSR parameters as a fixed-size array of booleans, e.g.
 # MCOUNTENABLE_EN: {type: array, items: {type: boolean}, minItems: 32, maxItems: 32}, with fixed bits and relations in a
 # requirements block (idl() + reason). Only clauses the text states are written; anything else is flagged, never guessed.
 _BOOL_ARRAY = re.compile(r"^\s*(?:an?\s+)?array\s+of\s+(\d+)\s+booleans?\b\s*[;,.]?\s*(.*)$", re.I | re.S)
@@ -275,13 +275,13 @@ def parse_legal_values(text):
     if re.fullmatch(r"\s*-?\d+(\s*,\s*-?\d+)+\s*", t):
         return {"type": "integer", "enum": [int(n) for n in nums]}, "high", ""
 
-    # WARL code sets such as "{ro1, ro2, rw}" (Allen's notation for the behaviour of a CSR field). Allen said in a meeting to keep
+    # WARL code sets such as "{ro1, ro2, rw}" (the reviewer's notation for the behaviour of a CSR field). The reviewer said in a meeting to keep
     # them as written (relayed by Aasrita on 2026-11-29, not seen in writing): a string enum of the codes, exactly as the sheet has
     # them. They are NOT mapped to UDB's read-only-0/-1 codes (ro1 here is an MXL encoding, not "fixed to 1") nor to 32/64.
     if re.fullmatch(r"\{\s*(?:ro\d+|rw)(?:\s*,\s*(?:ro\d+|rw))*\s*\}", t, re.I):
         codes = list(dict.fromkeys(c.strip().lower() for c in t.strip("{} ").split(",")))
         return {"type": "string", "enum": codes}, "medium", (
-            f"WARL codes '{t}' kept as written, as Allen asked in a meeting (relayed, not in writing). They are not UDB's "
+            f"WARL codes '{t}' kept as written, as the reviewer asked in a meeting (relayed, not in writing). They are not UDB's "
             "standard codes and not the values UDB uses for this parameter; review before a UDB pull request.")
     return {}, "guess", f"Could not confidently parse '{t[:60]}'."
 
@@ -871,7 +871,7 @@ def read_sheet(xlsx_path, sheet_name, by_tag, assessment=None, known_exts=None, 
         bit_rule = re.search(r"\bbit\s+\d+\s+(?:must be|is)\s+(?:[01]|true|false)\b", str(cond_raw or ""), re.I)
         if bit_rule and schema.get("type") != "array":
             flags.append(f"legal_values [NOT ENCODED]: the Conditions cell says '{bit_rule.group(0)}', so the parameter seems to hold "
-                         "one value per bit (an array, as in Allen's U005 review), but the sheet does not say how many bits. "
+                         "one value per bit (an array, as in the reviewer's U005 review), but the sheet does not say how many bits. "
                          "The Legal Values were written as given. Write e.g. 'array of 32 booleans; bit 1 is false' in Legal "
                          "Values to get the array form.")
         if s_conf != "high":

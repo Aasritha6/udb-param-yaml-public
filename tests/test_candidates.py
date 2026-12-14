@@ -6,7 +6,7 @@ import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent / "scripts"          # the scripts live in udb-param-yaml/scripts
 HDR = ["id", "review_status", "concept", "ishaan_domain", "ishaan_name", "james_name"]
-EXPERT = "expert-confirmed (Allen Baum + Umer)"
+EXPERT = "expert-confirmed (reviewers)"   # the sheet adds the reviewers after the prefix
 
 
 def book(path):

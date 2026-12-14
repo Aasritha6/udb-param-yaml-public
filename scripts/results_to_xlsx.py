@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-A pipeline run as one spreadsheet, for reviewers who would rather read a sheet than YAML files (Allen, 2026-11-11).
+A pipeline run as one spreadsheet, for reviewers who would rather read a sheet than YAML files (the reviewer, 2026-11-11).
 
     python scripts/results_to_xlsx.py --run out/pipeline --udb ../riscv-unified-db -o out/pipeline/RESULTS.xlsx
 

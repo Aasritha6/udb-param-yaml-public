@@ -2,7 +2,7 @@
 
 Read this before a meeting, or if you are new. Every number links to the file it comes from. Numbers move when the sheet or UDB changes,
 so each one names the sheet and the UDB commit it was measured on. "Sheet" means the Parm SIG spreadsheet; the current copy is the Nov sheet
-with Allen's edits (33 Yes rows; 32 after Allen deleted MCOUNTINHIBIT_IMPLEMENTED), with Allen's written review applied to a local copy (`data/reviews/allen.yaml`).
+with the reviewer's edits (33 Yes rows; 32 after the reviewer deleted MCOUNTINHIBIT_IMPLEMENTED), with the reviewer's written review applied to a local copy (`data/reviews/review.yaml`).
 UDB means the RISC-V Unified Database at commit 5d1ded1f (2026-11-19) for the Nov 24 numbers, cadd46e (2026-10-31) for earlier ones.
 The timeline below keeps each day's numbers as they were. The current numbers are in [FINAL_REPORT.md](FINAL_REPORT.md) (2026-11-30: 32 files; 13/20, 9/20, 8/20).
 
@@ -56,7 +56,7 @@ Each line gives the number before and after, and where it comes from.
 | 18 | optional "Long name" column | 9/20 -> 9/20 (the sheet has no such column yet) |
 | 19 | option wording for UDB's standard enum codes (Writable -> rw, Read only 1 -> read-only-1, ...) | 9/20 -> 9/20 (one file changed: SSTATEEN0_JVT, still differs) |
 | 20-21 | optional Claude prompt v3_sheet (retrieved similar UDB files as examples); then the tag hint sent only when the tag resolved | 9/20 -> 8/20, after the fix 9/20; UXLEN's schema worse than the rules, so it stays optional |
-| 22 | Allen's U005 review: 'array of N booleans' + bit rules -> boolean array + requirements; a row with two names can label each name's text | 9/20 -> 9/20 on the real sheet (U005's cells are not rewritten there); on a local copy with Allen's cells the 2 U005 files go from reject to review; benchmark dev 126 -> 129/150 |
+| 22 | The reviewer's U005 review: 'array of N booleans' + bit rules -> boolean array + requirements; a row with two names can label each name's text | 9/20 -> 9/20 on the real sheet (U005's cells are not rewritten there); on a local copy with the reviewer's cells the 2 U005 files go from reject to review; benchmark dev 126 -> 129/150 |
 
 On the Oct 16 sheet the same 28 files went through James's exporter with a 2-change patch and came out identical; his original exporter got
 5/20 definedBy ([ROUTE_COMPARISON.md](results/run_2026-11-02/james_route/ROUTE_COMPARISON.md)). On the Nov sheet (2026-11-25): original 21/33
@@ -95,28 +95,28 @@ Then three checks that these numbers are honest ([BENCHMARK.md](BENCHMARK.md), "
   4 arrays fail in the same way on UDB's own files ([UDB_NATIVE_CHECK.md](results/run_2026-11-03/udb_native/UDB_NATIVE_CHECK.md)).
 - Whole-file match: 0/20 sheet files are identical to UDB; with a Long name column filled, 97/150 dev benchmark files would be
   ([BENCHMARK.md](BENCHMARK.md), numbers table).
-- Proposed cell text for the 5 rejected rows, for Ajit and Allen to confirm ([PROPOSED_LEGAL_VALUES.md](results/PROPOSED_LEGAL_VALUES.md)).
+- Proposed cell text for the 5 rejected rows, for the mentor and the reviewer to confirm ([PROPOSED_LEGAL_VALUES.md](results/PROPOSED_LEGAL_VALUES.md)).
 - AI drafts for the 37 expert-confirmed Candidates rows: 37/37 pass both validators; the reviewer puts all 37 on "review", none accepted
   ([CANDIDATES_AI_DRAFTS.md](results/candidates_ai_drafts/CANDIDATES_AI_DRAFTS.md)).
 - Prompt v4 (v3 plus rule text, CSR fields and extension summaries as context): tried, not kept. It did not lift the score
   ([ACCURACY_IMPROVEMENT.md](ACCURACY_IMPROVEMENT.md) D7).
 
-### Nov 6-10: small rule fixes, Allen's U005 review, a code review ([ACCURACY_IMPROVEMENT.md](ACCURACY_IMPROVEMENT.md) steps 18-22, R1, LN1, T1)
-- Step 18: an optional "Long name" column is read if the sheet ever gets one; otherwise long_name stays the name (Ajit's decision).
+### Nov 6-10: small rule fixes, the reviewer's U005 review, a code review ([ACCURACY_IMPROVEMENT.md](ACCURACY_IMPROVEMENT.md) steps 18-22, R1, LN1, T1)
+- Step 18: an optional "Long name" column is read if the sheet ever gets one; otherwise long_name stays the name (the mentor's decision).
 - Step 19: sheet wording for UDB's standard codes (rw / read-only-0 / read-only-1, little / big / dynamic) is written as the code. Score unchanged.
 - Steps 20-21: Claude on the sheet with retrieved examples (prompt v3_sheet): 11/11/9 of 20, not better than the rules (11/12/9). Kept optional, off by default.
-- Step 22: Allen's U005 definition (2026-11-07 email): "array of 32 booleans; bit 1 is false" is written as UDB's boolean array with a
-  `requirements` block. Tested on a local copy; Allen said the YAML looks OK.
+- Step 22: the reviewer's U005 definition (2026-11-07 email): "array of 32 booleans; bit 1 is false" is written as UDB's boolean array with a
+  `requirements` block. Tested on a local copy; the reviewer said the YAML looks OK.
 - D8: a CSR hint for definedBy: tried, not kept (no gain on unseen parameters).
 - R1: an independent code review found 5 bugs; each fixed with a test. No score change.
-- LN1: long-name proposals for Ajit to approve (exact match dev 15/66). Nothing written; long_name stays the name.
+- LN1: long-name proposals for the mentor to approve (exact match dev 15/66). Nothing written; long_name stays the name.
 - T1: a "likely right" mark for the Candidates AI drafts (3 Claude runs agree + no reviewer warning): 72% right on held-out; 28 of 37 drafts marked.
 
-### Nov 24: Allen's Nov sheet and his review ([ACCURACY_IMPROVEMENT.md](ACCURACY_IMPROVEMENT.md) steps 23-24)
-- Step 23: the Nov sheet (Allen's edits, 33 Yes rows) broke four things: `**` marks in cells, two rows per PMLEN name, a `{0,1]` typo, and
-  new WARL codes (`{ro1, ro2, rw}`). The first three are fixed; the WARL codes are flagged, not guessed (their meaning is a question for Allen).
+### Nov 24: the reviewer's Nov sheet and his review ([ACCURACY_IMPROVEMENT.md](ACCURACY_IMPROVEMENT.md) steps 23-24)
+- Step 23: the Nov sheet (the reviewer's edits, 33 Yes rows) broke four things: `**` marks in cells, two rows per PMLEN name, a `{0,1]` typo, and
+  new WARL codes (`{ro1, ro2, rw}`). The first three are fixed; the WARL codes are flagged, not guessed (their meaning is a question for the reviewer).
   33/33 files, both 8/20 (9/20 on the Oct 16 sheet: MXLEN's cell is now a WARL code, so its schema is left empty on purpose).
-- Step 24: Allen's written review kept in one file (`data/reviews/allen.yaml`: each edit with its source, plus open questions) and applied
+- Step 24: the reviewer's written review kept in one file (`data/reviews/review.yaml`: each edit with its source, plus open questions) and applied
   to a local copy of the sheet by the first step of `run_everything.py`. U005 now uses his array form with extension Sm. Where his email
   and his newer sheet edits disagree, nothing is applied and a question is listed. Score unchanged (UDB has no file for the U005 names).
 
@@ -144,9 +144,9 @@ batching now refuses such batches. This route is kept as an option; the main tas
 | Write YAML straight from the sheet (direct writer), and keep James's exporter as a patched alternative | James's script cannot read a spreadsheet and writes no parameter conditions or versions; with a 2-change patch and a sheet reader in front it writes the same files as the direct writer | [docs/APPROACH_JAMES_ROUTE.md](docs/APPROACH_JAMES_ROUTE.md), `james_route/ROUTE_COMPARISON.md`: original 21/33 identical, patched 33/33 |
 | Rules, not AI, by default | On the sheet Claude was never better than the rules (Oct 16 sheet: Claude on every row definedBy 7/20, schema 8/20 vs rules 11/20, 7/20 at the time; later v3_sheet 11/11/9 of 20 vs rules 11/12/9) | [docs/LLM_POLICY.md](docs/LLM_POLICY.md), steps 20-21 |
 | Never guess a value, extension or name; flag it | A wrong guess looks valid (an empty or wrong schema passes UDB's schema check); a flag tells the sheet owners exactly which cell to fill | `REVIEW_NEEDED.txt`, readiness report |
-| Never edit the shared sheet; reviews go in `data/reviews/allen.yaml` and are applied to a local copy | The sheet belongs to the SIG; every applied answer keeps its source, and a new review is one more entry, not a hand edit | step 24 |
-| long_name = the parameter name | Ajit's decision (2026-10-11); proposals exist but nothing is written until he approves | LN1, [PROPOSED_LONG_NAMES.md](results/PROPOSED_LONG_NAMES.md) |
-| WARL codes `{ro1, ro2, rw}` not encoded | Their meaning as a parameter value is not written anywhere; guessing would put invented values in UDB files | step 23, question in `data/reviews/allen.yaml` |
+| Never edit the shared sheet; reviews go in `data/reviews/review.yaml` and are applied to a local copy | The sheet belongs to the SIG; every applied answer keeps its source, and a new review is one more entry, not a hand edit | step 24 |
+| long_name = the parameter name | The mentor's decision (2026-10-11); proposals exist but nothing is written until he approves | LN1, [PROPOSED_LONG_NAMES.md](results/PROPOSED_LONG_NAMES.md) |
+| WARL codes `{ro1, ro2, rw}` not encoded | Their meaning as a parameter value is not written anywhere; guessing would put invented values in UDB files | step 23, question in `data/reviews/review.yaml` |
 | Score against the real UDB file, not only "valid" | Valid proves little; matching the real file is the measure | `score_vs_udb.py`, every step |
 | A benchmark with a dev / held-out split | 20 sheet rows are too few; rules are chosen on dev only, held-out stays an independent check | [BENCHMARK.md](BENCHMARK.md) |
 | Report memory separately for Claude | Claude has seen UDB in training; a name-only probe shows how much of a score is memory | [BENCHMARK.md](BENCHMARK.md) "Unseen", E3/M1 |
@@ -175,7 +175,7 @@ commit: UDB's own validation needs UDB's Ruby tools). Details: [docs/ARCHITECTUR
 
 ## 4. What the numbers mean, and what they do not
 
-- **8/20 is the real number for the sheet** (Nov sheet + Allen's review; 9/20 on the Oct 16 sheet). It is the only score on real sheet text
+- **8/20 is the real number for the sheet** (Nov sheet + the reviewer's answers; 9/20 on the Oct 16 sheet). It is the only score on real sheet text
   ([ACCURACY_IMPROVEMENT.md](ACCURACY_IMPROVEMENT.md), steps 23-24).
   Twenty rows is small: one row moves it by 5 points.
 - **"Valid" proves little.** An empty schema passes UDB's schema check. The 5 rejected files are valid and still useless.
@@ -191,9 +191,9 @@ commit: UDB's own validation needs UDB's Ruby tools). Details: [docs/ARCHITECTUR
 - **Numbers depend on UDB and the sheet.** Compare two numbers only if they name the same sheet and UDB commit
   ([results/RESULTS_LOG.md](results/RESULTS_LOG.md) records both for every run).
 
-## 5. Blocked on Ajit and Allen
+## 5. Blocked on the mentor and the reviewer
 
-The open questions are kept in [data/reviews/allen.yaml](data/reviews/allen.yaml) ("questions"):
+The open questions are kept in [data/reviews/review.yaml](data/reviews/review.yaml) ("questions"):
 1. WARL codes: what `{ro1, ro2}` (MXLEN) and `{ro1, ro2, rw}` (xstatus_sxlen / xstatus_uxlen) mean as values.
 2. U005: is "copy" allowed (his 11-07 email says no; the Nov sheet says MASK bit 1 means "ReadWrite or copy")? MCOUNTINHIBIT_IMPLEMENTED is
    both the condition for MASK and "derived from MASK" in the sheet: which is meant? The U005_pre name is spelled MCOUNTINIBIT_IMPLEMENTED.
@@ -205,7 +205,7 @@ The open questions are kept in [data/reviews/allen.yaml](data/reviews/allen.yaml
 ## 6. What's next
 
 From [AGENT_HANDOFF.md](AGENT_HANDOFF.md) ("Next"):
-1. Allen's answers: add each to `data/reviews/allen.yaml` with its source and rerun; his answers are applied (2026-11-29); 4 files are still rejected.
+1. The reviewer's answers: add each to `data/reviews/review.yaml` with its source and rerun; his answers are applied (2026-11-29); 4 files are still rejected.
 2. The sheet itself: most remaining misses need sheet cells filled in, not code (readiness report: 8 of 32 rows need nothing more, 2026-11-29).
 3. If James means AI agents writing the YAML: the extracted-parameters route exists ([README.md](README.md) Phase 12), with the memory caveat above (43/71, 6/30 without memory).
 

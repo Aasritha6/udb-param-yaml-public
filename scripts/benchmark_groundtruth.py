@@ -59,7 +59,7 @@ def render_legal(s):
         return f"range({_num(s['minimum'])},{_num(s['maximum'])})", "readable"
     if (s.get("type") == "array" and s.get("items") == {"type": "boolean"} and s.get("minItems") == s.get("maxItems")
             and isinstance(s.get("minItems"), int) and set(s) == {"type", "items", "minItems", "maxItems"}):
-        return f"array of {s['minItems']} booleans", "readable"          # the wording the reader documents (Allen's U005 form, step 22)
+        return f"array of {s['minItems']} booleans", "readable"          # the wording the reader documents (the reviewer's U005 form, step 22)
     if s.get("type") == "array" and isinstance(s.get("items"), dict) and s["items"].get("enum"):
         vals = s["items"]["enum"]
         if all(isinstance(v, int) and not isinstance(v, bool) for v in vals):
